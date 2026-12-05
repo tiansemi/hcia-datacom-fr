@@ -25,9 +25,9 @@ Ce module oriente l’apprentissage avant l’entrée dans les unités technique
 ## Point d’entrée
 
 - [[HCIA-Datacom V2.0 Learning Path]] — carte complète des huit domaines et des 17 labs.
-- [[01 Domains/Huawei/01 Datacom/HCIA-Datacom V2.0/01 Data Communication Network Basics/Home|Commencer le domaine 01]].
-- [[01 Domains/Huawei/01 Datacom/HCIA-Datacom V2.0/09 Labs/Home|Accéder aux labs]].
-- [[01 Domains/Huawei/01 Datacom/HCIA-Datacom V2.0/10 Exam Preparation/Home|Préparation à l’examen]].
+- [Commencer le domaine 01](<../01 Data Communication Network Basics/Home.md>).
+- [Accéder aux labs](<../09 Labs/Home.md>).
+- [Préparation à l’examen](<../10 Exam Preparation/Home.md>).
 
 ## Principes de travail
 

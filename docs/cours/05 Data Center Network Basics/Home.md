@@ -23,10 +23,10 @@ Introduire les concepts de réseau de data center à niveau débutant : architec
 
 ## Notes à créer
 
-- [[Data Center Network Overview]]
-- [[Leaf-Spine Overview]]
-- [[High Availability Basics]]
-- [[Data Center Segmentation Basics]]
+- Data Center Network Overview
+- Leaf-Spine Overview
+- High Availability Basics
+- Data Center Segmentation Basics
 
 ## Labs suggérés
 

@@ -23,11 +23,11 @@ Structurer les opérations réseau et le dépannage : sauvegarde, supervision, c
 
 ## Notes à créer
 
-- [[Huawei Troubleshooting Method]]
-- [[VRP Display Commands]]
-- [[Configuration Backup Basics]]
-- [[Log and Alarm Basics]]
-- [[OSI-Based Troubleshooting on Huawei]]
+- Huawei Troubleshooting Method
+- VRP Display Commands
+- Configuration Backup Basics
+- Log and Alarm Basics
+- OSI-Based Troubleshooting on Huawei
 
 ## Labs suggérés
 

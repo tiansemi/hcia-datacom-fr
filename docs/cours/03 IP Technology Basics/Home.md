@@ -23,11 +23,11 @@ Maîtriser l'adressage IP, le routage de base, les routes statiques, les protoco
 
 ## Notes à créer
 
-- [[IPv4 Addressing on Huawei]]
-- [[Subnetting for HCIA-Datacom]]
-- [[Static Routing on Huawei]]
-- [[Default Route on Huawei]]
-- [[ARP on Huawei]]
+- IPv4 Addressing on Huawei
+- Subnetting for HCIA-Datacom
+- Static Routing on Huawei
+- Default Route on Huawei
+- ARP on Huawei
 
 ## Labs suggérés
 

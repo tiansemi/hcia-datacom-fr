@@ -47,7 +47,7 @@ Cette unité introduit la notion d'ingénierie réseau, le rôle de l'ingénieur
 
 Huawei décrit l'ingénierie réseau comme un ensemble d'activités centrées sur les réseaux : planification, conception, mise en œuvre, tests et dépannage.
 
-![[04 Assets/Diagrams/Huawei/HCIA-Datacom V2.0/01 Data Communication Network Basics/network-engineering-lifecycle-fr.svg|900]]
+![Cycle de vie de l’ingénierie réseau](<../../../assets/diagrammes/01 Data Communication Network Basics/network-engineering-lifecycle-fr.svg>)
 
 *Schéma TianSemi — Cycle continu de l'ingénierie réseau, des exigences à l'optimisation.*
 
@@ -60,7 +60,7 @@ Dans le cadre d'une méthodologie d'ingénierie des systèmes d'information et d
 
 Le domaine est étendu. Huawei cite notamment :
 
-![[04 Assets/Diagrams/Huawei/HCIA-Datacom V2.0/01 Data Communication Network Basics/network-engineering-domains.png|560]]
+*Illustration indisponible dans la version en ligne.*
 
 *Illustration extraite du support officiel Huawei — Principaux domaines de l'ingénierie réseau, Training Material, page PDF 38. Les libellés sont traduits dans la liste ci-dessous.*
 
@@ -94,7 +94,7 @@ Huawei décrit plusieurs responsabilités :
 
 Le support organise les capacités de l'ingénieur réseau autour de plusieurs dimensions.
 
-![[04 Assets/Diagrams/Huawei/HCIA-Datacom V2.0/01 Data Communication Network Basics/network-engineer-capability-model-fr.svg|900]]
+![Modèle de compétences d’un ingénieur réseau](<../../../assets/diagrammes/01 Data Communication Network Basics/network-engineer-capability-model-fr.svg>)
 
 *Schéma TianSemi — Les trois dimensions complémentaires du modèle global de compétences présenté par Huawei.*
 
@@ -128,7 +128,7 @@ Le modèle ne sépare donc pas la technique de la capacité à conduire un proje
 
 Huawei représente la progression « de la vue d'ensemble vers les détails, puis retour à la vue d'ensemble » :
 
-![[04 Assets/Diagrams/Huawei/HCIA-Datacom V2.0/01 Data Communication Network Basics/network-engineer-technical-growth-path-fr.png|1000]]
+*Illustration indisponible dans la version en ligne.*
 
 *Adaptation française de l'illustration officielle Huawei — Parcours de croissance technique d'un ingénieur réseau, Training Material, page PDF 40.*
 
@@ -146,7 +146,7 @@ OSPF signifie *Open Shortest Path First*.
 
 Huawei présente la certification comme un cadre de développement hiérarchisé des compétences ICT. ICT signifie *Information and Communications Technology*, soit technologies de l’information et de la communication. Pour Datacom :
 
-![[04 Assets/Diagrams/Huawei/HCIA-Datacom V2.0/01 Data Communication Network Basics/huawei-datacom-certification-path-fr.png|900]]
+![Parcours de certification Huawei Datacom](<../../../assets/diagrammes/01 Data Communication Network Basics/huawei-datacom-certification-path-fr.svg>)
 
 
 *Illustration extraite du support officiel Huawei — Progression des certifications Huawei Datacom du niveau Associate au niveau Expert.*

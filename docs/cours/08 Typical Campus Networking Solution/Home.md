@@ -23,11 +23,11 @@ Construire une vision simple d'un réseau campus : accès, agrégation, cœur, s
 
 ## Notes à créer
 
-- [[Campus Network Architecture]]
-- [[Access Aggregation Core Design]]
-- [[Campus VLAN Design]]
-- [[Campus Gateway Placement]]
-- [[Campus Troubleshooting Scenario]]
+- Campus Network Architecture
+- Access Aggregation Core Design
+- Campus VLAN Design
+- Campus Gateway Placement
+- Campus Troubleshooting Scenario
 
 ## Labs suggérés
 

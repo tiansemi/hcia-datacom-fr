@@ -22,18 +22,18 @@ Cette MOC suit la hiérarchie exacte du Training Content Huawei HCIA-Datacom V2.
 
 ## 1.1 Data Communication Network Basics
 
-1. [[01 Data Communication Network Basics/Data Communication Network]]
-2. [[01 Data Communication Network Basics/Data Communication Network Devices]]
-3. [[01 Data Communication Network Basics/Data Communication Process]]
-4. [[01 Data Communication Network Basics/Network Engineering and Network Engineers]]
+1. [01 Data Communication Network Basics/Data Communication Network](<01 Data Communication Network Basics/Data Communication Network.md>)
+2. [01 Data Communication Network Basics/Data Communication Network Devices](<01 Data Communication Network Basics/Data Communication Network Devices.md>)
+3. [01 Data Communication Network Basics/Data Communication Process](<01 Data Communication Network Basics/Data Communication Process.md>)
+4. [01 Data Communication Network Basics/Network Engineering and Network Engineers](<01 Data Communication Network Basics/Network Engineering and Network Engineers.md>)
 
 Pages officielles : PDF 1-45.
 
 ## 1.2 Network Reference Models
 
-1. [[02 Network Reference Models/Applications and Data]]
-2. [[02 Network Reference Models/Network Reference Models and Standard Protocols]]
-3. [[02 Network Reference Models/Data Communication Process]]
+1. [02 Network Reference Models/Applications and Data](<02 Network Reference Models/Applications and Data.md>)
+2. [02 Network Reference Models/Network Reference Models and Standard Protocols](<02 Network Reference Models/Network Reference Models and Standard Protocols.md>)
+3. [02 Network Reference Models/Data Communication Process](<02 Network Reference Models/Data Communication Process.md>)
 
 Pages officielles : PDF 46-86.
 
@@ -41,9 +41,9 @@ Le titre « Data Communication Process » est conservé conformément au sommair
 
 ## 1.3 Network Device Operating Systems
 
-1. [[03 Network Device Operating Systems/Operating System Overview]]
-2. [[03 Network Device Operating Systems/Logging In to Network Devices]]
-3. [[03 Network Device Operating Systems/Configuring Network Devices]]
+1. [03 Network Device Operating Systems/Operating System Overview](<03 Network Device Operating Systems/Operating System Overview.md>)
+2. [03 Network Device Operating Systems/Logging In to Network Devices](<03 Network Device Operating Systems/Logging In to Network Devices.md>)
+3. [03 Network Device Operating Systems/Configuring Network Devices](<03 Network Device Operating Systems/Configuring Network Devices.md>)
 
 Pages officielles : PDF 87-152.
 

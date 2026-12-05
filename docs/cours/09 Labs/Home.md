@@ -23,15 +23,15 @@ Organiser les labs eNSP/Packet Tracer/Wireshark pour apprendre par la pratique.
 
 ## Labs à créer
 
-- [[Lab 01 - VRP First Login]]
-- [[Lab 02 - VLAN Connectivity]]
-- [[Lab 03 - Static Routing]]
-- [[Lab 04 - DHCP Basics]]
-- [[Lab 05 - ACL Basics]]
-- [[Lab 06 - Campus Troubleshooting]]
+- Lab 01 - VRP First Login
+- Lab 02 - VLAN Connectivity
+- Lab 03 - Static Routing
+- Lab 04 - DHCP Basics
+- Lab 05 - ACL Basics
+- Lab 06 - Campus Troubleshooting
 
 ## Assets
 
-- [[04 Assets/eNSP/HCIA-Datacom V2.0]]
-- [[04 Assets/Packet Tracer/HCIA-Datacom V2.0]]
-- [[04 Assets/Wireshark/HCIA-Datacom V2.0]]
+- eNSP — ressources non disponibles en ligne
+- Packet Tracer — ressources non disponibles en ligne
+- Wireshark — ressources non disponibles en ligne

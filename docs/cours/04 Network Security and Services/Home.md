@@ -23,11 +23,11 @@ Documenter les services réseau et les bases de sécurité utiles à un administ
 
 ## Notes à créer
 
-- [[ACL Basics on Huawei]]
-- [[DHCP Basics on Huawei]]
-- [[NAT Basics on Huawei]]
-- [[AAA Basics on Huawei]]
-- [[Secure Device Management on Huawei]]
+- ACL Basics on Huawei
+- DHCP Basics on Huawei
+- NAT Basics on Huawei
+- AAA Basics on Huawei
+- Secure Device Management on Huawei
 
 ## Labs suggérés
 

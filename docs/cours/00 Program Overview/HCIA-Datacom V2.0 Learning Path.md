@@ -36,14 +36,14 @@ Cette note reprend la hiérarchie officielle du Training Material. Elle sert de 
 
 | Ordre | Domaine | Pages Training PDF | Résultat attendu |
 | --- | --- | --- | --- |
-| 1 | [[01 Domains/Huawei/01 Datacom/HCIA-Datacom V2.0/01 Data Communication Network Basics/Home\|Data Communication Network Basics]] | 1–151 | expliquer une communication, ses équipements, ses modèles et l’usage de VRP |
-| 2 | [[01 Domains/Huawei/01 Datacom/HCIA-Datacom V2.0/02 Ethernet Technology Basics/Home\|Ethernet Technology Basics]] | 153–333 | construire un LAN commuté avec VLAN, STP et agrégation de liens |
-| 3 | [[01 Domains/Huawei/01 Datacom/HCIA-Datacom V2.0/03 IP Technology Basics/Home\|IP Technology Basics]] | 335–560 | adresser, sous-réseauter et router en IPv4/IPv6 avec DHCP et OSPF |
-| 4 | [[01 Domains/Huawei/01 Datacom/HCIA-Datacom V2.0/04 Network Security and Services/Home\|Network Security and Services]] | 562–736 | appliquer ACL, AAA, services d’administration et NAT |
-| 5 | [[01 Domains/Huawei/01 Datacom/HCIA-Datacom V2.0/05 Data Center Network Basics/Home\|Data Center Network Basics]] | 738–780 | distinguer les évolutions et architectures générales des DCN |
-| 6 | [[01 Domains/Huawei/01 Datacom/HCIA-Datacom V2.0/06 WLAN Technology Basics/Home\|WLAN Technology Basics]] | 782–931 | comprendre 802.11, les architectures WLAN et déployer un service Fit AP |
-| 7 | [[01 Domains/Huawei/01 Datacom/HCIA-Datacom V2.0/07 Network O&M and Troubleshooting/Home\|Network O&M and Troubleshooting]] | 937–1078 | superviser, automatiser et dépanner avec une méthode fondée sur les preuves |
-| 8 | [[01 Domains/Huawei/01 Datacom/HCIA-Datacom V2.0/08 Typical Campus Networking Solution/Home\|Typical Campus Networking Solution]] | 1080–1117 | assembler les technologies dans un projet de campus cohérent |
+| 1 | [Data Communication Network Basics](<../01 Data Communication Network Basics/Home.md>) | 1–151 | expliquer une communication, ses équipements, ses modèles et l’usage de VRP |
+| 2 | [Ethernet Technology Basics](<../02 Ethernet Technology Basics/Home.md>) | 153–333 | construire un LAN commuté avec VLAN, STP et agrégation de liens |
+| 3 | [IP Technology Basics](<../03 IP Technology Basics/Home.md>) | 335–560 | adresser, sous-réseauter et router en IPv4/IPv6 avec DHCP et OSPF |
+| 4 | [Network Security and Services](<../04 Network Security and Services/Home.md>) | 562–736 | appliquer ACL, AAA, services d’administration et NAT |
+| 5 | [Data Center Network Basics](<../05 Data Center Network Basics/Home.md>) | 738–780 | distinguer les évolutions et architectures générales des DCN |
+| 6 | [WLAN Technology Basics](<../06 WLAN Technology Basics/Home.md>) | 782–931 | comprendre 802.11, les architectures WLAN et déployer un service Fit AP |
+| 7 | [Network O&M and Troubleshooting](<../07 Network O&M and Troubleshooting/Home.md>) | 937–1078 | superviser, automatiser et dépanner avec une méthode fondée sur les preuves |
+| 8 | [Typical Campus Networking Solution](<../08 Typical Campus Networking Solution/Home.md>) | 1080–1117 | assembler les technologies dans un projet de campus cohérent |
 
 Les numéros de pages sont ceux du PDF TianSemi de référence. Quelques pages de transition séparent les unités.
 
@@ -84,7 +84,7 @@ SNMP, NETCONF, RESTCONF, Paramiko et la méthode de troubleshooting préparent l
 | WLAN et automatisation | 14 — WAC + Fit AP, 15 — Paramiko optionnel |
 | Intégration | 16 — dépannage, 17 — déploiement de campus |
 
-Accès : [[01 Domains/Huawei/01 Datacom/HCIA-Datacom V2.0/09 Labs/Home|09 Labs]].
+Accès : [09 Labs](<../09 Labs/Home.md>).
 
 ## Méthode TianSemi recommandée
 

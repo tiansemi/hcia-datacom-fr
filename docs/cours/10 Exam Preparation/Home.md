@@ -34,8 +34,8 @@ Ces ressources TianSemi ne sont pas des questions officielles Huawei et ne prét
 
 ## Prérequis
 
-- [[01 Domains/Huawei/01 Datacom/HCIA-Datacom V2.0/00 Program Overview/HCIA-Datacom V2.0 Learning Path|Learning Path]].
-- [[01 Domains/Huawei/01 Datacom/HCIA-Datacom V2.0/09 Labs/Home|17 labs officiels]].
+- [Learning Path](<../00 Program Overview/HCIA-Datacom V2.0 Learning Path.md>).
+- [17 labs officiels](<../09 Labs/Home.md>).
 
 ## Références
 

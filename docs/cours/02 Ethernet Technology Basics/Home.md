@@ -23,11 +23,11 @@ Comprendre Ethernet, les adresses MAC, la commutation, les VLANs et les bases de
 
 ## Notes à créer
 
-- [[Ethernet Frame]]
-- [[MAC Address Table]]
-- [[VLAN on Huawei]]
-- [[Access and Trunk Ports]]
-- [[STP Basics]]
+- Ethernet Frame
+- MAC Address Table
+- VLAN on Huawei
+- Access and Trunk Ports
+- STP Basics
 
 ## Labs suggérés
 

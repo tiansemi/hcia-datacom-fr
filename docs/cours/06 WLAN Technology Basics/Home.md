@@ -23,11 +23,11 @@ Comprendre les bases WLAN : SSID, AP, AC, roaming, sécurité Wi-Fi et diagnosti
 
 ## Notes à créer
 
-- [[WLAN Basics]]
-- [[SSID and BSS]]
-- [[AP and AC Roles]]
-- [[WLAN Security Basics]]
-- [[WLAN Troubleshooting Basics]]
+- WLAN Basics
+- SSID and BSS
+- AP and AC Roles
+- WLAN Security Basics
+- WLAN Troubleshooting Basics
 
 ## Labs suggérés
 
