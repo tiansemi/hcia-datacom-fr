@@ -1,9 +1,12 @@
 site_name: TianSemi — HCIA-Datacom V2.0 (FR)
-site_url: https://tiansemi.github.io/hcia-datacom/
+site_url: https://tiansemi.github.io/hcia-datacom-fr/
 theme:
   name: material
   language: fr
+  font: false
   features: [navigation.sections, navigation.top, search.suggest, content.code.copy]
+extra_css:
+  - stylesheets/manual.css
 plugins:
   - search:
       lang: fr
