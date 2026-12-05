@@ -28,8 +28,6 @@ site_url:
 
 HCIA-Datacom V2.0 construit une compréhension progressive des réseaux de données : partir de la communication et des équipements, comprendre Ethernet et IP, ajouter les services et la sécurité, puis exploiter et intégrer ces technologies dans un réseau de campus.
 
-Cette note reprend la hiérarchie officielle du Training Material. Elle sert de carte de navigation TSOS ; elle ne remplace ni les unités détaillées ni les labs Huawei.
-
 ![Progression des huit domaines HCIA-Datacom vers le campus intégré](<../../assets/diagrammes/00 Program Overview/hcia-datacom-learning-path-fr.svg>)
 
 ## Les huit domaines officiels
@@ -45,7 +43,7 @@ Cette note reprend la hiérarchie officielle du Training Material. Elle sert de 
 | 7 | [Network O&M and Troubleshooting](<../07 Network O&M and Troubleshooting/Home.md>) | 937–1078 | superviser, automatiser et dépanner avec une méthode fondée sur les preuves |
 | 8 | [Typical Campus Networking Solution](<../08 Typical Campus Networking Solution/Home.md>) | 1080–1117 | assembler les technologies dans un projet de campus cohérent |
 
-Les numéros de pages sont ceux du PDF TianSemi de référence. Quelques pages de transition séparent les unités.
+Les numéros de pages sont ceux du PDF officiel 2026. Quelques pages de transition séparent les unités.
 
 ## Logique de progression
 
@@ -86,19 +84,6 @@ SNMP, NETCONF, RESTCONF, Paramiko et la méthode de troubleshooting préparent l
 
 Accès : [09 Labs](<../09 Labs/Home.md>).
 
-## Méthode TianSemi recommandée
-
-Pour chaque unité :
-
-1. lire l’explication française en gardant le schéma de référence sous les yeux ;
-2. reformuler les mécanismes sans consulter la note ;
-3. exécuter ou analyser la pratique associée ;
-4. produire une preuve : sortie `display`, table, capture ou résultat de test ;
-5. traiter les questions de révision et transformer les erreurs en points faibles ;
-6. revenir à l’unité après un délai, sans simplement la relire immédiatement.
-
-Le Training Material compte 84 unités TSOS et le Lab Guide 17 activités. Le lab 15 est indiqué comme optionnel dans le guide ; il reste utile pour relier SSH, Python et automatisation.
-
 ## Jalons de maîtrise
 
 - **Fondations acquises** : expliquer l’encapsulation et lire une configuration VRP simple.
@@ -108,17 +93,7 @@ Le Training Material compte 84 unités TSOS et le Lab Guide 17 activités. Le la
 - **Campus intégré** : suivre le chemin d’un paquet filaire ou WLAN de bout en bout et localiser une rupture.
 - **Exploitation maîtrisée** : choisir les bonnes preuves avant de modifier une configuration.
 
-## Révision TianSemi
-
-1. Pourquoi le WLAN dépend-il des acquis Ethernet et IP ?
-2. Quelles notions faut-il maîtriser avant d’étudier OSPF ?
-3. Quelle différence existe entre apprendre une commande et démontrer un résultat opérationnel ?
-4. Pourquoi le dépannage se situe-t-il après les modules technologiques ?
-5. Quels labs valident le passage d’un LAN commuté à un réseau routé ?
-6. Quel jalon vous paraît aujourd’hui le moins maîtrisé, et quelle preuve permettrait de le mesurer ?
-
 ## Références
 
 - Huawei, *HCIA-Datacom V2.0 Training Material*, unités officielles des pages PDF 1 à 1117.
 - Huawei, *HCIA-Datacom V2.0 Lab Guide*, labs 01 à 17, pages PDF 14 à 270.
-- Huawei Talent, plan de contenu HCIA-Datacom V2.0 fourni avec le projet TianSemi.
