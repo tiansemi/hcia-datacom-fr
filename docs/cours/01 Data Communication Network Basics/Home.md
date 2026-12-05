@@ -20,7 +20,7 @@ publication_status: "not-started"
 
 ## 1.1 Data Communication Network Basics
 
-1. [/Data Communication Network](<01 Data Communication Network Basics/Data Communication Network.md>)
+1. [Data Communication Network](<01 Data Communication Network Basics/Data Communication Network.md>)
 2. [Data Communication Network Devices](<01 Data Communication Network Basics/Data Communication Network Devices.md>)
 3. [Data Communication Process](<01 Data Communication Network Basics/Data Communication Process.md>)
 4. [Network Engineering and Network Engineers](<01 Data Communication Network Basics/Network Engineering and Network Engineers.md>)

@@ -7,6 +7,8 @@ theme:
   features: [navigation.sections, navigation.top, search.suggest, content.code.copy]
 extra_css:
   - stylesheets/manual.css
+hooks:
+  - hooks/navigation.py
 plugins:
   - search:
       lang: fr
