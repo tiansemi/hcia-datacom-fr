@@ -301,6 +301,31 @@ Pour une requête web, chaque couche apporte une fonction différente :
 
 Cette lecture évite de mélanger des identifiants qui n'ont pas la même portée : un port identifie une application, une adresse IP un hôte ou une interface logique, et une adresse MAC une interface sur un segment Ethernet.
 
+## Pratique TianSemi : classer les éléments d'un échange web
+
+Le Lab Guide Huawei ne propose pas de laboratoire dédié à cette unité. La pratique suivante sert donc à consolider le modèle sans inventer de configuration CLI.
+
+### Situation
+
+Un poste connecté en Ethernet ouvre `http://www.example.com`. Il interroge d'abord un serveur DNS, puis envoie une requête HTTP vers le serveur web à travers un routeur.
+
+### Travail demandé
+
+1. Dessinez les cinq couches du modèle TCP/IP équivalent sur le client.
+2. Placez DNS et HTTP à la couche application.
+3. Associez UDP 53 à l'échange DNS et TCP 80 à l'exemple HTTP du support.
+4. Identifiez les adresses IP source et destination du paquet.
+5. Identifiez les adresses MAC utilisées sur le premier segment Ethernet.
+6. Nommez la PDU à chaque couche : data, segment, packet, frame, bitstream.
+7. Expliquez ce que le routeur consulte et ce que le switch consulte pour prendre leur décision de transfert.
+
+### Vérification attendue
+
+- le switch raisonne à partir des informations de liaison Ethernet, notamment les adresses MAC ;
+- le routeur raisonne à partir de l'adresse IP de destination et de sa table de routage ;
+- le serveur distingue les services au moyen du protocole de transport et des ports ;
+- le média physique transporte les bits sans interpréter la requête HTTP.
+
 ## Diagnostic guidé par les couches
 
 L'organisation en couches fournit une méthode de dépannage. Il faut localiser la fonction défaillante avant de chercher une cause précise.
@@ -314,3 +339,14 @@ L'organisation en couches fournit une méthode de dépannage. Il faut localiser 
 | nom de domaine non résolu | Application | le client DNS obtient-il une réponse correcte ? |
 
 Cette méthode ne signifie pas qu'une panne appartient toujours à une seule couche. Elle fournit un ordre d'analyse et aide à choisir les observations pertinentes.
+
+## Révision TianSemi
+
+1. Quelle différence faut-il établir entre un modèle de référence et un protocole réseau ?
+2. Comment les sept couches OSI correspondent-elles aux quatre couches TCP/IP ?
+3. Pourquoi le modèle TCP/IP équivalent utilisé par Huawei comporte-t-il cinq couches ?
+4. Quelles PDU Huawei associe-t-il aux couches application, transport, réseau, liaison et physique ?
+5. Comment les ports, les adresses IP et les adresses MAC identifient-ils des éléments différents d'une communication ?
+6. Quelle différence essentielle faut-il retenir entre TCP et UDP ?
+7. Comment un routeur traite-t-il l'adresse IP de destination d'un paquet ?
+8. Quel est le rôle respectif de LCP, PAP ou CHAP, et NCP dans l'établissement d'une liaison PPP ?

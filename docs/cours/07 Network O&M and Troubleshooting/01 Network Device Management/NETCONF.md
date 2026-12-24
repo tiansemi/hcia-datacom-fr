@@ -101,6 +101,18 @@ Pour que l’équipement initie lui-même la connexion vers un NMS :
 
 Le **call home** convient lorsque le NMS ne découvre pas automatiquement l’équipement. Une autre approche utilise DHCP Option 148 : un équipement à l’état usine reçoit son adresse, les paramètres d’activation NETCONF et l’adresse/port d’iMaster NCE-Campus, puis s’enregistre auprès du contrôleur.
 
+## Pratique TianSemi : transaction contrôlée
+
+Sur un équipement ou simulateur compatible :
+
+1. activez NETCONF sur SSH ;
+2. établissez la session depuis un client ;
+3. relevez les capacités annoncées dans `hello` ;
+4. lisez `<running/>` avec un filtre ;
+5. si `<candidate/>` est supporté, verrouillez-le, appliquez une modification, contrôlez le diff, commitez puis déverrouillez ;
+6. refermez proprement la session ;
+7. expliquez ce qui aurait été différent avec une modification immédiate de running.
+
 ## Troubleshooting
 
 | Symptôme | Vérification |
@@ -110,3 +122,14 @@ Le **call home** convient lorsque le NMS ne découvre pas automatiquement l’é
 | Échec de modification | Droits, datastore cible, verrou existant ou modèle YANG. |
 | Configuration candidate sans effet | Opération de commit non réalisée. |
 | Call home absent | Adresse/port NMS, route, ACL et paramètres de l’endpoint. |
+
+## Révision TianSemi
+
+1. Quelles limites de SNMP motivent l’usage de NETCONF ?
+2. Quels rôles remplissent client et serveur NETCONF ?
+3. Quelles sont les quatre couches conceptuelles de NETCONF ?
+4. Que se passe-t-il lors de l’échange `hello` ?
+5. Quelle différence existe entre running, candidate et startup ?
+6. À quoi servent lock et unlock ?
+7. Quel est le rôle de YANG ?
+8. Comment call home et DHCP Option 148 facilitent-ils l’onboarding ?

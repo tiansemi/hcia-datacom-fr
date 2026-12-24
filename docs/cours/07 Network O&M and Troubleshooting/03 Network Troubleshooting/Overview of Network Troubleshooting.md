@@ -144,3 +144,27 @@ Les commandes et leurs vues peuvent varier selon le modèle et la version ; vér
 - `tracert` augmente le TTL pour révéler les sauts ; un `*` signifie absence de réponse dans le délai, pas nécessairement perte du trafic de transit.
 
 Un ping réussi prouve un échange ICMP entre deux adresses, pas le fonctionnement de toutes les applications. Un échec peut provenir du chemin, du retour, d’une ACL ou d’un filtrage ICMP.
+
+## Pratique TianSemi : fiche d’incident
+
+Simulez une perte d’accès pour un seul VLAN et remplissez :
+
+1. impact et niveau de sévérité ;
+2. chronologie ;
+3. topologie et interfaces concernées ;
+4. état et configuration collectés avant changement ;
+5. trois hypothèses classées ;
+6. test discriminant pour chacune ;
+7. correction et rollback ;
+8. preuves de restauration et action préventive.
+
+## Révision TianSemi
+
+1. Quelles sont les cinq étapes du troubleshooting Huawei ?
+2. Comment déterminer l’étendue et la sévérité d’un incident ?
+3. Quelles informations faut-il collecter avant une modification ?
+4. Quelle différence existe entre élimination, comparaison et swap ?
+5. Pourquoi faut-il isoler un défaut avant de le corriger ?
+6. Que prouve réellement un ping réussi ?
+7. Que signifie un astérisque dans tracert ?
+8. Quelles preuves permettent de conclure à la restauration complète ?

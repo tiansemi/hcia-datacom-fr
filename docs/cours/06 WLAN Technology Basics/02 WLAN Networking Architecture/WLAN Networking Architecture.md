@@ -124,6 +124,17 @@ Ces commandes sont pertinentes dans une architecture WAC + Fit AP et sont utilis
 
 Elles permettent respectivement de vérifier l’état des AP, les VAP de service, les stations associées et l’utilisation du pool d’adresses. Sur le switch d’accès, `display lldp neighbor interface ...` aide à identifier l’AP et son adresse MAC avant son admission sur le WAC.
 
+## Pratique TianSemi : choisir puis valider une architecture
+
+Une entreprise possède 18 AP répartis sur trois bâtiments. Le réseau filaire existe déjà, le WAC sera installé dans le cœur, les AP sont placés dans plusieurs sous-réseaux et le trafic utilisateur doit sortir localement.
+
+1. Justifiez le choix WAC + Fit AP plutôt que Fat AP ou Leader AP.
+2. Choisissez in-path ou off-path.
+3. Choisissez Layer 2 ou Layer 3 entre WAC et AP.
+4. Séparez le VLAN de gestion et les VLAN de service.
+5. Décrivez comment les AP découvrent le WAC.
+6. Indiquez les résultats attendus de `display ap all`, `display vap all` et `display station all`.
+
 ## Troubleshooting guidé
 
 | Symptôme | Contrôle prioritaire | Explication possible |
@@ -133,3 +144,15 @@ Elles permettent respectivement de vérifier l’état des AP, les VAP de servic
 | La station s’associe mais n’obtient pas d’adresse | VLAN de service, DHCP et chemin de transfert | Le plan de service n’atteint pas le serveur DHCP. |
 | Le WAC est saturé | Mode in-path ou transfert par tunnel, volume utilisateur | Le trafic centralisé traverse le contrôleur. |
 | Le leader AP ralentit fortement | Mode gateway, trafic tunnelé, nombre de Fit AP | Le leader cumule contrôle et transfert. |
+
+## Révision TianSemi
+
+1. Comment WAC et Fit AP se répartissent-ils les fonctions ?
+2. Quels rôles remplissent les tunnels CAPWAP de contrôle et de données ?
+3. Quelle différence existe entre un WAC in-path et off-path ?
+4. Pourquoi une architecture Layer 3 est-elle plus extensible qu’une architecture Layer 2 ?
+5. Pourquoi séparer VLAN de gestion et VLAN de service ?
+6. Dans quels cas choisir un Fat AP en mode gateway ?
+7. Comment un leader AP gère-t-il les Fit AP ?
+8. Pourquoi le mode bridge est-il recommandé pour le leader AP ?
+9. Quelles commandes permettent de vérifier AP, VAP et stations sur un WAC ?

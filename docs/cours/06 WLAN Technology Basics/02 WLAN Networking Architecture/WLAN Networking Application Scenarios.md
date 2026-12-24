@@ -78,6 +78,24 @@ Cette répartition réduit la dépendance au WAN pour le contrôle local et adap
 | Agences avec accès Internet local | WAC central + transfert local en agence | Continuité du contrôle via le WAN. |
 | Très grande organisation avec besoins locaux forts | WAC par zone | Cohérence des politiques et authentification centralisée. |
 
+## Pratique TianSemi : trois études de cas
+
+Pour chaque cas, choisissez une architecture et justifiez-la par au moins trois critères.
+
+### Cas A — Café indépendant
+
+Une salle, 25 clients au maximum, un seul accès Internet, aucun besoin de roaming.
+
+### Cas B — Petite société
+
+Deux étages, six AP, postes filaires, imprimantes et caméras, mobilité des employés entre les étages.
+
+### Cas C — Entreprise multisite
+
+Un siège, huit agences, politiques de sécurité communes, accès Internet local dans les agences et serveur d’authentification au siège.
+
+Ajoutez ensuite, pour chaque choix, le principal risque de saturation ou de dépendance et la mesure qui le réduit.
+
 ## Pièges de conception
 
 | Décision fragile | Conséquence probable | Ajustement |
@@ -86,3 +104,14 @@ Cette répartition réduit la dépendance au WAN pour le contrôle local et adap
 | Utiliser un leader AP comme passerelle sous forte charge | Goulot d’étranglement | Mode bridge, passerelle indépendante et transfert direct. |
 | Tunneliser tout le trafic des agences vers le siège | Dépendance et consommation du WAN | Évaluer le transfert local. |
 | Déployer un seul WAC sans étudier la capacité et les pannes | Point de concentration critique | Dimensionner et répartir le contrôle selon l’échelle. |
+
+## Révision TianSemi
+
+1. Pourquoi un Fat AP est-il adapté à une petite boutique ?
+2. Quel besoin supplémentaire justifie le passage à Leader AP ?
+3. Quels équipements peuvent rester raccordés au switch dans une petite entreprise ?
+4. Pourquoi les agences utilisent-elles souvent le transfert local ?
+5. Où le serveur d’authentification est-il généralement placé dans les scénarios multisites Huawei ?
+6. Quand déployer un WAC dans chaque zone plutôt qu’un unique WAC central ?
+7. Quels critères faut-il recueillir avant de choisir l’architecture WLAN ?
+8. Quel risque apparaît si un leader AP en mode gateway traite un trafic important ?

@@ -89,3 +89,13 @@ L'équipement transmet la demande au serveur RADIUS. Celui-ci vérifie l'utilisa
 | Administration | Répétée sur chaque équipement | Centralisée. |
 | Échelle naturelle | Faible nombre de comptes | Parc important et nombreux utilisateurs. |
 | Usage typique du cours | Administrateurs | Utilisateurs d'accès ou administration centralisée. |
+
+## Révision TianSemi
+
+1. Quel problème de gestion AAA résout-il mieux qu'un contrôle fondé uniquement sur les adresses IP ?
+2. Quelle différence existe entre authentification et autorisation ?
+3. Quel est le rôle du client AAA dans l'architecture Huawei ?
+4. Pourquoi AAA distant est-il adapté à une administration centralisée ?
+5. Quels ports et quel protocole de transport RADIUS utilise-t-il ?
+6. Quelle différence structurelle distingue RADIUS de HWTACACS ?
+7. LDAP et AD fournissent-ils une fonction d'accounting ?

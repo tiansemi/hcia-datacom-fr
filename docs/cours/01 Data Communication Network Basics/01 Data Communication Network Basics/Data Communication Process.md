@@ -100,3 +100,10 @@ La dernière diapositive relie ce processus aux modules suivants :
 - exploitation et troubleshooting.
 
 Le parcours détaillera ensuite les fonctions assurées par chaque couche et chaque équipement pendant le transport.
+
+## Révision TianSemi
+
+1. Dans l'analogie Huawei, à quoi correspondent l'étiquette, les centres de tri et le destinataire ?
+2. Quelle différence existe entre payload, header et trailer ?
+3. Pourquoi une gateway est-elle un rôle plutôt qu'un type d'équipement unique ?
+4. Quelles étapes permettent de transporter la donnée de l’application source jusqu’à l’application destination ?

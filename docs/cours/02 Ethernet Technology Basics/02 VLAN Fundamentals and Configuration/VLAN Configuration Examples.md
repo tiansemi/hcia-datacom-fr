@@ -154,6 +154,16 @@ Huawei recommande les interfaces hybrid pour cette méthode. Sur access ou trunk
 - `display mac-address` montre les MAC apprises, leur VLAN et leur interface ;
 - `display mac-vlan mac-address all` vérifie les associations MAC–VLAN configurées.
 
+## Mini-lab TianSemi
+
+1. Créez les VLAN 10 et 20 sur deux switchs.
+2. Placez un hôte de chaque switch dans le VLAN 10 et un autre dans le VLAN 20.
+3. Configurez les ports utilisateurs en access et la liaison inter-switchs en trunk.
+4. Vérifiez `display vlan` avant tout test de connectivité.
+5. Confirmez que les hôtes d'un même VLAN communiquent.
+6. Confirmez qu'un hôte du VLAN 10 ne joint pas directement un hôte du VLAN 20 sans routage inter-VLAN.
+7. Observez les tables MAC après les tests.
+
 ## Troubleshooting
 
 | Symptôme | Contrôle prioritaire |
@@ -164,3 +174,14 @@ Huawei recommande les interfaces hybrid pour cette méthode. Sur access ou trunk
 | Un hybrid émet avec le mauvais tag | VLAN placé dans la mauvaise liste `tagged` ou `untagged` |
 | L'affectation par MAC ne s'applique pas | Association créée, `mac-vlan enable` activé et type de port adapté |
 | Les VLAN semblent corrects mais le ping inter-VLAN échoue | Absence de fonction de routage inter-VLAN |
+
+## Révision TianSemi
+
+1. Quelle commande crée plusieurs VLAN en une seule opération ?
+2. Quelles deux commandes configurent un port access dans le VLAN 10 ?
+3. Quelle commande autorise les VLAN 10 et 20 sur un trunk ?
+4. Comment choisir si un hybrid émet un VLAN tagué ou non tagué ?
+5. Quelles étapes sont nécessaires pour l'affectation VLAN par MAC ?
+6. Que vérifie `display vlan` ?
+7. Pourquoi deux hôtes de VLAN différents ne communiquent-ils pas après la seule configuration des switchs ?
+8. Quel oubli courant provoque l'échec d'un VLAN sur une liaison trunk ?

@@ -100,3 +100,13 @@ Le Lab Guide et le Training Material signalent explicitement ce risque et recomm
 | Identifiants refusés | Mode AAA, compte, type de service et domaine. |
 | Commandes refusées | Niveau du compte AAA. |
 | Lab impossible sur une version récente | Présence éventuelle du paquet WEAKEA, uniquement en environnement isolé. |
+
+## Révision TianSemi
+
+1. Quel port TCP Telnet utilise-t-il par défaut ?
+2. Quel est le rôle d'une interface VTY ?
+3. Comment le système choisit-il une VTY lors d'une nouvelle connexion ?
+4. Quelle configuration relie les VTY aux comptes AAA ?
+5. Que protège une ACL appliquée en entrée sur une VTY ?
+6. Pourquoi cette ACL ne suffit-elle pas à sécuriser Telnet ?
+7. Quel service doit remplacer Telnet sur un réseau réel ?

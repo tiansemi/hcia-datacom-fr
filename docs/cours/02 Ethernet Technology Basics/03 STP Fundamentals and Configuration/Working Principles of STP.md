@@ -113,3 +113,14 @@ Trois switchs forment un triangle. Ils ont tous la priorité 4096 et les MAC cro
 | Convergence proche de 50 s | Détection par Max Age puis deux Forward Delay en STP classique |
 | Trafic encore incorrect après reconvergence | Entrées MAC anciennes en cours de vieillissement |
 | Aucun port n'est bloqué dans une topologie physique bouclée | STP désactivé, incohérent ou non opérationnel |
+
+## Révision TianSemi
+
+1. Quelles sont les quatre étapes du calcul STP ?
+2. Quels critères départagent les candidats root port ?
+3. Quels critères départagent les candidats designated port ?
+4. Quel rôle reçoit un port qui n'est ni root ni designated ?
+5. Quels sont les cinq états STP ?
+6. Pourquoi l'état Learning existe-t-il ?
+7. Pourquoi une panne non physique peut-elle nécessiter environ 50 secondes ?
+8. Comment STP accélère-t-il la correction des entrées MAC après une reconvergence ?

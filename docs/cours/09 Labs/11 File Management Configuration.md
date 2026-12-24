@@ -90,3 +90,12 @@ Le guide montre aussi `delete test2.cfg` sur le serveur. Exécutez cette suppres
 - Authentification refusée : contrôler service-type, secret et domaine AAA.
 - `get/put` refusé : vérifier privilège, répertoire FTP et espace flash.
 - Mauvais fichier : exécuter `pwd`, `dir` et confirmer le nom avant transfert ou suppression.
+
+## Révision TianSemi
+
+1. Quel équipement est serveur et lequel est client ?
+2. À quoi sert `ftp-directory flash:/` ?
+3. Comment prouver les deux sens du transfert ?
+4. Pourquoi FTP et WEAKEA sont-ils limités au lab ?
+5. Quel risque introduit `source all-interface` ?
+6. Quelle solution chiffrée faut-il préférer en production ?

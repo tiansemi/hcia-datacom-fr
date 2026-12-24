@@ -63,6 +63,16 @@ Pour la réponse, la table de sessions permet de restaurer simultanément les va
 
 Le premier couple provient de NAT Server ; le second, du pool de source NAT. La session conserve les deux transformations.
 
+## Pratique TianSemi : reconstruire la session
+
+À partir du tableau précédent :
+
+1. identifiez la règle NAT Server ;
+2. identifiez l'adresse choisie dans le pool source ;
+3. écrivez le cinq-tuple avant et après traduction ;
+4. inversez le flux et vérifiez chaque remplacement ;
+5. expliquez pourquoi une seule des deux configurations ne suffirait pas au scénario.
+
 ## Troubleshooting
 
 | Symptôme | Contrôle |
@@ -72,3 +82,12 @@ Le premier couple provient de NAT Server ; le second, du pool de source NAT. La 
 | Retour non corrélé | Entrée de session, symétrie du chemin et vieillissement. |
 | Mauvaise adresse visible par le serveur | Pool source sélectionné et ordre des règles. |
 | Accès par adresse publique depuis l'interne impossible | Chemin du paquet, NAT Server et source NAT tous deux applicables. |
+
+## Révision TianSemi
+
+1. Pourquoi la NAT bidirectionnelle n'est-elle pas une fonction autonome ?
+2. Quelles deux configurations doivent correspondre au premier paquet ?
+3. Dans quel ordre les traductions sont-elles appliquées selon le flux Huawei ?
+4. Quelle table fournit la destination privée fixe ?
+5. Où les deux transformations sont-elles conservées pour les paquets suivants ?
+6. Dans quel scénario un client interne peut-il nécessiter cette combinaison ?

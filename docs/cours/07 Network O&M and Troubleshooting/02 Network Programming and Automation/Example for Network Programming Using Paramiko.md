@@ -213,3 +213,14 @@ Sur le switch, vérifiez au besoin les utilisateurs en ligne et les paramètres 
 - [ ] sortie complète de la configuration ;
 - [ ] aucun secret ou clé privée ajouté à Git ;
 - [ ] session fermée même en cas d’exception.
+
+## Révision TianSemi
+
+1. Quelles configurations serveur précèdent l’exécution de Paramiko ?
+2. Pourquoi `protocol inbound ssh` est-il configuré sur les VTY ?
+3. Quelle différence existe entre clé d’hôte et clé cliente RSA ?
+4. Quelle partie de la paire RSA est importée sur le switch ?
+5. Pourquoi désactiver temporairement la pagination ?
+6. Pourquoi le script utilise-t-il `try/finally` ?
+7. Comment diagnostiquer séparément le serveur SSH et le code Paramiko ?
+8. Pourquoi ne faut-il pas stocker un mot de passe dans le script ?

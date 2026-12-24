@@ -192,3 +192,12 @@ Le lab « Basic Operations on Huawei Network Devices » reprend la connexion par
 | procédure par défaut inefficace | vérifier le modèle et la version dans la documentation produit |
 
 Le diagnostic doit commencer par le mode de connexion utilisé. Une console locale ne dépend pas de la connectivité IP, contrairement à Telnet, STelnet et HTTPS.
+
+## Révision TianSemi
+
+1. Quelle différence faut-il établir entre une connexion console et une connexion VTY ?
+2. Pourquoi la console reste-t-elle utile lors d'une première mise en service ou d'une perte de connectivité IP ?
+3. Quels paramètres série Huawei présente-t-il pour la connexion console par défaut ?
+4. Pourquoi STelnet doit-il être préféré à Telnet lorsque les deux sont possibles ?
+5. Quels éléments sont nécessaires avant une connexion au système web ?
+6. Pourquoi ne faut-il pas appliquer aveuglément l'adresse et le port HTTPS de l'exemple à un autre modèle ?

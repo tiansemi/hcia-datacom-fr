@@ -116,3 +116,14 @@ Un routeur peut cumuler plusieurs rôles.
 | 2-Way entre deux DROther | État normal sur réseau multi-accès |
 | Voisins jamais formés | Type de réseau, aire, paramètres Hello/Dead ou authentification |
 | DR inattendu | Priorité, Router ID et ordre de démarrage ; élection non préemptive |
+
+## Révision TianSemi
+
+1. Quelle différence existe entre voisin OSPF et adjacent OSPF ?
+2. Que prouvent les états 2-Way et Full ?
+3. Quels paquets interviennent entre Exchange et Full ?
+4. Quels sont les quatre types de réseau OSPF ?
+5. Pourquoi DR et BDR sont-ils nécessaires sur Ethernet multi-accès ?
+6. Comment l'élection départage-t-elle deux candidats ?
+7. Pourquoi une priorité modifiée ne remplace-t-elle pas immédiatement le DR ?
+8. Quel rôle joue l'aire 0 dans un domaine multi-aire ?

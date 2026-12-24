@@ -88,6 +88,15 @@ Le destinataire utilise ce champ pour remettre la charge utile au bon protocole 
 | 6 | TCP |
 | 17 | UDP |
 
+## Pratique TianSemi : lire un en-tête
+
+Un paquet arrive avec `TTL=1`, `Protocol=6`, `DF=1` et une taille supérieure à la MTU du prochain lien.
+
+1. `Protocol=6` indique TCP.
+2. Le routeur décrémente le TTL à 0 et supprime le paquet.
+3. Même sans ce problème, `DF=1` interdirait sa fragmentation.
+4. Le diagnostic peut recevoir une erreur ICMP selon la configuration du routeur.
+
 ## Troubleshooting
 
 | Symptôme | Champ ou mécanisme à examiner |
@@ -97,3 +106,12 @@ Le destinataire utilise ce champ pour remettre la charge utile au bon protocole 
 | Fragments impossibles à réassembler | Identification, MF et Fragment Offset |
 | Charge remise au mauvais traitement | Champ Protocol |
 | En-tête altéré | Header Checksum |
+
+## Révision TianSemi
+
+1. Quels protocoles de couche réseau Huawei cite-t-il avec IP ?
+2. Quelle est la taille minimale et maximale d'un en-tête IPv4 ?
+3. Quels champs permettent de fragmenter et réassembler un paquet ?
+4. Quel effet produit le drapeau DF ?
+5. Que fait un routeur lorsque le TTL atteint 0 ?
+6. À quels protocoles correspondent les valeurs 1, 6 et 17 ?

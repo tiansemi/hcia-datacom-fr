@@ -157,3 +157,34 @@ Cette progression vise à soutenir la qualité des projets, le développement pr
 - D. Transfert de fichiers par câble réseau
 
 **Réponses : C et D.**
+
+## Révision TianSemi
+
+1. **Quelles sont les principales activités couvertes par l’ingénierie réseau selon Huawei ?**
+
+2. **Quelles sont les trois grandes dimensions du modèle de compétences d’un ingénieur réseau ? Donne deux exemples pour chacune.**
+
+3. **Explique la progression d’apprentissage allant de la vue d’ensemble aux détails, puis des détails vers la vue d’ensemble.**
+
+4. **Pourquoi le routage et la commutation sont-ils considérés comme les fondations des réseaux informatiques ?**
+
+5. **Quelles différences Huawei établit-il entre les niveaux HCIA-Datacom, HCIP-Datacom et HCIE-Datacom ?**
+
+6. **Une entreprise souhaite déployer un nouveau service réseau. Cite les principales étapes auxquelles un ingénieur réseau peut participer, depuis l’analyse du besoin jusqu’à l’optimisation du réseau.**
+
+### Éléments de réponse
+
+1. Planification, conception, mise en œuvre, tests et dépannage des réseaux.
+
+2. Les trois dimensions sont :
+   - les connaissances professionnelles : protocoles, routage, commutation, sécurité ou technologies sans fil ;
+   - les compétences professionnelles : communication, collaboration, gestion des services, présentation et élaboration de solutions ;
+   - les qualifications de base : apprentissage, collecte d’informations, sens du service et qualités professionnelles.
+
+3. L’ingénieur commence par comprendre le rôle général d’une technologie, étudie ensuite son utilisation, sa configuration, ses mécanismes et ses paquets, puis réutilise ces connaissances détaillées pour planifier, concevoir, déployer, maintenir et optimiser un réseau complet.
+
+4. Le routage permet la communication entre différents réseaux, tandis que la commutation assure principalement les échanges au sein d’un réseau local. Ces deux fonctions rendent possible l’acheminement des données dans la majorité des architectures réseau.
+
+5. HCIA valide les connaissances fondamentales, HCIP couvre des connaissances avancées et des compétences de déploiement, tandis que HCIE atteste une maîtrise théorique solide et la capacité à déployer des solutions complexes ou interdomaines.
+
+6. Analyse des exigences, planification, conception de la solution, sélection des technologies, mise en œuvre, tests, exploitation, maintenance, dépannage et optimisation.

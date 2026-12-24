@@ -65,9 +65,29 @@ Cette segmentation est logique et n'est pas limitée par la position géographiq
 
 Un VLAN participe à la segmentation, mais ne remplace pas à lui seul les contrôles de sécurité de couche 3 ou les politiques d'accès.
 
+## Pratique TianSemi : proposer une segmentation
+
+Une entreprise possède un service Finance, un service Technique et des postes invités, tous raccordés aux mêmes switchs.
+
+1. Proposez un VLAN pour chaque groupe.
+2. Indiquez qui reçoit un broadcast émis par un poste Finance.
+3. Expliquez pourquoi Finance ne peut pas joindre directement Technique à la couche 2.
+4. Identifiez la fonction supplémentaire nécessaire pour autoriser une communication contrôlée entre les deux VLAN.
+
+Résultat attendu : trois domaines de broadcast distincts ; seul le VLAN Finance reçoit son broadcast ; un équipement ou une fonction de couche 3 est nécessaire pour le trafic inter-VLAN.
+
 ## Erreurs fréquentes
 
 - Confondre VLAN et sous-réseau IP : ils sont souvent associés dans une conception, mais l'un segmente la couche 2 et l'autre structure l'adressage de couche 3.
 - Croire que deux hôtes du même VLAN doivent être proches physiquement : l'appartenance est logique.
 - Croire qu'un VLAN route le trafic : le routage inter-VLAN relève de la couche 3.
 - Croire qu'un switch crée automatiquement plusieurs domaines de broadcast : sans configuration VLAN, les ports appartiennent par défaut au VLAN 1 dans le contexte du cours.
+
+## Révision TianSemi
+
+1. Quel problème principal des grands réseaux de couche 2 les VLAN résolvent-ils ?
+2. Pourquoi dit-on qu'un VLAN est un domaine de broadcast ?
+3. Deux hôtes de VLAN différents peuvent-ils communiquer directement à la couche 2 ?
+4. Quels sont les quatre avantages des VLAN cités par Huawei ?
+5. L'appartenance à un VLAN dépend-elle de la position géographique ?
+6. Quelle fonction est nécessaire pour communiquer entre deux VLAN ?

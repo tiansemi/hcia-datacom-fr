@@ -73,3 +73,16 @@ Chaque transformation des services impose au DCN davantage :
 - de mobilité ;
 - de résilience inter-sites ;
 - de capacité pour les flux internes.
+
+## Pratique TianSemi : choisir une phase
+
+Une entreprise possède un site principal, veut reprendre ses transactions à plus de 200 km et déployer rapidement des environnements de test. Proposez une phase multi-site et une phase de déploiement cloud, puis justifiez les choix en séparant continuité, automatisation et coût.
+
+## Révision TianSemi
+
+1. Quelles innovations distinguent les quatre grandes périodes des DC ?
+2. Pourquoi les organisations passent-elles d'un DC unique au multi-site ?
+3. Quel rôle joue un site de reprise distant ?
+4. Quel bénéfice principal apporte la virtualisation ?
+5. Quelle différence existe entre cloud privé et cloud public ?
+6. Pourquoi le réseau doit-il évoluer avec le modèle de déploiement des services ?

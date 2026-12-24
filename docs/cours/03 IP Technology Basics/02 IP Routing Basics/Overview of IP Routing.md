@@ -90,6 +90,15 @@ Pour une destination `192.168.2.2`, une route `192.168.2.0/24` est plus précise
 
 Le routage est **unidirectionnel** : une communication réussie exige aussi des routes valides dans le sens retour.
 
+## Pratique TianSemi : interpréter la table
+
+Supposez trois entrées vers une même zone : `192.168.0.0/16`, `192.168.2.0/24` et `0.0.0.0/0`.
+
+1. Prédisez la route utilisée pour `192.168.2.20`.
+2. Prédisez la route utilisée pour `192.168.9.20`.
+3. Prédisez la route utilisée pour `203.0.113.10`.
+4. Vérifiez avec `display ip routing-table` puis justifiez chaque résultat par la longueur du préfixe.
+
 ## Troubleshooting
 
 | Symptôme | Vérification |
@@ -99,3 +108,12 @@ Le routage est **unidirectionnel** : une communication réussie exige aussi des 
 | Aller fonctionnel, retour impossible | Table de routage de la destination et de chaque saut retour |
 | Route configurée mais absente | Joignabilité du next hop et état de l'interface |
 | Paquet bloqué au dernier saut | Route directe, ARP et état de l'interface locale |
+
+## Révision TianSemi
+
+1. Quelles informations minimales définissent une route ?
+2. Quelles sont les trois méthodes d'obtention des routes ?
+3. Quelle différence existe entre préférence et métrique ?
+4. Pourquoi `192.168.2.0/24` est-il préféré à `192.168.0.0/16` pour `192.168.2.2` ?
+5. Quand des routes à coût égal peuvent-elles être utilisées ?
+6. Pourquoi un ping peut-il échouer malgré une route correcte dans le sens aller ?

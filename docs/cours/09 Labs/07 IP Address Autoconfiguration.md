@@ -125,3 +125,12 @@ Ne recopiez pas l’exemple `10.0.12.105` si votre pool a attribué une autre ad
 | Requête relayée sans réponse | Route retour sur S2 | Ajouter la route vers `192.168.1.0/24` via l’IP réelle de R1. |
 | Passerelle absente | Paramètre du pool | Vérifier `gateway-list`. |
 | Pool inattendu choisi | Réseau de l’interface de réception/relais | Contrôler les préfixes des pools et l’adresse du relais. |
+
+## Révision TianSemi
+
+1. Quelle différence existe entre allocation dynamique et réservation DHCP ?
+2. Pourquoi `dhcp enable` ne suffit-il pas à servir une interface ?
+3. Comment le serveur choisit-il le pool applicable ?
+4. Pourquoi le relais est-il nécessaire pour S1 ?
+5. Quelle route doit exister sur S2 et pourquoi ?
+6. Pourquoi la MAC et l’adresse obtenue par R1 doivent-elles être relevées dans votre propre lab ?

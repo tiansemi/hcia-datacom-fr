@@ -82,3 +82,16 @@ Dans l'architecture illustrée par Huawei :
 - les commutateurs **spine** fournissent la commutation IP rapide du cœur ;
 - les nœuds **leaf** raccordent serveurs, pare-feu, load balancers et autres équipements ;
 - l'architecture exacte dépend du scénario de service.
+
+## Pratique TianSemi : cartographier un DC
+
+Pour un service de commerce en ligne, classez dans L0 à L4 : bâtiment, alimentation, refroidissement, serveurs, stockage, switches, hyperviseur, base de données et application. Tracez ensuite les flux client, application, base de données et sauvegarde en indiquant ceux que transporte le DCN.
+
+## Révision TianSemi
+
+1. Pourquoi une entreprise construit-elle ou loue-t-elle un data center ?
+2. Quels éléments montrent qu'un DC est plus qu'une salle de serveurs ?
+3. Que contiennent les niveaux L0 à L4 ?
+4. Quel est le rôle du DCN entre calcul et stockage ?
+5. Quelle différence existe entre DCI et SAN ?
+6. Quels équipements un leaf peut-il raccorder ?

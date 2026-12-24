@@ -94,6 +94,16 @@ Le nom commun utilisé par les BSS de cet ESS est l’**ESSID**. Dans l’usage 
 
 Le seul SSID ne suffit donc pas à garantir un réseau sûr, stable ou facile à administrer. Il faut aussi choisir une architecture adaptée.
 
+## Pratique TianSemi : lire un déploiement multi-SSID
+
+Un AP diffuse `Employes` et `Invites`. Un second AP diffuse les mêmes noms dans une autre zone.
+
+1. Représentez les quatre VAP.
+2. Attribuez un BSSID distinct à chacun.
+3. Regroupez les deux BSS `Employes` dans un ESS et les deux BSS `Invites` dans un autre.
+4. Expliquez pourquoi les deux SSID peuvent être identiques d’un AP à l’autre alors que les BSSID doivent rester différents.
+5. Indiquez ce que la station voit et ce que l’infrastructure doit distinguer.
+
 ## Erreurs de compréhension fréquentes
 
 | Confusion | Correction |
@@ -102,3 +112,14 @@ Le seul SSID ne suffit donc pas à garantir un réseau sûr, stable ou facile à
 | « Un AP ne fournit qu’un WLAN. » | Plusieurs VAP permettent plusieurs SSID sur un même AP. |
 | « Un ESS est la couverture d’un seul AP. » | Un ESS regroupe plusieurs BSS partageant le même SSID. |
 | « Deux AP d’un même ESS ont le même BSSID. » | Ils partagent le SSID, mais chaque VAP conserve son propre BSSID. |
+
+## Révision TianSemi
+
+1. Quelles sont les quatre fonctions principales d’un SSID ?
+2. Pourquoi crée-t-on plusieurs VAP sur un même AP ?
+3. De quels éléments un BSS est-il constitué ?
+4. Pourquoi le BSSID doit-il être unique ?
+5. Quelle différence existe entre SSID et BSSID ?
+6. Comment un ESS étend-il la couverture d’un WLAN ?
+7. Pourquoi plusieurs BSS d’un ESS partagent-ils un SSID mais pas un BSSID ?
+8. Pourquoi la seule configuration d’un SSID ne garantit-elle pas un WLAN sûr et stable ?

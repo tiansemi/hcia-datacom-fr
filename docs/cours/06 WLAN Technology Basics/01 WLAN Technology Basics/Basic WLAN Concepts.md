@@ -72,6 +72,10 @@ Une interférence est un signal indésirable occupant la même bande que le WLAN
 
 Lorsque plusieurs stations veulent émettre, elles doivent attendre et reculer après collision. Cela augmente le temps d'attente et diminue la capacité utile. L'utilisation du canal correspond au rapport entre le temps occupé et la période observée ; une forte occupation n'est donc pas automatiquement synonyme de données utiles élevées.
 
+## Pratique TianSemi : plan 2,4 GHz
+
+Dessinez trois points d'accès voisins. Attribuez les canaux 1, 6 et 11, puis ajoutez un quatrième AP. Expliquez pourquoi la réutilisation doit tenir compte de la distance, de la puissance reçue et des interférences. Listez ensuite trois sources non-Wi-Fi à rechercher lors d'un diagnostic.
+
 ## Troubleshooting conceptuel
 
 | Observation | Hypothèse |
@@ -80,3 +84,13 @@ Lorsque plusieurs stations veulent émettre, elles doivent attendre et reculer a
 | Dégradation localisée près d'un équipement | Source non-Wi-Fi possible. |
 | Plusieurs AP voisins sur le même canal | Contention et interférence co-canal. |
 | Couverture courte en fréquence élevée | Longueur d'onde, atténuation et obstacles à considérer. |
+
+## Révision TianSemi
+
+1. Quel est le rôle du codage canal ?
+2. Quelle relation lie fréquence et longueur d'onde ?
+3. Comment la phase de deux signaux peut-elle modifier le signal reçu ?
+4. Qu'est-ce qu'une porteuse ?
+5. Quelle différence existe entre bande de fréquences et canal ?
+6. Pourquoi utilise-t-on traditionnellement 1, 6 et 11 en 2,4 GHz ?
+7. Comment une interférence augmente-t-elle le temps d'attente radio ?

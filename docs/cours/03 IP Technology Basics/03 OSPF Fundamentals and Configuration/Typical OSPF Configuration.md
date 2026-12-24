@@ -117,6 +117,16 @@ Sans `always`, la commande annonce normalement une route par défaut seulement s
 4. Routes OSPF calculées puis actives dans la table IP.
 5. Ping sourcé pour valider aussi le retour.
 
+## Mini-lab TianSemi
+
+1. Construisez un triangle R1–S1–S2 avec une loopback /32 par équipement.
+2. Configurez OSPF aire 0 et des Router ID égaux aux loopbacks.
+3. Vérifiez les trois voisinages et les routes apprises.
+4. Activez HMAC-SHA256 sur un seul côté : observez la perte du voisin, puis corrigez l'autre côté.
+5. Faites annoncer une route par défaut depuis R1 et vérifiez-la sur les deux autres équipements.
+6. Modifiez le coût d'une interface pour forcer le trajet alternatif.
+7. Validez le chemin par `tracert` et remettez le coût initial.
+
 ## Troubleshooting
 
 | Symptôme | Contrôle prioritaire |
@@ -128,3 +138,14 @@ Sans `always`, la commande annonce normalement une route par défaut seulement s
 | Mauvais chemin | Somme des coûts des interfaces de sortie |
 | Route par défaut absente | Existence locale de la défaut ou usage de `always` |
 | Une aire isolée | ABR connecté à l'aire 0 et affectation correcte des liens |
+
+## Révision TianSemi
+
+1. Quelle différence existe entre process ID et Router ID ?
+2. Comment la commande `network` détermine-t-elle les interfaces OSPF ?
+3. Quelle wildcard correspond à une adresse précise, un /30 et un /24 ?
+4. Pourquoi la référence de bande passante doit-elle être cohérente dans le domaine ?
+5. Quel effet produit une priorité DR égale à 0 ?
+6. Pourquoi une authentification configurée sur un seul côté coupe-t-elle le voisinage ?
+7. Que change le paramètre `always` de `default-route-advertise` ?
+8. Dans quel ordre vérifier OSPF après configuration ?

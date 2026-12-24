@@ -187,3 +187,31 @@ L’optimisation n’est pas une réparation ponctuelle. Elle analyse les tendan
 - expérience utilisateur : mesure proactive, retours utilisateurs et protection des usages critiques.
 
 Les plateformes d’analyse et les mécanismes d’optimisation automatique peuvent compléter les configurations statiques lorsque la complexité augmente. Toute optimisation doit néanmoins conserver une mesure avant/après et une possibilité de retour.
+
+## Pratique TianSemi : dossier de projet d’un campus de 200 utilisateurs
+
+Produisez un mini-dossier pour le cas Huawei :
+
+1. reformulez les cinq exigences métier et ajoutez un critère de recette mesurable pour chacune ;
+2. dessinez l’architecture à deux couches avec `R1`, `Core-S1`, `WAC1`, quatre commutateurs d’accès et un AP invité ;
+3. construisez les tableaux VLAN et IP à partir des valeurs officielles ;
+4. indiquez le mode d’attribution de chaque catégorie d’adresse ;
+5. décrivez le routage interne, la route de sortie et le mode de transfert WLAN ;
+6. rédigez cinq règles de sécurité, dont isolation invités, DHCP snooping et administration restreinte ;
+7. préparez une recette comprenant tests positifs, tests de refus et test de basculement ;
+8. ajoutez une procédure de sauvegarde, un indicateur d’exploitation et un objectif d’optimisation.
+
+Le livrable doit permettre à une autre personne de relier chaque exigence à un choix de conception puis à une preuve de recette.
+
+## Révision TianSemi
+
+1. Quelles sont les quatre phases du cycle de vie d’un campus ?
+2. Pourquoi les exigences métier doivent-elles être associées à des critères de recette ?
+3. Quelle architecture Huawei retient-il pour l’entreprise d’environ 200 employés ?
+4. Quelle différence existe entre VLAN de gestion, d’interconnexion et de service ?
+5. Quelles adresses sont statiques et lesquelles sont attribuées par DHCP dans le cas étudié ?
+6. Comment le routage interne et le routage de sortie sont-ils conçus ?
+7. Que signifie une architecture WLAN hors chemin de couche 3 avec transfert direct ?
+8. Quels tests faut-il réaliser avant d’accepter le réseau ?
+9. Quelle différence existe entre O&M et optimisation ?
+10. Comment relier une configuration à une exigence de conception ?

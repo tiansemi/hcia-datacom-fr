@@ -90,3 +90,21 @@ Différences essentielles avec IPv4 :
 - adresses source et destination de 128 bits.
 
 `Next Header` désigne soit le premier en-tête d'extension, soit le protocole supérieur. Chaque extension pointe à son tour vers la suivante. La plupart sont traitées par la destination ; Hop-by-Hop Options fait exception et doit être examiné sur le chemin.
+
+## Pratique TianSemi
+
+1. Développez `2001:DB8::32A:0:0:2D70` sur huit groupes.
+2. Compressez `FE80:0000:0000:0000:0212:34FF:FE56:789A`.
+3. Classez `::`, `::1`, `FE80::1`, `FD12::1`, `2001:DB8::1` et `FF02::1`.
+4. Pour une adresse finissant par `ABCD:EF12`, déduisez les 24 derniers bits de son groupe solicited-node.
+5. Comparez les champs TTL/Protocol IPv4 aux champs Hop Limit/Next Header IPv6.
+
+## Révision TianSemi
+
+1. Quelles limites d'IPv4 motivent le passage à IPv6 ?
+2. Quelles règles permettent de compresser une adresse IPv6 ?
+3. Quelles sont les portées de `FE80::/10`, `FD00::/8` et `2000::/3` ?
+4. Pourquoi IPv6 n'a-t-il pas besoin de broadcast pour NDP ?
+5. Comment une MAC peut-elle produire un Interface ID EUI-64 ?
+6. Quels sont les huit champs de l'en-tête de base IPv6 ?
+7. Quelles fonctions IPv4 ont été supprimées ou déplacées dans IPv6 ?

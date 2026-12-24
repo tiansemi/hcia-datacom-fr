@@ -103,3 +103,12 @@ Pour industrialiser, ajoutez `try/finally`, journalisation, timeout par commande
 - `SSHException` sur la clé : valider l’empreinte et alimenter `known_hosts`.
 - Sortie vide/incomplète : attendre l’invite, tester `recv_ready()` et lire en boucle.
 - Script bloqué sur `---- More ----` : désactiver temporairement la pagination.
+
+## Révision TianSemi
+
+1. Pourquoi tester SSH manuellement avant le script ?
+2. Quel rôle joue `invoke_shell()` ?
+3. Pourquoi `AutoAddPolicy` est-il risqué ?
+4. Comment éviter de stocker le mot de passe dans Git ?
+5. Pourquoi les `sleep` fixes sont-ils fragiles ?
+6. Comment envoyer une liste de commandes tout en vérifiant chaque résultat ?

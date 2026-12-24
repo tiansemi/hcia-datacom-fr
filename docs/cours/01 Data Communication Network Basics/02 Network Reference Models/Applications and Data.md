@@ -108,3 +108,50 @@ La première compétence recherchée est de savoir identifier :
 - les applications qui produisent ou consomment les données ;
 - les modules réseau présents sur les extrémités ;
 - les équipements intermédiaires qui assurent le transfert.
+
+## Mise en situation TianSemi
+
+### Scénario
+
+Un utilisateur ouvre une page web depuis son ordinateur. Le serveur est hébergé sur un autre réseau et le trafic traverse un switch local ainsi que plusieurs routeurs.
+
+### Travail demandé
+
+Sans utiliser de commande, reproduire le trajet suivant sur papier ou dans un outil de dessin :
+
+```text
+Navigateur -> pile TCP/IP -> pilote de carte réseau
+           -> switch -> routeur(s) -> switch
+           -> pilote de carte réseau -> pile TCP/IP -> serveur web
+```
+
+Pour chaque élément, indiquer s'il :
+
+1. produit ou interprète l'information ;
+2. prépare ou traite les données ;
+3. transfère les données vers l'étape suivante.
+
+### Résultat attendu
+
+- Les applications cliente et serveur donnent un sens aux données.
+- Les piles TCP/IP et les pilotes assurent le traitement réseau sur les extrémités.
+- Les switchs et les routeurs assurent le transfert dans le réseau intermédiaire.
+- L'ensemble constitue un processus de transmission de bout en bout.
+
+## Révision TianSemi
+
+1. **Pourquoi les applications constituent-elles le point de départ de cette unité ?**
+2. **Quelle différence faut-il établir entre information et données ?**
+3. **Pourquoi une conversion est-elle nécessaire entre l'humain et l'ordinateur ?**
+4. **Quelle différence existe-t-il entre génération des données et transmission des données ?**
+5. **Quels modules sont présents sur le client et sur le serveur dans l'exemple Huawei ?**
+6. **Pourquoi l'ingénieur réseau doit-il adopter une vision de bout en bout ?**
+
+### Éléments de réponse
+
+1. Les applications répondent aux besoins humains et génèrent l'information qui devra ensuite être représentée et transportée sous forme de données.
+2. L'information correspond au contenu compréhensible et à son sens ; les données sont sa représentation exploitable par un système informatique.
+3. L'ordinateur traite des données numériques composées de `0` et de `1`, tandis que l'utilisateur a besoin d'une représentation comme du texte, une image, un son ou une vidéo.
+4. La génération représente l'information sous forme de données ; la transmission transporte ces données entre des équipements.
+5. Chaque extrémité comporte une application, une pile TCP/IP et un pilote de carte réseau : navigateur côté client et programme serveur web côté serveur.
+6. Parce que la communication dépend de plusieurs modules et équipements successifs entre l'application cliente et l'application serveur.

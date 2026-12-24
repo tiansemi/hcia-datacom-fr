@@ -447,3 +447,14 @@ Le Lab Guide fait appliquer les opérations essentielles de cette unité :
 | mise à niveau non appliquée | vérifier le logiciel et le correctif du prochain démarrage avec `display startup` |
 
 Les commandes de redémarrage, d'effacement de configuration et de remplacement logiciel ont un impact élevé. Elles doivent rester limitées au lab ou à une procédure de changement validée.
+
+## Révision TianSemi
+
+1. Comment reconnaître les vues utilisateur, système et interface à partir de leur prompt ?
+2. Quelle différence existe entre `quit`, `return` et `Ctrl+Z` ?
+3. Comment utiliser l'aide complète, l'aide partielle et la touche Tab ?
+4. Que signifient les erreurs `Incomplete command`, `Ambiguous command` et `Wrong parameter` ?
+5. Quelle différence faut-il établir entre configuration courante et configuration du prochain démarrage ?
+6. Pourquoi faut-il exécuter `save` avant un redémarrage planifié ?
+7. Quelles commandes permettent de vérifier la configuration active et les fichiers de démarrage ?
+8. Pourquoi les opérations d'effacement et de mise à niveau doivent-elles être réalisées dans un environnement contrôlé ?

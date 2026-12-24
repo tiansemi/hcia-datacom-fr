@@ -90,6 +90,15 @@ Par défaut, une sous-interface de couche 3 n'accepte pas les trames taguées sa
 
 L'adresse VLANIF sert de passerelle aux hôtes du VLAN correspondant. La VLANIF passe `Up` lorsqu'au moins une interface physique autorisant ce VLAN est opérationnelle.
 
+## Mini-lab TianSemi
+
+1. Créez les VLAN 10 et 20 et placez un terminal dans chacun.
+2. Testez d'abord l'isolation de couche 2.
+3. Implémentez une solution par sous-interfaces dot1q et vérifiez `ping` puis `tracert`.
+4. Supprimez cette solution et créez deux VLANIF sur le switch de couche 3.
+5. Comparez les routes directes avant et après l'adressage.
+6. Arrêtez le dernier port actif d'un VLAN et observez l'état de la VLANIF et de sa route.
+
 ## Troubleshooting
 
 | Symptôme | Contrôle prioritaire |
@@ -99,3 +108,12 @@ L'adresse VLANIF sert de passerelle aux hôtes du VLAN correspondant. La VLANIF 
 | VLANIF Down | VLAN créé et au moins un port de ce VLAN Up |
 | Un VLAN fonctionne, l'autre non | Adressage de la passerelle et association VLAN/port |
 | Dernier saut inaccessible | ARP vers l'hôte et masque du segment |
+
+## Révision TianSemi
+
+1. Quelles conditions créent et maintiennent une route directe ?
+2. Quelles routes la configuration d'une adresse d'interface génère-t-elle dans le lab ?
+3. Pourquoi une route directe disparaît-elle lorsque l'interface tombe ?
+4. Quel est le rôle de `dot1q termination vid` ?
+5. Quand une interface VLANIF passe-t-elle Up ?
+6. Quelle solution inter-VLAN utilise le moins d'interfaces physiques de routeur ?

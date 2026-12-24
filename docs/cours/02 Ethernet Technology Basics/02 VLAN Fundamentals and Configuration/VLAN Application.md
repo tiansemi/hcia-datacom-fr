@@ -74,3 +74,12 @@ Chaque VLAN devient un groupe de travail virtuel séparé à la couche 2, tandis
 | Le VLAN de gestion est-il réservé ? | Mélange du trafic utilisateur et d'administration |
 | Les VID et sous-réseaux sont-ils documentés ? | Erreurs de maintenance |
 | Le routage inter-VLAN est-il explicitement prévu ? | Attente incorrecte de communication entre VLAN |
+
+## Révision TianSemi
+
+1. Quels trois critères de planification VLAN Huawei propose-t-il ?
+2. Pourquoi utiliser des VID consécutifs et documentés ?
+3. Comment regrouper un même département présent dans plusieurs bâtiments ?
+4. Pourquoi prévoir un VLAN de gestion distinct ?
+5. Dans le scénario multi-entreprises, quel mécanisme assure l'isolation de couche 2 ?
+6. Quel équipement ou quelle fonction permet ensuite l'accès à Internet ?

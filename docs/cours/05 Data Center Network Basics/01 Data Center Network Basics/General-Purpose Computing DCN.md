@@ -69,3 +69,23 @@ EVPN fournit un plan de contrôle à VXLAN pour découvrir les VTEP et annoncer 
 - l'**underlay** est le réseau IP routé qui assure la connectivité entre VTEP ;
 - l'**overlay** contient les réseaux VXLAN des utilisateurs ;
 - les utilisateurs voient leur réseau virtuel, pas la topologie physique sous-jacente.
+
+## Pratique TianSemi : concevoir une fabric
+
+Pour six racks de serveurs :
+
+1. placez deux leaf par groupe de serveurs et au moins deux spines ;
+2. dessinez les connexions full-mesh leaf-spine ;
+3. ajoutez M-LAG pour un serveur critique ;
+4. attribuez deux VNI à deux tenants ;
+5. identifiez underlay, overlay, VTEP et plan de contrôle EVPN.
+
+## Révision TianSemi
+
+1. Pourquoi une requête web produit-elle beaucoup de trafic east-west ?
+2. Quelle limitation de STP DCN 2.0 corrige-t-il ?
+3. Comment spine-leaf permet-il l'extension de capacité ?
+4. Quel problème M-LAG résout-il au raccordement des serveurs ?
+5. Pourquoi VXLAN dépasse-t-il l'échelle des VLAN ?
+6. Quelle différence existe entre underlay et overlay ?
+7. Quel rôle EVPN et le contrôleur SDN jouent-ils ?

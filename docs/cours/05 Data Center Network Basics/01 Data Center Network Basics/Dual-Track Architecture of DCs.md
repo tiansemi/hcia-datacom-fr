@@ -60,3 +60,16 @@ Une conception correcte commence par le profil réel des charges :
 4. définir les limites de faute et de performance ;
 5. mutualiser seulement les composants qui ne compromettent pas ces limites ;
 6. mettre en place une orchestration et une supervision unifiées.
+
+## Pratique TianSemi : répartir les services
+
+Classez les éléments suivants entre voie générale, voie intelligente et infrastructure partagée : portail web, base clients, cluster d'entraînement GPU, stockage HPC, alimentation, refroidissement et plateforme d'orchestration. Pour chaque choix, justifiez l'exigence dominante et le risque d'une fabric unique.
+
+## Révision TianSemi
+
+1. Que signifie « coexistence physique avec isolation logique » ?
+2. Pourquoi les deux plans réseau restent-ils séparés ?
+3. Quelles infrastructures peuvent être mutualisées ?
+4. Quelles exigences distinguent les deux voies ?
+5. Quel avantage apporte l'orchestration unifiée ?
+6. Pourquoi une voie ne peut-elle pas simplement remplacer l'autre ?

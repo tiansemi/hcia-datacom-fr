@@ -93,3 +93,13 @@ Contrôlez :
 | Traduction correcte, serveur muet | Route interne, service en écoute et pare-feu du serveur. |
 | Réponse avec mauvaise source | Session NAT et symétrie du chemin retour. |
 | Application à ports dynamiques en échec | Besoin éventuel d'un ALG, selon le protocole. |
+
+## Révision TianSemi
+
+1. Quel besoin distingue destination NAT de source NAT ?
+2. Qu'est-ce qu'une association NAT Server ?
+3. Quelle différence existe entre server mapping table et session table ?
+4. Pourquoi faut-il limiter une publication au protocole et au port requis ?
+5. Quels champs la règle d'exemple `1.1.1.1:8080 → 192.168.1.1:80` modifie-t-elle ?
+6. Que faut-il vérifier si la traduction est visible mais que le serveur ne répond pas ?
+7. Pourquoi le chemin retour doit-il repasser par le même équipement NAT ?

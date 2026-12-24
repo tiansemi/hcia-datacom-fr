@@ -80,6 +80,15 @@ Elle est typiquement placée sur un équipement de sortie d'entreprise vers un f
 
 Spécifier l'adresse source dans `ping -a` teste explicitement le retour vers le réseau choisi. Un ping sans source peut sélectionner l'adresse de l'interface de sortie et masquer l'absence d'une route retour vers une loopback.
 
+## Mini-lab TianSemi inspiré du lab officiel
+
+1. Reliez trois équipements en triangle et créez une loopback /32 sur chacun.
+2. Vérifiez les routes directes et tentez un ping sourcé entre loopbacks : il doit échouer sans routes distantes.
+3. Ajoutez des routes statiques dans les deux sens.
+4. Vérifiez leur présence avec `display ip routing-table protocol static`.
+5. Remplacez une route spécifique par une route par défaut sur l'équipement d'extrémité.
+6. Utilisez `tracert -a` pour confirmer le chemin réellement suivi.
+
 ## Troubleshooting
 
 | Symptôme | Cause probable | Action |
@@ -89,3 +98,12 @@ Spécifier l'adresse source dans `ping -a` teste explicitement le retour vers le
 | Mauvaise route utilisée | Une route plus spécifique existe | Appliquer le longest prefix match |
 | Route par défaut ignorée | Une entrée plus précise correspond | Comportement normal ; examiner cette entrée |
 | Ping non sourcé réussi, sourcé échoue | Retour absent vers l'adresse source choisie | Ajouter ou corriger la route retour |
+
+## Révision TianSemi
+
+1. Dans quels réseaux les routes statiques sont-elles particulièrement adaptées ?
+2. Pourquoi faut-il indiquer le prochain saut sur une interface Ethernet ?
+3. Quelles conditions permettent l'installation d'une route statique ?
+4. Quand la route `0.0.0.0/0` est-elle utilisée ?
+5. Pourquoi un ping peut-il échouer après la configuration de la route aller ?
+6. Quel intérêt présente un ping avec une adresse source imposée ?

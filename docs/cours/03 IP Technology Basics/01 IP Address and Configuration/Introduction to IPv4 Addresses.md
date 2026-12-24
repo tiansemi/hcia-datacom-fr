@@ -89,3 +89,22 @@ Les adresses privées peuvent être réutilisées dans des réseaux internes. El
 | `169.254.0.0/16` | Adresse link-local temporaire si l'obtention automatique échoue |
 
 Un paquet destiné à une adresse loopback ne quitte pas l'équipement.
+
+## Pratique TianSemi : calcul élémentaire
+
+Pour `172.16.10.1/16` :
+
+- réseau : `172.16.0.0` ;
+- broadcast : `172.16.255.255` ;
+- plage utilisable : `172.16.0.1` à `172.16.255.254` ;
+- hôtes utilisables : `2^16 - 2 = 65534`.
+
+## Révision TianSemi
+
+1. Que représente une adresse IPv4 sur un équipement ?
+2. Comment le masque distingue-t-il partie réseau et partie hôte ?
+3. Quelles classes historiques sont assignables aux hôtes ?
+4. Comment calculer réseau, broadcast et nombre d'hôtes ?
+5. Quelles sont les trois plages privées ?
+6. Quelle différence existe entre `0.0.0.0`, `127.0.0.0/8` et `169.254.0.0/16` ?
+7. Quel est le rôle d'une passerelle ?

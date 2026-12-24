@@ -106,3 +106,27 @@ Face à une topologie, procédez dans cet ordre :
 4. distinguer sortie, centre de données et gestion ;
 5. relever les frontières où doivent s’appliquer routage, sécurité et supervision ;
 6. vérifier que l’architecture correspond à l’échelle et aux besoins réels.
+
+## Pratique TianSemi : cartographier un campus
+
+Choisissez un petit site réel ou imaginaire : école, bureau, boutique ou agence.
+
+1. Dessinez le périmètre administré et les connexions externes.
+2. Listez les utilisateurs, terminaux, serveurs et services attendus.
+3. Placez les équipements dans les couches accès, agrégation et cœur ; si une couche n’est pas nécessaire, justifiez son absence.
+4. Identifiez les zones sortie, centre de données et gestion.
+5. Associez à chaque frontière les technologies utiles : VLAN, STP, OSPF, NAT, ACL, SSH ou SNMP.
+6. Simulez la panne d’un équipement et expliquez comment la structure choisie aide à localiser l’impact.
+
+Le livrable est une topologie annotée accompagnée d’une courte justification de l’architecture.
+
+## Révision TianSemi
+
+1. Quels critères permettent de définir un réseau de campus selon Huawei ?
+2. Pourquoi plusieurs domaines d’administration peuvent-ils correspondre à plusieurs campus sur un même site ?
+3. Quels bénéfices apporte une conception hiérarchique ?
+4. Quelle différence existe entre une couche réseau et une zone fonctionnelle ?
+5. Quel est le rôle respectif des couches accès, agrégation et cœur ?
+6. Quelles fonctions assurent les zones de sortie, de centre de données et de gestion ?
+7. Quels repères Huawei distinguent petit, moyen et grand campus ?
+8. Pourquoi NAT, STP, OSPF et SNMP ne sont-ils pas nécessairement déployés au même endroit ?

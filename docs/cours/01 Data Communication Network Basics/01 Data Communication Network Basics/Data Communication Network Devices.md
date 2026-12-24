@@ -134,3 +134,10 @@ Les LPU communiquent par l'intermédiaire des SFU. Une architecture modulaire es
 Dans un équipement fixe, les modules de service sont intégrés au châssis. Le support cite notamment le châssis, les alimentations, les ventilateurs et la Switch Control Unit. Ces équipements sont courants à l'accès ou dans les petits réseaux d'entreprise.
 
 Le S5755-H présenté dans le cours possède notamment des ports d'accès, des ports haut débit, un port console, un port USB et un port de management. Le bouton PNP peut provoquer une réinitialisation ou un retour aux paramètres usine ; Huawei signale explicitement le risque d'interruption de service.
+
+## Révision TianSemi
+
+1. Quelle différence fondamentale existe entre le transfert réalisé par un switch et celui réalisé par un routeur ?
+2. Quel est le rôle du WAC dans une architecture Fit AP ?
+3. Pourquoi un switch modulaire est-il généralement placé au cœur du réseau ?
+4. Quelles cartes assurent respectivement le contrôle, la commutation et le traitement des paquets dans l'exemple modulaire ?

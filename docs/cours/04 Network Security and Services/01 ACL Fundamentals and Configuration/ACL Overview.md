@@ -63,3 +63,22 @@ Cette distinction est essentielle : `permit` ou `deny` dans une règle ne suffit
 5. Identifier le module qui appliquera le résultat.
 6. Choisir l'interface et la direction où le trafic sera observé.
 7. Tester les flux autorisés et interdits.
+
+## Pratique TianSemi
+
+Pour un serveur financier `192.168.254.10`, concevez sans configurer :
+
+1. la règle métier : R&D interdit, direction autorisée ;
+2. les sources et destination à reconnaître ;
+3. le type d'ACL requis ;
+4. l'endroit où la politique sera appliquée ;
+5. les tests positifs et négatifs à exécuter.
+
+## Révision TianSemi
+
+1. Quel problème une ACL résout-elle ?
+2. Quels éléments composent une règle ACL ?
+3. Pourquoi `permit` ne signifie-t-il pas toujours « transmettre » à lui seul ?
+4. Quels modules peuvent invoquer une ACL ?
+5. Pourquoi l'emplacement et la direction d'application comptent-ils ?
+6. Quels tests faut-il prévoir avant de déployer un filtre ?

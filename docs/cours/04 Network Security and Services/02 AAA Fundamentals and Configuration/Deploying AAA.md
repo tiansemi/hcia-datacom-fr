@@ -101,3 +101,13 @@ Lorsqu'une connexion AAA échoue, vérifier dans cet ordre :
 4. la présence du compte local ou la disponibilité du serveur distant ;
 5. les droits retournés ou configurés ;
 6. le service d'accès autorisé pour l'utilisateur.
+
+## Révision TianSemi
+
+1. Pourquoi Huawei sépare-t-il les schémas d'authentification, d'autorisation et d'accounting ?
+2. Dans quel cas la méthode d'authentification suivante est-elle essayée ?
+3. Que se passe-t-il si un serveur AAA répond explicitement par un refus ?
+4. Quel élément limite les commandes d'un administrateur authentifié localement ?
+5. Quelles configurations un domaine AAA peut-il associer ?
+6. Quel domaine global s'applique par défaut à un administrateur ?
+7. Comment le nom `alice@datacom` est-il interprété avec les paramètres par défaut ?

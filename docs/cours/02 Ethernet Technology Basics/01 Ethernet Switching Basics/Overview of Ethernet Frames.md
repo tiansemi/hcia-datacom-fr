@@ -118,6 +118,25 @@ Une adresse MAC multicast identifie un groupe de nœuds. Hors adresse de broadca
 | Broadcast | Tous les nœuds du domaine | `FF-FF-FF-FF-FF-FF` |
 | Multicast | Un groupe de nœuds | `01-80-C2-00-00-01` |
 
+## Pratique TianSemi : décoder une trame
+
+Analysez l'en-tête Ethernet II suivant :
+
+```text
+DMAC  FF-FF-FF-FF-FF-FF
+SMAC  00-1E-10-DD-DD-02
+Type  0x0806
+```
+
+Répondez aux questions :
+
+1. Quel est le mode de livraison de la trame ?
+2. Quelle interface est l'émetteur ?
+3. Quel protocole est encapsulé ?
+4. Quels équipements du domaine de broadcast doivent examiner la trame ?
+
+Résultat attendu : il s'agit d'une trame de broadcast émise par `00-1E-10-DD-DD-02`, transportant ARP ; toutes les interfaces du même domaine de broadcast la reçoivent et examinent son contenu.
+
 ## Troubleshooting : vérifier le bon champ
 
 | Symptôme ou question | Champ à examiner |
@@ -127,3 +146,13 @@ Une adresse MAC multicast identifie un groupe de nœuds. Hors adresse de broadca
 | Le contenu est-il IPv4 ou ARP ? | Type |
 | Une corruption a-t-elle été détectée ? | FCS |
 | La charge dépasse-t-elle la MTU habituelle ? | Taille du champ de données |
+
+## Révision TianSemi
+
+1. Quels sont les cinq champs principaux d'une trame Ethernet II ?
+2. À quels protocoles correspondent `0x0800` et `0x0806` ?
+3. Pourquoi une trame Ethernet possède-t-elle une taille minimale de 64 octets ?
+4. Quelle différence de rôle existe entre une adresse IP et une adresse MAC ?
+5. Comment reconnaît-on l'adresse MAC de broadcast ?
+6. Une adresse MAC multicast peut-elle être utilisée comme adresse source ?
+7. Quel organisme attribue l'OUI et quelle est sa longueur ?

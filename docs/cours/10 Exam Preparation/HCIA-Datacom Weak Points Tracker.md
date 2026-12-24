@@ -111,3 +111,12 @@ Cocher une note comme lue n’est pas une preuve.
 
 - Puis-je choisir entre SNMP, NETCONF, RESTCONF et SSH selon le besoin ?
 - Puis-je isoler une panne sans modifier plusieurs couches à la fois ?
+
+## Révision TianSemi
+
+1. Pourquoi une moyenne globale peut-elle masquer un blocage critique ?
+2. Quelle différence existe entre une erreur de commande et une erreur d’interprétation ?
+3. Pourquoi faut-il un retest différé avant de déclarer un point maîtrisé ?
+4. Comment transformer une erreur de quiz en preuve pratique ?
+5. Quel point faible actuel bloque le plus grand nombre de domaines ?
+6. Quelle est la prochaine action précise, réalisable et mesurable ?

@@ -93,3 +93,25 @@ Le premier critère qui diffère décide. Il ne faut pas additionner ou pondére
 - **Alternate port** : port qui n'est ni root ni designated et qui est bloqué pour supprimer la boucle.
 
 Tous les ports du root bridge sont généralement designated. Le root bridge ne possède pas de root port.
+
+## Pratique TianSemi : comparer deux BPDU
+
+Comparez :
+
+```text
+BPDU A : Root ID 4096.AAAA, RPC 20000, Bridge ID 8192.BBBB, Port ID 128.1
+BPDU B : Root ID 4096.AAAA, RPC 10000, Bridge ID 32768.CCCC, Port ID 128.2
+```
+
+La BPDU B est supérieure : les Root ID sont identiques, puis son RPC est plus faible. Les champs Bridge ID et Port ID ne sont plus examinés.
+
+## Révision TianSemi
+
+1. De quels champs se compose un BID ?
+2. Comment départage-t-on deux switchs ayant la même priorité de pont ?
+3. Quelle relation existe entre bande passante et coût STP ?
+4. Qu'est-ce que le Root Path Cost ?
+5. De quels champs se compose un PID ?
+6. Quels sont les deux types de BPDU présentés ?
+7. Dans quel ordre compare-t-on les quatre informations déterminantes d'une BPDU ?
+8. Quelles sont les valeurs par défaut de Hello Time, Max Age et Forward Delay ?

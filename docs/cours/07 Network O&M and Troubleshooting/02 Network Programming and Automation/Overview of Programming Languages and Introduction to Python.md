@@ -113,3 +113,26 @@ else:
 | Méthode | Fonction définie dans une classe | `device.backup_config()`. |
 
 Le paramètre `self` représente l’instance dans une méthode. Un module importé exécute ses instructions de niveau supérieur ; protégez le point d’entrée avec `if __name__ == "__main__":` lorsque nécessaire.
+
+## Pratique TianSemi : inventaire minimal
+
+Écrivez un script qui :
+
+1. stocke trois équipements sous forme de dictionnaires ;
+2. définit une fonction `validate_device()` contrôlant nom, adresse et rôle ;
+3. parcourt l’inventaire avec une boucle ;
+4. affiche uniquement les entrées valides ;
+5. place l’exécution dans une fonction `main()` ;
+6. ajoute une docstring et des noms explicites ;
+7. provoque volontairement une erreur d’indentation puis corrigez-la.
+
+## Révision TianSemi
+
+1. Quelle différence existe entre langage compilé et interprété ?
+2. Quel rôle remplissent bytecode et PVM ?
+3. Quels avantages et limite principale de Python le support présente-t-il ?
+4. Quand utiliser le mode interactif ou le mode script ?
+5. Quelles règles s’appliquent aux identifiants ?
+6. Pourquoi l’indentation est-elle obligatoire en Python ?
+7. Quelle différence existe entre fonction, module, classe et méthode ?
+8. Pourquoi éviter du code actif non protégé lors de l’import d’un module ?

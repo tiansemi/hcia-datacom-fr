@@ -89,6 +89,36 @@ Une ACL peut limiter les clients autorisés :
 [R1] ftp server acl 2001
 ```
 
+## Mini-lab TianSemi : gérer une configuration
+
+Topologie du Lab Guide : S1 client `10.0.12.1/24`, R1 serveur `10.0.12.2/24`.
+
+1. Sauvegardez `test1.cfg` sur S1 et `test2.cfg` sur R1.
+2. Configurez R1 comme serveur FTP et créez l'utilisateur limité au répertoire prévu.
+3. Depuis S1, connectez-vous :
+
+```text
+<S1> ftp 10.0.12.2
+```
+
+4. Dans la vue FTP, exercez les opérations :
+
+```text
+[ftp] ascii
+[ftp] get test2.cfg
+[ftp] put test1.cfg
+[ftp] bye
+```
+
+5. Vérifiez sur chaque équipement :
+
+```text
+<S1> dir | include test
+<R1> dir | include test
+```
+
+Ne supprimez un fichier qu'après sauvegarde et validation du chemin. Pour une mise en pratique moderne, reproduisez ensuite l'objectif avec SFTP.
+
 ## Troubleshooting
 
 | Symptôme | Vérification |
@@ -98,3 +128,13 @@ Une ACL peut limiter les clients autorisés :
 | Connexion acceptée mais accès impossible | Répertoire FTP autorisé et niveau de privilège. |
 | Liste ou transfert bloqué | Mode actif/passif et filtrage de la connexion de données. |
 | Fichier corrompu | Mode ASCII/binaire, espace disponible et intégrité du fichier. |
+
+## Révision TianSemi
+
+1. Pourquoi FTP utilise-t-il deux connexions TCP ?
+2. Quel port porte la connexion de contrôle ?
+3. Qui initie la connexion de données en mode actif ?
+4. Pourquoi le mode passif traverse-t-il souvent mieux un pare-feu côté client ?
+5. Quand faut-il sélectionner le mode binaire ?
+6. Quelles propriétés AAA sont indispensables à un utilisateur FTP Huawei ?
+7. Pourquoi faut-il préférer SFTP sur un réseau de production ?

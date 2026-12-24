@@ -186,3 +186,27 @@ Huawei indique qu’une utilisation de canal devrait généralement rester sous 
 | AP absent du WAC | État et fail record | IP, CAPWAP, auth, licence, matériel. |
 | STA refusée | Station fail record | Sécurité, limites et listes. |
 | STA associée sans IP | Bail et VLAN de service | Chemin direct/tunnel vers DHCP. |
+
+## Mini-lab TianSemi : cinq pannes injectées
+
+Dans un environnement isolé, injectez une panne à la fois :
+
+1. épuiser ou réduire un pool DHCP ;
+2. retirer un port du VLAN attendu ;
+3. supprimer la route de retour d’un voisin ;
+4. utiliser une mauvaise MAC lors de l’import d’un AP ;
+5. placer une STA de test dans une blacklist.
+
+Pour chaque panne, consignez symptôme, première commande, hypothèse, preuve, correction et test final. Restaurez l’état initial avant l’injection suivante.
+
+## Révision TianSemi
+
+1. Dans quel ordre diagnostiquer un terminal filaire ?
+2. Quelles sont les trois causes principales d’un échec DHCP ?
+3. Quels états doivent présenter les ports d’un même VLAN ?
+4. Comment vérifier la cohérence entre route, ARP et table MAC ?
+5. Que signifient les états `idle`, `download`, `unauth` et `ver-mismatch` d’un AP ?
+6. Quelle commande révèle la cause d’un échec d’onboarding AP ?
+7. Quelle commande révèle la cause d’un échec d’accès STA ?
+8. Comment le mode de transfert modifie-t-il le chemin du VLAN de service ?
+9. À partir de quel niveau Huawei signale-t-il un risque lié à l’utilisation du canal ?

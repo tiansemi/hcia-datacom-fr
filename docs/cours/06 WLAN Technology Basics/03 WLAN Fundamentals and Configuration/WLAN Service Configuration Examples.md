@@ -209,3 +209,14 @@ La station doit apparaître associée, obtenir une adresse `10.1.101.0/24` et jo
 - [ ] test de la passerelle ;
 - [ ] explication du chemin des données en mode tunnel ;
 - [ ] sauvegarde de la configuration après validation.
+
+## Révision TianSemi
+
+1. Pourquoi le lab utilise-t-il deux VLAN distincts ?
+2. Quel rôle remplit `Vlanif100` ?
+3. Pourquoi seul le VLAN de gestion est-il autorisé vers l’AP dans ce scénario tunnel ?
+4. À quel moment faut-il vérifier `display ap all` ?
+5. Comment SSID profile, security profile et VAP profile sont-ils liés ?
+6. Que signifie l’état `ON` dans `display vap ssid employee` ?
+7. Quelles commandes prouvent qu’une station est associée et adressée ?
+8. Quelle adaptation réseau exige le passage au transfert direct ?

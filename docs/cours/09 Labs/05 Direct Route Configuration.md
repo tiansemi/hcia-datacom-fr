@@ -123,3 +123,12 @@ Une VLANIF ne peut être créée qu’après le VLAN correspondant. Elle passe U
 | VLANIF Down | Aucun port actif dans le VLAN | Vérifier VLAN, port access et état physique. |
 | Ping de la passerelle réussi, destination échoue | Passerelle/route retour absente sur le terminal | Contrôler les routes par défaut de S3 et S4. |
 | Conflit de passerelle | Ancienne méthode encore active | Retirer les sous-interfaces avant de créer les VLANIF avec les mêmes adresses. |
+
+## Révision TianSemi
+
+1. Quand une route directe est-elle générée ?
+2. Quel est le rôle de `dot1q termination vid` ?
+3. Pourquoi le lien S1–R1 doit-il être trunk dans la première méthode ?
+4. Dans quelles conditions une VLANIF passe-t-elle Up ?
+5. Quelle différence de placement existe entre les deux méthodes ?
+6. Pourquoi les terminaux ont-ils besoin d’une route par défaut ?

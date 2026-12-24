@@ -90,3 +90,24 @@ CLI et interface web ne nécessitent pas de serveur supplémentaire et convienne
 - la nécessité d’appliquer une politique cohérente.
 
 Une plateforme centralisée devient alors nécessaire pour éviter les configurations divergentes et réduire le temps de localisation des pannes.
+
+## Pratique TianSemi : concevoir le plan de gestion
+
+Pour un campus de 50 switches, 30 AP, deux WAC et quatre routeurs :
+
+1. identifiez le NMS et les agents ;
+2. associez un mécanisme à chaque fonction FCAPS ;
+3. choisissez ce qui doit rester accessible en CLI ;
+4. indiquez les données à collecter périodiquement et les événements à recevoir immédiatement ;
+5. séparez le réseau de gestion du trafic utilisateur ;
+6. définissez les preuves permettant de confirmer que la gestion fonctionne de bout en bout.
+
+## Révision TianSemi
+
+1. Quelle différence existe entre gérer un équipement et gérer un réseau ?
+2. Quels rôles remplissent le client NMS, le serveur NMS et l’agent ?
+3. Que signifie l’acronyme FCAPS ?
+4. Pourquoi la CLI devient-elle insuffisante à grande échelle ?
+5. Quels mécanismes conviennent à la configuration et lesquels au monitoring ?
+6. Pourquoi plusieurs protocoles de gestion peuvent-ils coexister ?
+7. Quel est le rôle de Telemetry et de Syslog ?

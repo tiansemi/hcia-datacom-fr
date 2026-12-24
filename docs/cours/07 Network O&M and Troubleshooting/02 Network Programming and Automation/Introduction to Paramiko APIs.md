@@ -107,6 +107,16 @@ text_output = raw_output.decode("utf-8")
 
 Sur une CLI réseau, il faut gérer le prompt, les délais, la pagination, les confirmations et la réception partielle. Un unique `sleep()` et un seul `recv()` peuvent tronquer la sortie ; un script robuste lit jusqu’au prompt attendu ou jusqu’à un timeout maîtrisé.
 
+## Pratique TianSemi : comparer les canaux
+
+1. Ouvrez une connexion avec clé d’hôte connue.
+2. Testez `exec_command("display version")` et lisez stdout/stderr.
+3. Ouvrez ensuite `invoke_shell()`.
+4. désactivez la pagination et envoyez deux commandes ;
+5. implémentez une boucle de réception bornée par timeout ;
+6. journalisez la cible, la commande et le résultat, jamais les secrets ;
+7. fermez la connexion dans un bloc `finally`.
+
 ## Troubleshooting
 
 | Symptôme | Vérification |
@@ -117,3 +127,14 @@ Sur une CLI réseau, il faut gérer le prompt, les délais, la pagination, les c
 | Sortie vide | Méthode de canal, délai, prompt et lecture stdout/stderr. |
 | Sortie tronquée | Boucle `recv`, taille du tampon et détection du prompt. |
 | Script bloqué | Pagination ou confirmation interactive non traitée. |
+
+## Révision TianSemi
+
+1. Quelles fonctions SSH Paramiko fournit-il ?
+2. Quel rôle remplit `SSHClient` ?
+3. Quels paramètres de `connect()` servent à l’authentification ?
+4. Pourquoi RejectPolicy est-il préférable à AutoAddPolicy ?
+5. Que renvoie `exec_command()` ?
+6. Quand utiliser `invoke_shell()` ?
+7. Pourquoi un seul `sleep()` suivi d’un seul `recv()` est-il fragile ?
+8. Quelles erreurs faut-il distinguer lors d’un échec SSH ?

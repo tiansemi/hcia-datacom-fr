@@ -84,6 +84,18 @@ Le Training Material présente un cas simple :
 
 Pour une exploitation maîtrisée, ajoutez : inventaire, validation des entrées, précontrôles, exécution par lot limité, post-contrôles, journalisation et plan de retour arrière.
 
+## Pratique TianSemi : choisir avant de coder
+
+Pour chacun des scénarios suivants, décidez s’il faut automatiser et justifiez :
+
+1. modifier un seul VLAN sur un switch de lab ;
+2. vérifier la présence de STelnet sur 500 switches ;
+3. sauvegarder chaque nuit la configuration de 80 équipements ;
+4. changer un mot de passe sur 1 000 appareils ;
+5. mettre à jour un routeur critique sans environnement de test.
+
+Pour un scénario retenu, rédigez : entrée, préconditions, action, résultat attendu, preuve, journal et retour arrière.
+
 ## Risques à contrôler
 
 | Risque | Mesure |
@@ -94,3 +106,13 @@ Pour une exploitation maîtrisée, ajoutez : inventaire, validation des entrées
 | Faux succès | Lire stdout, stderr, état final et code de retour. |
 | Absence d’audit | Horodatage, cible, action, résultat et opérateur. |
 | Perte de service | Fenêtre, sauvegarde et procédure de rollback testée. |
+
+## Révision TianSemi
+
+1. Quels problèmes pose l’exploitation équipement par équipement ?
+2. Quels avantages et limites présentent les plateformes de gestion ?
+3. Comment définir l’automatisation réseau ?
+4. Dans quels cas un script Python apporte-t-il le plus de valeur ?
+5. Pourquoi une tâche ponctuelle ne mérite-t-elle pas toujours d’être automatisée ?
+6. Quelles différences de modèle existent entre Ansible, SaltStack et Puppet ?
+7. Quelles étapes de sécurité faut-il ajouter au workflow simple fichier + script ?

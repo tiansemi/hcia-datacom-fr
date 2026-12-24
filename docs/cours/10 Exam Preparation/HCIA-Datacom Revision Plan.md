@@ -115,3 +115,12 @@ Un cycle est consolidé lorsque vous pouvez :
 - choisir une commande de vérification et interpréter sa sortie ;
 - résoudre au moins un scénario inhabituel, pas seulement reproduire le lab ;
 - obtenir le niveau 3 sur les points critiques du tracker.
+
+## Révision TianSemi
+
+1. Pourquoi le rappel actif précède-t-il la relecture dans une séance ?
+2. Quelle preuve distingue le niveau 2 du niveau 3 ?
+3. Pourquoi Ethernet doit-il être consolidé avant le WLAN ?
+4. Comment utiliser le lab 16 pour réviser plusieurs domaines simultanément ?
+5. Quel cycle mérite le plus de temps selon votre test initial ?
+6. Quelle sortie de commande pourriez-vous annoter aujourd’hui pour prouver une maîtrise ?

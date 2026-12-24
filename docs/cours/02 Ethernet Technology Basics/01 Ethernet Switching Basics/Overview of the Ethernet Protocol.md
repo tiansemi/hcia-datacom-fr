@@ -104,3 +104,22 @@ Chaque NIC Ethernet possède une adresse MAC qui l'identifie sur le réseau loca
 | « Tous les ports d'un switch sont dans le même domaine de collision. » | Chaque port constitue un domaine de collision distinct. |
 | « CSMA/CD segmente le réseau. » | CSMA/CD gère les collisions sur un média partagé ; le switch les isole. |
 | « Une NIC existe uniquement dans un PC. » | Les interfaces Ethernet des switchs et routeurs utilisent elles aussi des NIC. |
+
+## Pratique TianSemi : lire une topologie
+
+Considérez quatre hôtes raccordés à un hub, puis les mêmes quatre hôtes raccordés chacun à un port de switch.
+
+1. Comptez les domaines de collision dans les deux topologies.
+2. Déterminez quels hôtes reçoivent une trame envoyée à `FF-FF-FF-FF-FF-FF`.
+3. Expliquez pourquoi le switch améliore les performances sans réduire, à ce stade, le domaine de broadcast.
+
+Résultat attendu : le hub forme un seul domaine de collision ; le switch en forme un par port ; sans VLAN ni équipement de couche 3, tous les hôtes restent dans le même domaine de broadcast.
+
+## Révision TianSemi
+
+1. Quel est le rôle d'Ethernet dans le processus d'encapsulation ?
+2. Comment fonctionne CSMA/CD lorsqu'une collision est détectée ?
+3. Quelle différence existe entre un domaine de collision et un domaine de broadcast ?
+4. Combien de domaines de collision crée un switch à quatre ports tous utilisés ?
+5. Comment un switch traite-t-il normalement une trame destinée à `FF-FF-FF-FF-FF-FF` ?
+6. Quel est le rôle d'une NIC Ethernet ?

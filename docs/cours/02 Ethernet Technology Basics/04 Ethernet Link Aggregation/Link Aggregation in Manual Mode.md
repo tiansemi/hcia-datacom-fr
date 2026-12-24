@@ -70,3 +70,21 @@ Préférer LACP lorsque les deux équipements le prennent en charge et que l'on 
 - de maintenir des liens inactifs comme secours ;
 - de sélectionner un nombre maximal de membres actifs ;
 - de détecter certaines incohérences invisibles au seul état physique.
+
+## Pratique TianSemi : trouver l'erreur
+
+Quatre ports de `SW1` appartiennent à Eth-Trunk 1. Trois sont reliés à `SW2`, mais le quatrième est accidentellement relié à `SW3` et reste physiquement Up.
+
+1. Expliquez pourquoi le mode manuel peut sélectionner ce lien.
+2. Prévoyez le symptôme : certains flux fonctionnent, d'autres échouent selon le hachage.
+3. Décrivez les contrôles de câblage et de configuration nécessaires.
+4. Expliquez ce que la négociation LACP apporterait.
+
+## Révision TianSemi
+
+1. Dans quel cas le mode manuel est-il nécessaire ?
+2. Combien de liens membres participent normalement au transfert ?
+3. Que se passe-t-il lorsqu'un membre actif tombe physiquement Down ?
+4. Quelles incohérences distantes le mode manuel ne détecte-t-il pas ?
+5. Pourquoi un port physiquement Up peut-il provoquer des pertes ?
+6. Quel avantage de contrôle LACP apporte-t-il ?

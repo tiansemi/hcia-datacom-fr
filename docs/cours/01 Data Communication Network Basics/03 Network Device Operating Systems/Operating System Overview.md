@@ -105,3 +105,31 @@ La commande suivante permet d'identifier le système et sa version :
 ```
 
 La sortie varie selon la plateforme et peut indiquer YunShan OS ou VRP, ainsi que la version logicielle correspondante.
+
+## Pratique TianSemi : identifier les responsabilités
+
+Pour un switch Huawei, classez les éléments suivants dans trois catégories : **interface d'administration**, **fonction du système d'exploitation** ou **ressource matérielle**.
+
+- CLI ;
+- processeur ;
+- table d'adresses MAC ;
+- mémoire ;
+- interface web ;
+- gestion des protocoles ;
+- ports Ethernet ;
+- contrôle d'accès.
+
+Vérifiez ensuite la version logicielle dans un environnement de lab :
+
+```text
+<HUAWEI> display version
+```
+
+La version et le modèle doivent être relevés avant d'appliquer une procédure, car les fonctions et commandes disponibles peuvent varier.
+
+## Révision TianSemi
+
+1. Quelles ressources un système d'exploitation coordonne-t-il ?
+2. Quelles fonctions supplémentaires sont essentielles sur un équipement réseau ?
+3. Que sont YunShan OS et VRP ?
+4. Pourquoi faut-il relever la version avant d'appliquer une procédure ?

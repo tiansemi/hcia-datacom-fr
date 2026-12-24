@@ -120,3 +120,12 @@ Le trafic R1 vers la loopback S2 doit alors passer par S1. Le chemin retour peut
 | Router ID inattendu | Processus non redémarré après changement | Appliquer le redémarrage contrôlé puis revérifier. |
 | Route par défaut absente | Annonce non configurée | Contrôler `default-route-advertise` sur R1. |
 | Chemin inchangé | Coût réglé sur la mauvaise interface | Lire le next-hop et comparer le coût cumulé des deux chemins. |
+
+## Révision TianSemi
+
+1. Que sélectionne réellement la commande OSPF `network` ?
+2. Pourquoi utiliser les loopbacks comme Router IDs ?
+3. Quelles valeurs d’authentification doivent correspondre entre voisins ?
+4. Quel effet produit `default-route-advertise always` ?
+5. Pourquoi un coût 10 sur R1 `GE0/0/2` détourne-t-il le trafic via S1 ?
+6. Pourquoi le chemin retour peut-il rester différent ?

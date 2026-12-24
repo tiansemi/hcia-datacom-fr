@@ -80,3 +80,16 @@ Les WLAN Wi-Fi utilisent principalement les bandes sans licence :
 | 2024 | Wi-Fi 7, haut débit et faible latence. |
 
 La Wi-Fi Alliance certifie l'interopérabilité des produits et gère la marque Wi-Fi.
+
+## Pratique TianSemi : qualifier un besoin
+
+Pour un entrepôt, listez les terminaux, la mobilité, les obstacles, les applications et les zones difficiles à câbler. Indiquez ensuite ce que le WLAN résout et ce qu'il faudra encore étudier : couverture radio, capacité, interférences, sécurité et raccordement filaire des points d'accès.
+
+## Révision TianSemi
+
+1. Quelle limite principale du LAN câblé le WLAN corrige-t-il ?
+2. Quelle différence existe entre WLAN, Wi-Fi et IEEE 802.11 ?
+3. Quel rôle joue la Wi-Fi Alliance ?
+4. Quelles bandes de fréquences le support associe-t-il au WLAN ?
+5. Quels scénarios quotidiens utilisent un WLAN ?
+6. Pourquoi un WLAN ne supprime-t-il pas tout besoin de réseau filaire ?

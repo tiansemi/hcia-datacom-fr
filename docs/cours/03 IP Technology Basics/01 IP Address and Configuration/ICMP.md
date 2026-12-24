@@ -81,3 +81,12 @@ Une politique peut empêcher l'émission ou le retour de certains messages ICMP.
 3. Pinguer une destination distante connue.
 4. Utiliser `tracert` pour localiser le saut où les réponses cessent.
 5. Comparer avec les routes et politiques de filtrage.
+
+## Révision TianSemi
+
+1. Quel est le rôle d'ICMP ?
+2. Quelle valeur du champ IPv4 Protocol identifie ICMP ?
+3. Quels types correspondent à Echo Request et Echo Reply ?
+4. Que mesure `ping` ?
+5. Comment `tracert` découvre-t-il chaque routeur du chemin ?
+6. Pourquoi l'absence de réponse ICMP ne prouve-t-elle pas toujours une perte de connectivité ?

@@ -99,3 +99,12 @@ Une adresse link-local n'est unique qu'à l'intérieur d'un lien ; il faut donc 
 | Adresse reste tentative | DAD et doublon sur le lien |
 | Pas de route par défaut SLAAC | Réception RA et émission RA du routeur |
 | Autoconfiguration partielle | Préfixe et bits M/O du RA |
+
+## Révision TianSemi
+
+1. Quelles fonctions IPv6 s'appuient sur ICMPv6 ?
+2. Pourquoi Packet Too Big est-il indispensable ?
+3. Quels messages réalisent la découverte de routeur ?
+4. Quels messages remplacent ARP pour la résolution d'adresse ?
+5. Comment DAD décide-t-il qu'une adresse est unique ?
+6. Pourquoi faut-il préciser une interface pour pinguer une link-local ?

@@ -110,6 +110,16 @@ Le pool d'interface sert les clients du même segment que l'interface. Un pool g
 
 Le serveur doit disposer d'un pool correspondant au segment client et d'une route de retour vers le relais.
 
+## Mini-lab TianSemi
+
+1. Configurez un serveur DHCP avec pool global, passerelle et DNS.
+2. Activez `dhcp select global` sur l'interface serveur.
+3. Configurez un client avec `ip address dhcp-alloc`.
+4. Vérifiez l'adresse, la passerelle et la route par défaut obtenues.
+5. Placez ensuite le client sur un autre segment et configurez un relais.
+6. Vérifiez le routage de retour et l'allocation à travers le relais.
+7. Créez une liaison statique IP–MAC et confirmez l'adresse attribuée.
+
 ## Troubleshooting
 
 | Symptôme | Contrôle prioritaire |
@@ -120,3 +130,14 @@ Le serveur doit disposer d'un pool correspondant au segment client et d'une rout
 | Pool global non choisi | Réseau du pool correspondant au segment client ou à l'adresse relayée |
 | Conflit signalé | Message DECLINE, doublon statique ou réservation incorrecte |
 | Adresse perdue à terme | Renouvellement à 50/87,5 %, disponibilité du serveur et durée du bail |
+
+## Révision TianSemi
+
+1. Quels défauts de la configuration statique DHCP corrige-t-il ?
+2. Quels ports UDP le client et le serveur utilisent-ils ?
+3. Quel est l'ordre DORA ?
+4. À quoi servent NAK, DECLINE et RELEASE ?
+5. Pourquoi un relay est-il nécessaire entre deux segments ?
+6. Que se passe-t-il à 50 % et 87,5 % du bail ?
+7. Quelle différence existe entre pool d'interface et pool global ?
+8. Quelles routes sont nécessaires dans un scénario relayé ?

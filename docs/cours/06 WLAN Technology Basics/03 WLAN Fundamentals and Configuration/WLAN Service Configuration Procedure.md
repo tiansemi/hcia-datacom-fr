@@ -173,3 +173,14 @@ L’ordre de lecture est important :
 | VAP présent avec mauvais SSID | Mauvais SSID profile référencé | Lire la chaîne VAP → SSID profile. |
 | VAP actif, station refusée | Security profile ou limite de stations | Vérifier la politique et les contrôles d’accès STA. |
 | Station associée sans adresse | VLAN de service ou DHCP | Contrôler le mode de transfert et le chemin DHCP. |
+
+## Révision TianSemi
+
+1. Pourquoi la connectivité doit-elle être vérifiée avant les profils WLAN ?
+2. Quel est l’intérêt d’un AP group ?
+3. Pourquoi la source CAPWAP doit-elle être joignable et unique ?
+4. Quels modes d’authentification des AP sont disponibles ?
+5. Que configurent les profils réglementaire, SSID, sécurité et VAP ?
+6. Où définit-on le mode de transfert et le VLAN de service ?
+7. Quelle configuration est prioritaire entre AP group et AP individuel ?
+8. Dans quel ordre faut-il vérifier AP, VAP, station et adressage ?

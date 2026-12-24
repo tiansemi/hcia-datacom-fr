@@ -111,3 +111,21 @@ La référence par défaut est 100 Mbit/s. Le coût d'une route est la somme des
 | Table OSPF | Routes calculées par OSPF, avec coût et next hop |
 
 La table de routage OSPF est distincte de la table IP globale. Une route calculée par OSPF peut rester inactive si une source de meilleure préférence fournit la même destination.
+
+## Pratique TianSemi : suivre une route
+
+1. Affichez les voisins et relevez leur état.
+2. Affichez la LSDB et identifiez le Router ID annonçant chaque entrée.
+3. Affichez la table OSPF puis la table IP globale.
+4. Repérez une route OSPF active et vérifiez destination, coût, next hop et interface.
+5. Repérez, si possible, une route OSPF inactive parce qu'une route directe est prioritaire.
+
+## Révision TianSemi
+
+1. Pourquoi les routes statiques deviennent-elles difficiles à maintenir à grande échelle ?
+2. Quelle différence fondamentale sépare vecteur de distance et état de liens ?
+3. Quelles sont les cinq étapes de fonctionnement d'un protocole à état de liens ?
+4. Quel est le rôle du Router ID et pourquoi utiliser une loopback ?
+5. Comment OSPF calcule-t-il le coût d'un chemin ?
+6. Quels sont les cinq types de paquets OSPF ?
+7. Que contiennent la table de voisins, la LSDB et la table OSPF ?

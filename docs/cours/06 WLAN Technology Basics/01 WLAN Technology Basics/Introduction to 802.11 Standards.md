@@ -87,3 +87,23 @@ OFDMA améliore l'efficacité et réduit la latence, surtout pour de petits paqu
 - transmission multiple et réception sélective pour augmenter la fiabilité.
 
 Wi-Fi 7 combine aussi 4096-QAM, la bande 6 GHz et des canaux jusqu'à 320 MHz.
+
+## Pratique TianSemi : ne pas confondre les débits
+
+Pour un AP annoncé « Wi-Fi 7 23 Gbit/s » et un client 2×2 limité à 160 MHz :
+
+1. identifiez les paramètres non implémentés par le client ;
+2. distinguez débit théorique du standard, débit atteignable du produit et débit réel ;
+3. listez quatre causes de réduction du débit réel ;
+4. choisissez OFDMA ou MU-MIMO pour de nombreux capteurs à petits paquets, puis justifiez.
+
+## Révision TianSemi
+
+1. Quelle différence existe entre spécifications PHY et MAC 802.11 ?
+2. Quelles normes correspondent aux générations Wi-Fi 4 à 7 ?
+3. Quels paramètres entrent dans le calcul du débit théorique ?
+4. Pourquoi un produit n'atteint-il pas nécessairement le maximum de la norme ?
+5. Quelle différence fondamentale existe entre OFDMA et MU-MIMO ?
+6. Qu'apporte MRU par rapport à OFDMA Wi-Fi 6 ?
+7. Quels deux objectifs MLO peut-il poursuivre ?
+8. Quelle norme du tableau prend en charge la bande 6 GHz ?

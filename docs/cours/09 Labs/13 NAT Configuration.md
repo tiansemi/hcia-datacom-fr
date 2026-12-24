@@ -94,3 +94,12 @@ Telnet/WEAKEA restent limités au lab. En production, publiez un service chiffr�
 - Aller sans retour : vérifier la route de S2 vers le pool NAPT.
 - Easy IP utilise une adresse inattendue : contrôler l’interface de sortie réellement sélectionnée.
 - NAT Server inaccessible : vérifier service interne, route, port global et conflit local.
+
+## Révision TianSemi
+
+1. Quelle différence existe entre NAPT avec pool et Easy IP ?
+2. Pourquoi S2 a-t-il besoin d’une route vers le pool ?
+3. Quel équipement doit porter `nat enable` et sur quelle interface ?
+4. Que prouve `display session all verbose` ?
+5. Que traduit NAT Server par rapport au source NAT ?
+6. Les ports global et interne doivent-ils obligatoirement être identiques ?
