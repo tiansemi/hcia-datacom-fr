@@ -93,27 +93,3 @@ Contrôlez :
 | Traduction correcte, serveur muet | Route interne, service en écoute et pare-feu du serveur. |
 | Réponse avec mauvaise source | Session NAT et symétrie du chemin retour. |
 | Application à ports dynamiques en échec | Besoin éventuel d'un ALG, selon le protocole. |
-
-## À retenir pour l'examen HCIA-Datacom
-
-- Destination NAT traduit la destination des paquets entrants.
-- NAT Server maintient une association statique publique-privée.
-- Le premier paquet crée une session ; les suivants utilisent cette session.
-- Une règle peut traduire à la fois l'adresse et le port.
-- Spécifier protocole et port limite l'exposition du serveur interne.
-- La route amont vers l'adresse publique et le chemin retour sont indispensables.
-
-## Révision TianSemi
-
-1. Quel besoin distingue destination NAT de source NAT ?
-2. Qu'est-ce qu'une association NAT Server ?
-3. Quelle différence existe entre server mapping table et session table ?
-4. Pourquoi faut-il limiter une publication au protocole et au port requis ?
-5. Quels champs la règle d'exemple `1.1.1.1:8080 → 192.168.1.1:80` modifie-t-elle ?
-6. Que faut-il vérifier si la traduction est visible mais que le serveur ne répond pas ?
-7. Pourquoi le chemin retour doit-il repasser par le même équipement NAT ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 723 à 731.
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 169 à 171, étape NAT Server du lab « NAT Configuration ».

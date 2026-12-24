@@ -164,16 +164,3 @@ L’association de profil peut interrompre momentanément le service. Après con
 - AP1 est `nor` et le VAP diffuse le SSID planifié.
 
 Ne concluez pas sur un seul ping : conservez aussi les états d’interface, les routes, le bail DHCP et les états AP/VAP comme preuves.
-
-## Révision TianSemi
-
-1. Pourquoi faut-il reproduire le symptôme avant toute correction ?
-2. Comment distinguer un problème de transport VLAN d’une interface VLANIF arrêtée ?
-3. Pourquoi une adjacency OSPF fonctionnelle ne garantit-elle pas que toutes les routes utiles sont annoncées ?
-4. Quelle commande explique précisément l’échec d’enregistrement d’un AP ?
-5. Quelle relation existe entre profil SSID, profil VAP et groupe AP ?
-6. Quelles preuves faut-il collecter après une correction pour éviter un faux positif ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 198 à 228 (pages 196 à 226 du guide).

@@ -87,14 +87,6 @@ Le client diffuse Solicit vers `FF02::1:2`, groupe des serveurs et relais DHCPv6
 - serveur distant : relais DHCPv6 ;
 - besoin de traçabilité : évaluer les capacités du système d'exploitation et de la plateforme, pas seulement les bits RA.
 
-## Pratique TianSemi
-
-1. Capturez RS puis RA sur un segment SLAAC.
-2. Relevez préfixe, route par défaut et bits M/O.
-3. Vérifiez DAD avant que l'adresse ne devienne utilisable.
-4. Passez à `M=0, O=1` et confirmez que l'adresse reste issue de SLAAC.
-5. Comparez ensuite un échange DHCPv6 à quatre messages et un Rapid Commit.
-
 ## Troubleshooting
 
 | Symptôme | Contrôle |
@@ -104,25 +96,3 @@ Le client diffuse Solicit vers `FF02::1:2`, groupe des serveurs et relais DHCPv6
 | DHCPv6 stateful non utilisé | Bit M, client compatible et serveur joignable |
 | Client distant sans réponse | Relais et routage vers le serveur |
 | Adresse générée mais inutilisable | DAD, durée de vie du préfixe et route par défaut |
-
-## À retenir pour l'examen HCIA-Datacom
-
-- SLAAC repose sur NDP et RA.
-- M sélectionne la gestion d'adresse par DHCPv6 ; O demande d'autres informations.
-- SLAAC exécute DAD sur link-local puis sur l'adresse globale.
-- DHCPv6 stateful attribue l'adresse ; stateless complète SLAAC.
-- Le modèle à quatre messages est Solicit, Advertise, Request, Reply.
-- Un relais dessert les clients d'autres segments.
-
-## Révision TianSemi
-
-1. Quelle différence existe entre SLAAC, DHCPv6 stateful et DHCPv6 stateless ?
-2. Que signifient les bits M et O d'un RA ?
-3. Quelles sont les étapes complètes de SLAAC ?
-4. Quels sont les quatre messages de l'attribution DHCPv6 standard ?
-5. Dans quel cas l'échange DHCPv6 peut-il se réduire à deux messages ?
-6. Pourquoi un relais DHCPv6 est-il nécessaire entre segments ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 542 à 550.

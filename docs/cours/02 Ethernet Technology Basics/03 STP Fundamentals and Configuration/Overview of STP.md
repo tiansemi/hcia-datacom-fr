@@ -74,17 +74,6 @@ STP apporte donc simultanément :
 
 Le cours positionne STP dans la partie commutée de couche 2 du campus. Il ne remplace ni le routage de la partie couche 3 ni les mécanismes de haute disponibilité associés.
 
-## Pratique TianSemi : diagnostiquer une boucle
-
-Sur une topologie de trois switchs formant un triangle, imaginez qu'aucun mécanisme STP ne bloque de port.
-
-1. Suivez une trame de broadcast à travers les trois liens.
-2. Expliquez pourquoi chaque copie génère d'autres copies.
-3. Prévoyez l'effet sur la table MAC d'un switch.
-4. Choisissez un lien qui pourrait être bloqué logiquement tout en conservant un chemin entre chaque paire de switchs.
-
-Ne reproduisez pas volontairement une boucle sur un réseau de production. Utilisez un simulateur ou un lab isolé.
-
 ## Troubleshooting : indices d'une boucle
 
 - utilisation anormalement élevée des liens et des processeurs ;
@@ -94,24 +83,3 @@ Ne reproduisez pas volontairement une boucle sur un réseau de production. Utili
 - disparition du problème après déconnexion d'un lien redondant.
 
 Ces indices orientent le diagnostic, mais il faut vérifier la topologie, les rôles STP et les ports affectés avant de conclure.
-
-## À retenir pour l'examen HCIA-Datacom
-
-- La redondance de couche 2 peut créer des boucles.
-- Une boucle provoque tempêtes BUM, MAC flapping et trames dupliquées.
-- Les trames Ethernet n'ont pas de TTL.
-- STP échange des BPDU, calcule un arbre et bloque logiquement les chemins redondants.
-- Un port bloqué peut être réactivé après une défaillance du chemin actif.
-
-## Révision TianSemi
-
-1. Pourquoi ajoute-t-on des liens redondants dans un réseau commuté ?
-2. Quels trois problèmes majeurs une boucle de couche 2 provoque-t-elle ?
-3. Que signifie BUM ?
-4. Pourquoi une trame peut-elle circuler indéfiniment en couche 2 ?
-5. Comment STP transforme-t-il une topologie physique bouclée ?
-6. Quelle différence fondamentale existe entre une boucle de couche 2 et une boucle IP ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 243 à 254.

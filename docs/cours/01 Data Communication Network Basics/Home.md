@@ -50,8 +50,3 @@ Pages officielles : PDF 87-152.
 - [Basic Operations on Huawei Network Devices](<../09 Labs/01 Basic Operations on Huawei Network Devices/>)
 
 Le lab s'applique principalement aux unités « Logging In to Network Devices » et « Configuring Network Devices ».
-
-## Sources
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 1-152.
-- Huawei Talent, HCIA-Datacom V2.0 : https://e.huawei.com/en/talent/#/cert/product-details?certifiedProductId=1316&authenticationLevel=CTYPE_CARE_HCIA&technicalField=IIC&version=2.0

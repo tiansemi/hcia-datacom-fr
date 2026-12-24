@@ -76,16 +76,6 @@ Le Training Material illustre l’activation HTTP :
 
 La connectivité et l’utilisateur AAA doivent être préparés séparément. Le support renvoie à la documentation produit pour HTTPS. Sur un réseau réel, privilégiez le transport sécurisé et une interface source de gestion contrôlée.
 
-## Pratique TianSemi : tester sans modifier
-
-1. Activez RESTCONF dans un environnement de lab et limitez sa source à l’interface de gestion.
-2. Configurez l’utilisateur AAA nécessaire.
-3. Depuis un client HTTP, utilisez `OPTIONS` pour relever les méthodes autorisées.
-4. Testez `HEAD` sur une ressource connue puis inexistante.
-5. Utilisez `GET` et comparez la réponse JSON et XML si les deux sont disponibles.
-6. Préparez un `PATCH`, mais relisez URI, modèle YANG et corps avant de l’exécuter.
-7. Vérifiez l’état sur l’équipement après toute écriture.
-
 ## Troubleshooting
 
 | Symptôme | Vérification |
@@ -96,26 +86,3 @@ La connectivité et l’utilisateur AAA doivent être préparés séparément. L
 | `401/403` | Authentification ou autorisation insuffisante. |
 | Corps rejeté | Format JSON/XML, espace de noms, types et contraintes YANG. |
 | Changement immédiat inattendu | RESTCONF agit sur running sans phase candidate/commit. |
-
-## À retenir pour l’examen HCIA-Datacom
-
-- RESTCONF combine concepts NETCONF, modèles structurés et HTTP RESTful.
-- Les messages utilisent XML ou JSON.
-- GET lit, POST crée ou invoque, PUT remplace, PATCH fusionne et DELETE supprime.
-- RESTCONF utilise running et les modifications prennent effet immédiatement.
-- NETCONF reste plus riche pour datastores multiples, verrouillage et rollback.
-- L’interface source et un transport sécurisé sont essentiels en exploitation.
-
-## Révision TianSemi
-
-1. Pourquoi RESTCONF est-il familier aux développeurs d’applications web ?
-2. Quelles différences existent entre RESTCONF et NETCONF pour le transport et l’encodage ?
-3. Que font GET, POST, PUT, PATCH et DELETE ?
-4. Pourquoi une modification RESTCONF exige-t-elle une validation prudente ?
-5. Quel datastore RESTCONF utilise-t-il dans le cours ?
-6. Quel rôle remplit `server-source` ?
-7. Dans quel cas NETCONF reste-t-il préférable à RESTCONF ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 967 à 971.

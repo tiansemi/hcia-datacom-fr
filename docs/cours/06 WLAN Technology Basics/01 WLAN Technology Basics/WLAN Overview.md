@@ -80,29 +80,3 @@ Les WLAN Wi-Fi utilisent principalement les bandes sans licence :
 | 2024 | Wi-Fi 7, haut débit et faible latence. |
 
 La Wi-Fi Alliance certifie l'interopérabilité des produits et gère la marque Wi-Fi.
-
-## Pratique TianSemi : qualifier un besoin
-
-Pour un entrepôt, listez les terminaux, la mobilité, les obstacles, les applications et les zones difficiles à câbler. Indiquez ensuite ce que le WLAN résout et ce qu'il faudra encore étudier : couverture radio, capacité, interférences, sécurité et raccordement filaire des points d'accès.
-
-## À retenir pour l'examen HCIA-Datacom
-
-- Le WLAN utilise les ondes radio et apporte mobilité et souplesse de déploiement.
-- IEEE 802.11 définit les couches MAC et PHY du Wi-Fi.
-- Wi-Fi est une marque de la Wi-Fi Alliance.
-- Tout Wi-Fi est WLAN, mais l'inverse n'est pas toujours vrai.
-- Les principales bandes sont 2,4, 5 et 6 GHz.
-- ALOHAnet précède la première norme IEEE 802.11 de 1997.
-
-## Révision TianSemi
-
-1. Quelle limite principale du LAN câblé le WLAN corrige-t-il ?
-2. Quelle différence existe entre WLAN, Wi-Fi et IEEE 802.11 ?
-3. Quel rôle joue la Wi-Fi Alliance ?
-4. Quelles bandes de fréquences le support associe-t-il au WLAN ?
-5. Quels scénarios quotidiens utilisent un WLAN ?
-6. Pourquoi un WLAN ne supprime-t-il pas tout besoin de réseau filaire ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 782 à 790.

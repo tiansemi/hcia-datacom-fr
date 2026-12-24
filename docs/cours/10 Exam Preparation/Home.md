@@ -36,8 +36,3 @@ Ces ressources TianSemi ne sont pas des questions officielles Huawei et ne prét
 
 - [Learning Path](<../00 Program Overview/HCIA-Datacom V2.0 Learning Path.md>).
 - [17 labs officiels](<../09 Labs/Home.md>).
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*.
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*.

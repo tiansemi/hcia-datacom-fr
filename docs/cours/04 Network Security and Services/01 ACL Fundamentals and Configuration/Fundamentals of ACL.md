@@ -97,35 +97,3 @@ MQC associe trois objets :
 3. **traffic policy** : lie classifier et behavior, puis s'applique à une interface.
 
 Le filtre peut être placé en entrée ou en sortie. Choisissez l'endroit qui voit le trafic voulu sans perturber inutilement d'autres flux.
-
-## Pratique TianSemi : prédire les correspondances
-
-Pour les règles 5 deny `192.168.1.0/24`, 10 permit `192.168.1.10` et 15 permit any :
-
-1. prédisez le résultat pour `192.168.1.10` ;
-2. expliquez pourquoi la règle 10 ne sera jamais atteinte ;
-3. proposez un nouvel ordre qui autorise l'exception ;
-4. testez aussi une adresse extérieure au /24.
-
-## À retenir pour l'examen HCIA-Datacom
-
-- Les règles sont ordonnées par Rule ID ; le pas par défaut est 5.
-- Wildcard 0 = exact, 1 = indifférent.
-- Basic ACL examine surtout la source ; advanced ACL ajoute destination, protocole et ports.
-- La première règle correspondante arrête la recherche.
-- `config` suit l'ID croissant ; `auto` privilégie la précision.
-- ACL, classifier, behavior et policy ont des rôles séparés.
-
-## Révision TianSemi
-
-1. Quel est le rôle du Rule ID et du pas ?
-2. Comment interpréter les bits 0 et 1 d'une wildcard ?
-3. Quelle wildcard correspond à un /24, un hôte exact et toutes les adresses ?
-4. Quand faut-il préférer une advanced ACL à une basic ACL ?
-5. Que signifie une correspondance positive deny ?
-6. Pourquoi une règle générale placée trop tôt masque-t-elle les suivantes ?
-7. Quels sont les trois objets MQC ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 569 à 582.

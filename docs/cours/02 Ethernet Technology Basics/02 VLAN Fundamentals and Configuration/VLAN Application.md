@@ -65,15 +65,6 @@ L'affectation par interface place chaque entreprise dans un VLAN indépendant :
 
 Chaque VLAN devient un groupe de travail virtuel séparé à la couche 2, tandis qu'un équipement de couche 3 fournit l'accès contrôlé aux ressources communes ou à Internet.
 
-## Méthode TianSemi de planification
-
-1. Inventorier les groupes qui doivent partager des broadcasts.
-2. Identifier les groupes qui doivent être séparés.
-3. Attribuer un VLAN et un segment IP cohérents à chaque groupe.
-4. Réserver un VLAN distinct pour la gestion des équipements.
-5. Déterminer les ports access et les liaisons qui devront transporter plusieurs VLAN.
-6. Documenter le VID, le sous-réseau, le service, les ports et les règles inter-VLAN.
-
 ## Contrôle de cohérence avant configuration
 
 | Question | Risque évité |
@@ -83,24 +74,3 @@ Chaque VLAN devient un groupe de travail virtuel séparé à la couche 2, tandis
 | Le VLAN de gestion est-il réservé ? | Mélange du trafic utilisateur et d'administration |
 | Les VID et sous-réseaux sont-ils documentés ? | Erreurs de maintenance |
 | Le routage inter-VLAN est-il explicitement prévu ? | Attente incorrecte de communication entre VLAN |
-
-## À retenir pour l'examen HCIA-Datacom
-
-- Les VLAN peuvent être planifiés par service, département ou application.
-- Des utilisateurs géographiquement séparés peuvent appartenir au même VLAN.
-- L'affectation par interface est la méthode la plus courante.
-- Un plan cohérent rapproche VID, sous-réseaux et usages.
-- Le VLAN de gestion doit être distingué des VLAN utilisateurs.
-
-## Révision TianSemi
-
-1. Quels trois critères de planification VLAN Huawei propose-t-il ?
-2. Pourquoi utiliser des VID consécutifs et documentés ?
-3. Comment regrouper un même département présent dans plusieurs bâtiments ?
-4. Pourquoi prévoir un VLAN de gestion distinct ?
-5. Dans le scénario multi-entreprises, quel mécanisme assure l'isolation de couche 2 ?
-6. Quel équipement ou quelle fonction permet ensuite l'accès à Internet ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 216 à 218.

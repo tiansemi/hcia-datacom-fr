@@ -179,16 +179,3 @@ Répétez la configuration hybrid et `mac-vlan enable` sur `GE1/0/15` et `GE1/0/
 | Le trafic traverse un VLAN inattendu | `display vlan` et `display mac-address` | Contrôler PVID, sortie tagged/untagged et apprentissage MAC. |
 | MAC-VLAN sans effet | `display mac-vlan vlan 3` et interface | Utiliser la MAC réelle, interface hybrid, VLAN autorisé et `mac-vlan enable`. |
 | Comportement ARP asymétrique | Entrées ARP des deux extrémités | Suivre le VLAN attribué à la requête puis à la réponse. |
-
-## Révision TianSemi
-
-1. Pourquoi R1, S3 et S4 communiquent-ils avant la création des VLAN ?
-2. Quelle différence existe entre port access, trunk et hybrid dans ce lab ?
-3. Pourquoi S3 et S4 communiquent-ils alors que R1 et S3 ne le peuvent plus ?
-4. Comment le PVID de `GE1/0/1` explique-t-il l’asymétrie ARP ?
-5. Quelles conditions doivent être réunies pour que l’affectation MAC-VLAN fonctionne ?
-6. Pourquoi faut-il relever la MAC réelle de S4 plutôt que recopier celle du guide ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 27 à 46 (pages 25 à 44 du guide).

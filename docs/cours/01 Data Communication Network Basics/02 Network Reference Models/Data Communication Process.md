@@ -194,36 +194,6 @@ Huawei insiste sur une idée centrale : la génération et la transmission des d
 
 Cette séparation facilite le développement, la normalisation, la compatibilité et le dépannage.
 
-## Pratique TianSemi : reconstruire une encapsulation
-
-Le Lab Guide Huawei ne propose pas de laboratoire dédié à cette unité. L'exercice suivant permet néanmoins de vérifier la compréhension sans inventer de configuration CLI.
-
-### Situation
-
-Un poste Ethernet envoie une requête HTTP utilisant TCP et IPv4 vers un serveur situé sur un autre réseau. Le trafic traverse un switch puis un routeur.
-
-### Travail demandé
-
-1. Écrivez les cinq PDU dans l'ordre d'encapsulation.
-2. Indiquez quelle couche ajoute les ports source et destination.
-3. Indiquez quelle couche ajoute les adresses IP.
-4. Indiquez quelle couche ajoute l'en-tête Ethernet et le FCS.
-5. Expliquez ce que le switch examine pour commuter la trame.
-6. Expliquez ce que le routeur examine pour choisir le prochain chemin.
-7. Reconstituez l'ordre de décapsulation sur le serveur.
-
-### Résultat attendu
-
-```text
-Application : data
-Transport   : TCP header + data = segment
-Réseau      : IP header + segment = packet
-Liaison     : Ethernet header + packet + FCS = frame
-Physique    : bitstream converti en signaux
-```
-
-Le switch intervient principalement à la couche liaison ; le routeur traite la couche réseau ; le serveur poursuit la décapsulation jusqu'à la couche application.
-
 ## Diagnostic guidé par l'encapsulation
 
 Lorsqu'une communication échoue, la structure en couches aide à poser les bonnes questions :
@@ -237,31 +207,3 @@ Lorsqu'une communication échoue, la structure en couches aide à poser les bonn
 | données reçues mais requête non comprise | le protocole applicatif interprète-t-il correctement les données ? |
 
 L'objectif n'est pas de conclure qu'une panne appartient toujours à une seule couche, mais de localiser la fonction à examiner en priorité.
-
-## À retenir pour l'examen HCIA-Datacom
-
-- L'encapsulation descend de la couche application vers la couche physique.
-- La décapsulation remonte de la couche physique vers la couche application.
-- Les PDU présentées sont : data, segment, packet, frame et bitstream.
-- TCP ajoute notamment les ports source et destination.
-- IP ajoute les informations nécessaires au transfert entre réseaux.
-- Ethernet ajoute un en-tête et un trailer contenant le FCS.
-- Un switch traite principalement les informations de couche 2 ; un routeur traite celles de couche 3.
-- La charge utile d'une couche correspond généralement à la PDU reçue de la couche supérieure.
-- Encapsulation et chiffrement sont deux opérations différentes.
-
-## Révision TianSemi
-
-1. Dans quel ordre les cinq couches encapsulent-elles une requête web sur l'émetteur ?
-2. Comment les PDU sont-elles nommées aux couches application, transport, réseau, liaison et physique ?
-3. Quelle différence faut-il établir entre un header, un trailer et une payload ?
-4. Quelles informations TCP permettent d'identifier les applications aux deux extrémités ?
-5. Pourquoi un switch et un routeur n'examinent-ils pas les mêmes informations ?
-6. Quel est le rôle du FCS ajouté par Ethernet ?
-7. Dans quel ordre le serveur décapsule-t-il les données reçues ?
-8. Pourquoi l'encapsulation améliore-t-elle la compatibilité entre protocoles, matériels et logiciels ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 79 à 85.
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 7 à 13 pour le sommaire des laboratoires ; aucun laboratoire n'est dédié à cette unité.

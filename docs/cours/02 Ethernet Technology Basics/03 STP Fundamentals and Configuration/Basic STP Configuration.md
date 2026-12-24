@@ -114,16 +114,6 @@ MSTID  Port      Role  STP State   Protection
 
 Vérifiez le rôle et l'état ; un port alternate en discarding confirme qu'un chemin redondant est bloqué logiquement.
 
-## Mini-lab TianSemi
-
-1. Construisez un triangle de trois switchs dans un environnement isolé.
-2. Relevez l'état STP avant modification.
-3. Configurez `SW1` comme root primary et `SW2` comme secondary.
-4. Vérifiez `display stp brief` sur les trois équipements.
-5. Identifiez root ports, designated ports et alternate port.
-6. Coupez le lien actif vers la racine et mesurez la reconvergence.
-7. Rétablissez le lien, puis confirmez le retour à la topologie planifiée.
-
 ## Troubleshooting
 
 | Symptôme | Vérification |
@@ -133,27 +123,3 @@ Vérifiez le rôle et l'état ; un port alternate en discarding confirme qu'un c
 | Le trafic utilise le mauvais chemin | Coûts de ports et méthode `pathcost-standard` |
 | Les résultats diffèrent entre switchs | Mode STP/RSTP/MSTP et méthode de coût homogènes |
 | Le port attendu reste discarding | Comparer RPC, BID et PID plutôt que forcer au hasard |
-
-## À retenir pour l'examen HCIA-Datacom
-
-- Le mode par défaut présenté est MSTP.
-- `stp root primary` et `secondary` fixent les priorités à 0 et 4096.
-- La priorité de pont par défaut est 32768.
-- `dot1t` est la méthode de coût par défaut.
-- `display stp brief` vérifie rôles et états.
-- Une configuration STP doit être planifiée et vérifiée, pas seulement activée.
-
-## Révision TianSemi
-
-1. Quelle commande sélectionne le mode STP classique ?
-2. Quelles priorités `root primary` et `root secondary` appliquent-elles ?
-3. Quelle méthode de calcul de coût est utilisée par défaut ?
-4. Pourquoi tous les switchs doivent-ils utiliser la même méthode de coût ?
-5. Quelle commande modifie le coût d'un port ?
-6. Quelle commande résume les rôles et états STP ?
-7. Que signifie un port `ALTE DISCARDING` ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 283 à 288.
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 47 à 59 pour le lab officiel STP.

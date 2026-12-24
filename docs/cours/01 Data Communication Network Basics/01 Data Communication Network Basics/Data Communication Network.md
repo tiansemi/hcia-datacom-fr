@@ -32,12 +32,6 @@ site_url: https://tiansemi.github.io/apprentissage/reseaux/hcia-datacom-comprend
 
 # Réseau de communication de données (Data Communication Network)
 
-## Portée de l'unité
-
-Cette unité présente les fondements d'un réseau de communication de données : la communication, son évolution technologique, la communication réseau, les équipements d'un réseau datacom, les topologies et les principales classifications des réseaux.
-
-Le contenu ci-dessous suit l'ordre et le niveau de détail du support officiel Huawei. Les compléments propres à TianSemi sont explicitement signalés.
-
 ## Communication
 
 L'essence de la communication réside dans la **transmission et l'échange d'informations entre au moins deux points**. Elle désigne donc la circulation et l'interaction de l'information :
@@ -57,8 +51,6 @@ Ces échanges sont rendus possibles par certains médias et certaines actions.
 | **Destination** | équipement qui reçoit l'information | équipement récepteur de l'utilisateur distant |
 
 ![Système de communication et transmission d'un signal audio entre deux utilisateurs](<../../../assets/diagrammes/01 Data Communication Network Basics/communication-system-official.webp>)
-
-*Figure officielle Huawei, page PDF 5.*
 
 ### Exemple de transmission audio
 
@@ -82,8 +74,6 @@ En plus des trois composants du système, la communication fait intervenir deux 
 Huawei présente l'évolution des communications en quatre grandes périodes.
 
 ![Évolution des technologies de communication, des signaux anciens à l'Internet of Everything](<../../../assets/diagrammes/01 Data Communication Network Basics/communication-technology-development-official.webp>)
-
-*Figure officielle Huawei, page PDF 6.*
 
 ### Époque ancienne
 
@@ -133,8 +123,6 @@ La communication réseau désigne la transmission d'informations entre des termi
 
 ![Trois exemples officiels de communication réseau](<../../../assets/diagrammes/01 Data Communication Network Basics/network-communication-examples-official.webp>)
 
-*Figure officielle Huawei, page PDF 8.*
-
 Huawei présente trois exemples :
 
 ### A. Deux ordinateurs directement reliés
@@ -168,8 +156,6 @@ Sa fonction fondamentale est de réaliser la communication de données.
 
 ![Exemple officiel de réseau de communication de données](<../../../assets/diagrammes/01 Data Communication Network Basics/data-communication-network-official.webp>)
 
-*Figure officielle Huawei, page PDF 9.*
-
 Dans la suite du cours, Huawei abrège **data communication network** en **datacom network**.
 
 ## Topologie réseau
@@ -180,8 +166,6 @@ Un diagramme de topologie décrit la structure physique ou logique d'un réseau.
 
 ![Exemple officiel de diagramme de topologie réseau](<../../../assets/diagrammes/01 Data Communication Network Basics/network-topology-example-official.webp>)
 
-*Figure officielle Huawei, page PDF 10.*
-
 Huawei insiste sur le fait que la maîtrise du dessin professionnel des topologies réseau demande beaucoup de pratique.
 
 ## Types de topologies réseau
@@ -189,8 +173,6 @@ Huawei insiste sur le fait que la maîtrise du dessin professionnel des topologi
 Les réseaux peuvent être classés, selon leur topologie, en réseaux en bus, en étoile, en anneau, en arbre, en maillage complet et en maillage partiel.
 
 ![Topologies en bus, étoile, anneau, arbre, maillage complet et maillage partiel](<../../../assets/diagrammes/01 Data Communication Network Basics/network-topology-types-official.webp>)
-
-*Figure officielle Huawei, page PDF 11.*
 
 ### Bus
 
@@ -288,8 +270,6 @@ Les acronymes utilisés par Huawei signifient :
 
 ![Organisation officielle des LAN, MAN et WAN dans le secteur de l'éducation](<../../../assets/diagrammes/01 Data Communication Network Basics/education-lan-man-wan-official.webp>)
 
-*Figure officielle Huawei, page PDF 15.*
-
 Le schéma présente des LAN d'établissements scolaires et universitaires raccordés aux cœurs MAN des bureaux de l'éducation à l'échelle d'un district ou comté, d'une municipalité et d'une province. Les nœuds WAN des différents niveaux assurent ensuite leur interconnexion et leur accès à Internet.
 
 ## Réseau d'entreprise et réseau opérateur
@@ -325,35 +305,6 @@ Un réseau de bureau constitue un scénario typique de réseau d'entreprise.
 
 ![Réseau d'entreprise officiel dans un environnement de bureau](<../../../assets/diagrammes/01 Data Communication Network Basics/enterprise-office-network-official.webp>)
 
-*Figure officielle Huawei, page PDF 17.*
-
 Il relie les équipements réseau et les terminaux de l'organisation afin de permettre le partage des ressources et l'échange d'informations. Il fournit également aux employés un point d'entrée unifié vers les ressources internes et les services réseau externes.
 
 Le schéma Huawei répartit des AP dans l'espace de travail ouvert, le bureau du responsable, la salle de conférence, la zone de travail mobile et l'accueil. Ces AP sont reliés à un switch d'accès.
-
-## Mise en pratique TianSemi
-
-> [!note] Complément non officiel, directement aligné sur le support Huawei
-> L'objectif est de pratiquer la lecture et le dessin de topologies, compétence que le support présente comme essentielle à l'ingénierie réseau.
-
-1. Dessiner le réseau d'un petit bureau comportant cinq PC, une imprimante, deux AP, un switch d'accès, un firewall et un accès Internet.
-2. Sur le chemin d'une requête envoyée par un PC vers Internet, identifier la source, le canal et la destination.
-3. Indiquer les parties qui constituent le LAN du bureau et expliquer pourquoi la connexion vers un site distant relève d'un WAN.
-4. Proposer une topologie en étoile, puis expliquer le risque créé par la panne du nœud central.
-5. Ajouter une liaison redondante et expliquer si la topologie obtenue est un maillage complet ou partiel.
-
-## Révision TianSemi
-
-1. Quelles formes d'interaction l'essence de la communication couvre-t-elle selon Huawei ?
-2. Quels sont les trois éléments fondamentaux d'un système de communication et quel rôle chacun joue-t-il ?
-3. Pourquoi un protocole commun est-il nécessaire à la transmission d'une information ?
-4. Quelles évolutions distinguent les communications mobiles 1G, 2G, 3G, 4G et 5G ?
-5. Quels avantages et inconvénients Huawei associe-t-il aux six topologies présentées ?
-6. Comment distinguer un LAN, un MAN et un WAN par leur portée, leur fonction et leurs technologies ?
-7. Quelle différence existe entre un réseau d'entreprise et un réseau opérateur ?
-8. Pourquoi le réseau de bureau présenté par Huawei est-il un réseau d'entreprise ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 4-17.
-- Huawei Talent, HCIA-Datacom V2.0 : https://e.huawei.com/en/talent/#/cert/product-details?certifiedProductId=1316&authenticationLevel=CTYPE_CARE_HCIA&technicalField=IIC&version=2.0

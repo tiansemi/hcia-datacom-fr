@@ -106,27 +106,3 @@ Pour NAPT, `New SrcAddr` doit appartenir au pool. Pour Easy IP, il doit correspo
 | Pool épuisé en No-PAT | Nombre d'adresses disponibles et sessions actives. |
 | Mauvaise adresse publique | Action Easy IP ou pool réellement lié à la règle. |
 | Boucle vers une adresse du pool | OPR générée avec `route enable` et routage amont. |
-
-## À retenir pour l'examen HCIA-Datacom
-
-- No-PAT conserve les ports et consomme une adresse publique par hôte simultané.
-- NAPT partage les adresses publiques grâce à la traduction des ports.
-- Easy IP utilise l'adresse de l'interface sortante sans pool.
-- Les politiques NAT sont évaluées dans l'ordre, première correspondance gagnante.
-- La table de sessions porte les associations dynamiques de flux.
-- `nat enable` est requis sur l'interface concernée.
-
-## Révision TianSemi
-
-1. Quels éléments composent une règle de politique source NAT ?
-2. Pourquoi NAPT économise-t-il davantage d'adresses que No-PAT ?
-3. Quelle différence existe entre NAPT et Easy IP ?
-4. Quelle table permet de restaurer adresse et port d'un flux NAPT ?
-5. Quel champ remplace le port pour distinguer des sessions ICMP ?
-6. Pourquoi le réseau amont doit-il connaître le pool public ?
-7. Que vérifiez-vous si aucune entrée de session NAT n'apparaît ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 702 à 722.
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 164 à 168, étapes NAPT et Easy IP du lab « NAT Configuration ».

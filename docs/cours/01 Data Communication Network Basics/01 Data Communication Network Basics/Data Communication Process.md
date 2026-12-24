@@ -29,10 +29,6 @@ site_url:
 
 # Processus de communication de données (Data Communication Process)
 
-## Objectif du cours
-
-Cette unité décrit le transfert d'une information entre un terminal source et un terminal destination. Huawei utilise l'analogie de l'expédition d'un colis pour introduire les notions de payload, paquet, en-tête, trailer, encapsulation, décapsulation, passerelle et terminal.
-
 ## Analogie entre colis et données
 
 Le transfert d'un objet physique et celui d'une information virtuelle suivent une logique comparable : préparation, étiquetage, choix du prochain point de passage, transport intermédiaire et livraison finale.
@@ -41,8 +37,6 @@ Le transfert d'un objet physique et celui d'une information virtuelle suivent un
 Objet -> colis -> centres de tri -> transport -> destinataire
 Donnée -> paquet -> passerelles/routeurs -> réseau -> application destination
 ```
-
-Cette analogie prépare l'étude plus précise des modèles en couches, présentée dans l'unité 1.2.
 
 ## Préparation et étiquetage chez l'émetteur
 
@@ -106,22 +100,3 @@ La dernière diapositive relie ce processus aux modules suivants :
 - exploitation et troubleshooting.
 
 Le parcours détaillera ensuite les fonctions assurées par chaque couche et chaque équipement pendant le transport.
-
-## Résumé fidèle du cours
-
-- Une donnée est préparée et étiquetée avant son transfert.
-- Les équipements intermédiaires lisent les informations nécessaires au choix du prochain chemin.
-- Le terminal destination vérifie le paquet et remet le payload à l'application.
-- Encapsulation et décapsulation permettent aux protocoles en couches d'ajouter puis de retirer leurs informations de contrôle.
-
-## Révision TianSemi
-
-1. Dans l'analogie Huawei, à quoi correspondent l'étiquette, les centres de tri et le destinataire ?
-2. Quelle différence existe entre payload, header et trailer ?
-3. Pourquoi une gateway est-elle un rôle plutôt qu'un type d'équipement unique ?
-4. Quelles étapes permettent de transporter la donnée de l’application source jusqu’à l’application destination ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 31-36.
-- Huawei Talent, HCIA-Datacom V2.0 : https://e.huawei.com/en/talent/#/cert/product-details?certifiedProductId=1316&authenticationLevel=CTYPE_CARE_HCIA&technicalField=IIC&version=2.0

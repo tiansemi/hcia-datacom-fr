@@ -74,16 +74,6 @@ Pour filtrer un flux R1 → R3 sur R2, deux emplacements peuvent voir le paquet 
 
 Le lab applique la politique en sortie de GE0/0/2. Le meilleur emplacement limite l'impact et évite de traiter du trafic non concerné.
 
-## Mini-lab TianSemi inspiré du Lab Guide
-
-1. Configurez OSPF pour joindre une loopback source à une adresse distante.
-2. Vérifiez deux pings sourcés distincts avant filtrage.
-3. Créez une ACL qui correspond à une seule des deux sources.
-4. Liez-la à classifier, behavior et policy.
-5. Appliquez la policy en sortie vers la destination.
-6. Vérifiez que le flux ciblé change de comportement et que l'autre reste intact.
-7. Déplacez la policy en entrée du lien source et comparez.
-
 ## Vérifications
 
 ```text
@@ -105,26 +95,3 @@ Selon la version VRP, les commandes d'affichage disponibles peuvent varier. Comp
 | Aucun compteur | Trafic ne traverse pas l'interface/direction choisie |
 | Ping de test trompeur | Adresse source non imposée |
 | Syntaxe refusée | Type ACL ou capacités de la version VRP |
-
-## À retenir pour l'examen HCIA-Datacom
-
-- Basic ACL : 2000–2999 ; advanced ACL : 3000–3999.
-- Une advanced ACL peut combiner source, destination, protocole et port.
-- MQC suit classifier → behavior → policy → interface.
-- Une traffic policy s'applique en `inbound` ou `outbound`.
-- Toujours vérifier l'ordre des règles et le module qui invoque l'ACL.
-- Les tests doivent inclure au moins un flux autorisé et un flux interdit.
-
-## Révision TianSemi
-
-1. Quelle différence de critères sépare basic et advanced ACL ?
-2. Quels objets faut-il créer avant d'appliquer une policy MQC ?
-3. Où appliquer une policy pour filtrer le trafic sortant vers un serveur ?
-4. Pourquoi faut-il imposer la source d'un ping de validation ?
-5. Quelles causes expliquent une ACL sans aucun compteur ?
-6. Comment vérifier qu'une exception n'est pas masquée par une règle générale ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 583 à 589.
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 136 à 142 pour le filtrage ACL invoqué par MQC.

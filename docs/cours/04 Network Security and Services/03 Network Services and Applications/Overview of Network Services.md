@@ -84,37 +84,3 @@ Si un segment commence à `Seq = a + 1` et contient 12 octets, le récepteur ré
 ## Fermeture de la connexion
 
 TCP étant full-duplex, chaque direction doit être fermée. Le cas standard utilise quatre échanges : `FIN`, `ACK`, `FIN`, `ACK`. Chaque extrémité annonce séparément qu'elle n'a plus de données à transmettre.
-
-## Pratique TianSemi : observer une session
-
-Dans Wireshark, lancez une connexion HTTPS ou SSH et filtrez `tcp`. Identifiez :
-
-1. les trois segments du handshake ;
-2. les ports client et serveur ;
-3. un couple `Seq`/`Ack` pendant le transfert ;
-4. la fermeture de la connexion.
-
-Pour UDP, lancez une résolution DNS, filtrez `udp.port == 53` et vérifiez qu'aucun handshake transport ne précède la requête.
-
-## À retenir pour l'examen HCIA-Datacom
-
-- TCP est orienté connexion, fiable et ordonné ; UDP est sans connexion et best effort.
-- Les ports identifient les applications de chaque extrémité.
-- Les numéros de port utilisent 16 bits.
-- L'en-tête TCP minimal fait 20 octets, celui d'UDP 8 octets.
-- TCP établit la connexion en trois échanges et la ferme généralement en quatre.
-- `Seq` repère le premier octet du segment et `Ack` le prochain octet attendu.
-
-## Révision TianSemi
-
-1. Quel service la couche transport fournit-elle aux protocoles applicatifs ?
-2. Pourquoi UDP est-il adapté aux applications sensibles à la latence ?
-3. Quelle différence existe entre un port source client et un port destination serveur ?
-4. Quels indicateurs TCP sont utilisés pendant le three-way handshake ?
-5. Que signifie un acquittement `Ack = 1013` ?
-6. Pourquoi la fermeture TCP nécessite-t-elle deux annonces `FIN` ?
-7. Quelle différence de taille existe entre les en-têtes minimaux TCP et UDP ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 624 à 637.

@@ -78,36 +78,3 @@ Chaque instance calcule sa propre topologie. Des VLAN ayant le même besoin de c
 | RSTP | Rapide | Tous les VLAN partagent un arbre | IEEE 802.1w, rôles et états optimisés |
 | VBST | Rapide selon implémentation | Un arbre par VLAN | Solution Huawei, charge de calcul élevée si nombreux VLAN |
 | MSTP | Rapide | Plusieurs VLAN par instance | IEEE 802.1s, compromis entre charge et équilibrage |
-
-## Pratique TianSemi : choisir le protocole
-
-Pour 200 VLAN et deux chemins physiques, comparez :
-
-- un arbre unique, simple mais sans équilibrage par VLAN ;
-- 200 arbres VBST, très flexibles mais coûteux en ressources ;
-- deux MSTI, par exemple VLAN pairs et VLAN impairs, chacune utilisant un chemin préféré différent.
-
-Justifiez le choix en fonction de la convergence, de l'utilisation des liens, de la compatibilité et de la capacité des équipements.
-
-## À retenir pour l'examen HCIA-Datacom
-
-- RSTP est défini par IEEE 802.1w et converge plus vite que STP.
-- Le port edge peut atteindre immédiatement Forwarding.
-- STP et RSTP partagent un seul arbre pour tous les VLAN.
-- VBST calcule un arbre par VLAN.
-- MSTP regroupe plusieurs VLAN dans une MSTI.
-- Les MSTI indépendantes permettent l'équilibrage avec moins d'arbres que VBST.
-
-## Révision TianSemi
-
-1. Pourquoi STP classique converge-t-il lentement ?
-2. Quelles améliorations essentielles RSTP apporte-t-il ?
-3. Pourquoi mélanger STP et RSTP est-il déconseillé ?
-4. Quelle limite d'utilisation des liens STP et RSTP partagent-ils ?
-5. Quel avantage et quel coût VBST introduit-il ?
-6. Qu'est-ce qu'une MSTI ?
-7. Comment MSTP permet-il l'équilibrage de charge entre VLAN ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 289 à 297.

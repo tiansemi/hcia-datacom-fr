@@ -186,17 +186,3 @@ Qu’une panne se résout par observation et correction minimale : VLANIF arrêt
 
 **Que démontre le lab 17 ?**  
 La dépendance de bout en bout entre VLAN, STP, IP, DHCP, OSPF, WLAN, NAT, SSH et sauvegarde.
-
-## Révision TianSemi
-
-1. Quelles cartes avez-vous répondues sans exemple ni preuve ?
-2. Quelles cartes dépendent du sous-réseautage ou du modèle d’encapsulation ?
-3. Quelles six cartes pourriez-vous transformer immédiatement en mini-lab ?
-4. Quelle confusion revient entre état de contrôle et transfert réel ?
-5. Quelles cartes doivent être retestées après un délai ?
-6. Quelle nouvelle carte issue d’une erreur récente faut-il ajouter ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 1 à 1117.
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 14 à 270.

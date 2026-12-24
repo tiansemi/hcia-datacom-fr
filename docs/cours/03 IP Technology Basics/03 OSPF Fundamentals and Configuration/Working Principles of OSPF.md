@@ -116,28 +116,3 @@ Un routeur peut cumuler plusieurs rôles.
 | 2-Way entre deux DROther | État normal sur réseau multi-accès |
 | Voisins jamais formés | Type de réseau, aire, paramètres Hello/Dead ou authentification |
 | DR inattendu | Priorité, Router ID et ordre de démarrage ; élection non préemptive |
-
-## À retenir pour l'examen HCIA-Datacom
-
-- 2-Way confirme le voisinage bidirectionnel ; Full confirme la synchronisation.
-- L'ordre est Down, Init, 2-Way, ExStart, Exchange, Loading, Full.
-- DD résume, LSR demande, LSU transporte, LSAck confirme.
-- Ethernet utilise par défaut le type broadcast ; PPP le type P2P.
-- DR et BDR réduisent les adjacences sur un réseau multi-accès.
-- Priorité 0 interdit l'élection ; l'élection est non préemptive.
-- Toutes les aires non backbone doivent être reliées à l'aire 0.
-
-## Révision TianSemi
-
-1. Quelle différence existe entre voisin OSPF et adjacent OSPF ?
-2. Que prouvent les états 2-Way et Full ?
-3. Quels paquets interviennent entre Exchange et Full ?
-4. Quels sont les quatre types de réseau OSPF ?
-5. Pourquoi DR et BDR sont-ils nécessaires sur Ethernet multi-accès ?
-6. Comment l'élection départage-t-elle deux candidats ?
-7. Pourquoi une priorité modifiée ne remplace-t-elle pas immédiatement le DR ?
-8. Quel rôle joue l'aire 0 dans un domaine multi-aire ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 469 à 483.

@@ -101,27 +101,3 @@ Lorsqu'une connexion AAA échoue, vérifier dans cet ordre :
 4. la présence du compte local ou la disponibilité du serveur distant ;
 5. les droits retournés ou configurés ;
 6. le service d'accès autorisé pour l'utilisateur.
-
-## À retenir pour l'examen HCIA-Datacom
-
-- Les trois schémas AAA sont déployés indépendamment.
-- Un serveur AAA local Huawei n'assure pas l'accounting.
-- Une méthode de secours est essayée lorsque la méthode précédente ne répond pas, pas lorsqu'elle refuse explicitement l'utilisateur.
-- L'autorisation locale s'appuie notamment sur le niveau de privilège.
-- Le domaine est le point d'association entre l'utilisateur et les politiques AAA.
-- `default_admin` est le domaine global des administrateurs et `default` celui des utilisateurs ordinaires.
-- Par défaut, `@` sépare le nom d'utilisateur du nom de domaine.
-
-## Révision TianSemi
-
-1. Pourquoi Huawei sépare-t-il les schémas d'authentification, d'autorisation et d'accounting ?
-2. Dans quel cas la méthode d'authentification suivante est-elle essayée ?
-3. Que se passe-t-il si un serveur AAA répond explicitement par un refus ?
-4. Quel élément limite les commandes d'un administrateur authentifié localement ?
-5. Quelles configurations un domaine AAA peut-il associer ?
-6. Quel domaine global s'applique par défaut à un administrateur ?
-7. Comment le nom `alice@datacom` est-il interprété avec les paramètres par défaut ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 600 à 608.

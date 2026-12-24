@@ -90,16 +90,3 @@ L’ACL classe les paquets ; la policy MQC applique le comportement au trafic co
 | Les deux échouent | Règle permit absente ou problème de routage | Ajouter l’autorisation explicite et valider OSPF hors policy. |
 | Compteur deny nul | Source du test différente | Utiliser `ping -a 10.1.1.1`. |
 | ACL correcte mais sans effet | ACL non liée au classifier | Contrôler classifier, behavior et policy. |
-
-## Révision TianSemi
-
-1. Pourquoi une ACL seule ne filtre-t-elle pas encore le trafic dans ce lab ?
-2. Quel rôle joue le classifier MQC ?
-3. Pourquoi la policy est-elle appliquée en sortie de `GE0/0/2` ?
-4. Comment prouver que la règle deny correspond au bon flux ?
-5. Pourquoi conserver une règle permit explicite après le deny ?
-6. Quelle autre interface/direction pourrait produire un filtrage équivalent ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 136 à 142 (pages 134 à 140 du guide).

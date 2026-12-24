@@ -155,16 +155,3 @@ La réapparition de l’assistant de mot de passe initial après redémarrage co
 | La commande abrégée est ambiguë | Plusieurs mots-clés partagent le préfixe | Utiliser `?`, saisir davantage de caractères, puis `Tab`. |
 | Configuration perdue | `save` non exécuté ou mauvais fichier de démarrage | Contrôler `compare configuration` et `display startup`. |
 | Configuration conservée après effacement | Sauvegarde acceptée pendant `reboot` | Relire les invites et vérifier le fichier du prochain démarrage avant de confirmer. |
-
-## Révision TianSemi
-
-1. Quelle différence existe entre vue utilisateur, vue système et vue d’interface ?
-2. Comment l’aide `?` et la touche `Tab` réduisent-elles les erreurs de saisie ?
-3. Pourquoi `undo portswitch` est-il nécessaire avant l’adresse IP dans ce lab ?
-4. Quelle différence existe entre configuration courante et configuration de prochain démarrage ?
-5. Pourquoi `reset saved-configuration` peut-il sembler inefficace si l’on accepte ensuite la sauvegarde proposée par `reboot` ?
-6. Quelles preuves faut-il collecter avant une restauration usine ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 14 à 26 (pages 12 à 24 du guide).

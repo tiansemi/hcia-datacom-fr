@@ -89,27 +89,3 @@ L'équipement transmet la demande au serveur RADIUS. Celui-ci vérifie l'utilisa
 | Administration | Répétée sur chaque équipement | Centralisée. |
 | Échelle naturelle | Faible nombre de comptes | Parc important et nombreux utilisateurs. |
 | Usage typique du cours | Administrateurs | Utilisateurs d'accès ou administration centralisée. |
-
-## À retenir pour l'examen HCIA-Datacom
-
-- AAA signifie authentication, authorization et accounting.
-- L'authentification vérifie l'identité, l'autorisation attribue des droits et l'accounting enregistre l'utilisation.
-- Un équipement réseau agit généralement comme client AAA.
-- AAA peut être local ou s'appuyer sur un serveur distant.
-- RADIUS est le protocole AAA le plus couramment utilisé dans les scénarios réels présentés par Huawei.
-- RADIUS utilise UDP 1812 pour l'authentification et UDP 1813 pour l'accounting.
-- HWTACACS utilise TCP 49 et sépare les trois fonctions.
-
-## Révision TianSemi
-
-1. Quel problème de gestion AAA résout-il mieux qu'un contrôle fondé uniquement sur les adresses IP ?
-2. Quelle différence existe entre authentification et autorisation ?
-3. Quel est le rôle du client AAA dans l'architecture Huawei ?
-4. Pourquoi AAA distant est-il adapté à une administration centralisée ?
-5. Quels ports et quel protocole de transport RADIUS utilise-t-il ?
-6. Quelle différence structurelle distingue RADIUS de HWTACACS ?
-7. LDAP et AD fournissent-ils une fonction d'accounting ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 591 à 599.

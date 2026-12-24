@@ -84,17 +84,6 @@ Huawei recommande de planifier d'abord le sous-réseau qui possède le plus gran
 
 Le support illustre des /32 pour les loopbacks, /30 pour les interconnexions et /24 pour les terminaux. Ce sont des pratiques d'exemple, pas une règle universelle à appliquer sans analyser le réseau.
 
-## Pratique TianSemi
-
-Découpez `192.168.20.0/24` pour trois groupes de 60, 30 et 12 hôtes.
-
-1. 60 hôtes : `/26`, bloc de 64.
-2. 30 hôtes : `/27`, bloc de 32.
-3. 12 hôtes : `/28`, bloc de 16.
-4. Allouez du plus grand au plus petit, puis documentez réseau, plage et broadcast.
-
-Une allocation possible : `192.168.20.0/26`, `192.168.20.64/27`, `192.168.20.96/28`.
-
 ## Erreurs fréquentes
 
 - compter réseau et broadcast parmi les hôtes ;
@@ -102,24 +91,3 @@ Une allocation possible : `192.168.20.0/26`, `192.168.20.64/27`, `192.168.20.96/
 - commencer un sous-réseau sur une adresse non alignée ;
 - allouer les petits réseaux avant les grands en VLSM ;
 - créer des blocs impossibles à résumer faute de contiguïté.
-
-## À retenir pour l'examen HCIA-Datacom
-
-- Emprunter un bit double le nombre de sous-réseaux et divise la taille de bloc par deux.
-- `2^h - 2` donne les hôtes utilisables dans le modèle du cours.
-- Les bits hôte à 0 donnent le réseau, à 1 le broadcast.
-- VLSM adapte les préfixes aux besoins.
-- Planifier du plus grand besoin au plus petit.
-
-## Révision TianSemi
-
-1. Pourquoi le subnetting réduit-il le gaspillage d'adresses ?
-2. Que produit l'emprunt d'un bit à la partie hôte ?
-3. Quels sont les deux sous-réseaux obtenus à partir de `192.168.10.0/24` avec /25 ?
-4. Quel préfixe minimal couvre 40 hôtes ?
-5. Pourquoi commencer par le plus grand sous-réseau en VLSM ?
-6. Quels quatre principes Huawei propose-t-il pour la planification ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 361 à 370.

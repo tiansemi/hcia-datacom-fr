@@ -169,16 +169,3 @@ Le hachage par IP destination conserve les paquets d’un même flux sur un memb
 | Mode LACP impossible à changer | Interfaces membres encore présentes | Exécuter `undo trunkport ...`, changer le mode, puis réajouter. |
 | Lien de secours jamais sélectionné | Priorités ou seuils incohérents | Contrôler Actor, priorités et `max/least active-linknumber`. |
 | Eth-Trunk Down malgré un port Up | Seuil minimal réglé à 2 | Rétablir un deuxième membre ou revoir le seuil justifié par la bande passante minimale. |
-
-## Révision TianSemi
-
-1. Quels bénéfices l’Eth-Trunk apporte-t-il par rapport à trois liens STP indépendants ?
-2. Pourquoi faut-il retirer les membres avant de passer du mode manuel au mode LACP ?
-3. Comment l’Actor LACP et les ports actifs sont-ils sélectionnés ?
-4. Quelle différence existe entre `least active-linknumber` et `lacp max active-linknumber` ?
-5. Pourquoi `GE1/0/10` remplace-t-il un lien défaillant mais ne suffit-il pas lorsque deux liens sont arrêtés ?
-6. Quel effet produit la préemption après le rétablissement des liens prioritaires ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 60 à 71 (pages 58 à 69 du guide).

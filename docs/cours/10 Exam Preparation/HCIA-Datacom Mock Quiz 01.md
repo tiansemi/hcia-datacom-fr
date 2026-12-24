@@ -277,8 +277,3 @@ Ce quiz est une création TianSemi destinée au diagnostic. Il ne contient pas d
 ## Exploiter le résultat
 
 Regroupez vos erreurs par mécanisme, pas seulement par numéro. Pour chaque mauvaise réponse, ajoutez une ligne au [[HCIA-Datacom Weak Points Tracker]] et une preuve à produire.
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 1 à 1117.
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 14 à 270.

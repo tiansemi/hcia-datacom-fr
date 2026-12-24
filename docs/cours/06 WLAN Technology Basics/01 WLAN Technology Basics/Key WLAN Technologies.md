@@ -93,36 +93,3 @@ CSMA/CA cherche donc à éviter les collisions :
 4. transmettre ;
 5. attendre l'ACK ;
 6. retransmettre en l'absence d'ACK.
-
-## Pratique TianSemi
-
-Pour un AP 4×4 utilisant 80 MHz et 1024-QAM :
-
-1. donnez le nombre maximal de flux spatiaux avec un client 2×2 ;
-2. expliquez pourquoi passer à 160 MHz ne double pas toujours le débit réel ;
-3. indiquez l'effet d'un signal faible sur 1024-QAM ;
-4. décrivez la réaction CSMA/CA lorsque le canal est occupé.
-
-## À retenir pour l'examen HCIA-Datacom
-
-- QAM combine amplitude et phase ; 64-QAM transporte 6 bits par symbole.
-- OFDM répartit les données sur des sous-porteuses orthogonales.
-- L'agrégation augmente la largeur du canal et le nombre de sous-porteuses.
-- MIMO augmente capacité ou fiabilité grâce aux antennes et flux spatiaux.
-- Le nombre de flux est limité par la plus petite dimension du système MIMO.
-- CSMA/CA écoute, attend, recule aléatoirement et exige un ACK.
-- Le WLAN évite les collisions car leur détection fiable est impraticable en radio.
-
-## Révision TianSemi
-
-1. Quels quatre leviers augmentent le débit WLAN ?
-2. Combien de bits un symbole 4096-QAM transporte-t-il ?
-3. Pourquoi les sous-porteuses OFDM peuvent-elles se chevaucher ?
-4. Quel est le rôle du canal primaire dans une agrégation ?
-5. Combien de flux un système 3×2 MIMO peut-il transporter au maximum ?
-6. Quelle différence existe entre nœud caché et nœud exposé ?
-7. Pourquoi CSMA/CA attend-il un ACK après une trame de données ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 805 à 819.

@@ -92,16 +92,6 @@ Les commandes d’authentification et de confidentialité demandent les secrets 
 
 Le `source-interface` limite l’adresse locale utilisée pour recevoir et répondre au NMS. Le `target-host` désigne la destination des notifications ; `trap enable` active leur émission. Les deux sont nécessaires pour recevoir effectivement les traps.
 
-## Pratique TianSemi : validation d’une supervision
-
-1. Créez une vue de lecture limitée aux objets nécessaires plutôt que d’exposer tout l’arbre.
-2. Configurez un groupe SNMPv3 en mode `privacy`.
-3. Ajoutez un utilisateur avec authentification et chiffrement.
-4. Fixez l’interface source de gestion.
-5. Déclarez le NMS comme destination des traps.
-6. Depuis le NMS, lisez un OID autorisé puis tentez un OID exclu.
-7. Déclenchez un événement de lab et confirmez sa réception.
-
 ## Troubleshooting
 
 | Symptôme | Vérification |
@@ -111,27 +101,3 @@ Le `source-interface` limite l’adresse locale utilisée pour recevoir et répo
 | Lecture partielle | MIB chargée sur le NMS et vue VACM appliquée au groupe. |
 | Requêtes OK, aucun trap | `target-host`, `trap enable`, joignabilité du NMS et vue de notification. |
 | OID affiché sans nom | MIB correspondante absente de la plateforme. |
-
-## À retenir pour l’examen HCIA-Datacom
-
-- NMS et agent échangent des messages décrivant des objets de MIB identifiés par OID.
-- Get, Get-Next, Set, Response et Trap existent dès SNMPv1.
-- SNMPv2c ajoute notamment Get-Bulk et Inform.
-- Inform exige un acquittement ; Trap n’en exige pas.
-- SNMPv3 apporte USM, authentification, chiffrement et contrôle par vues.
-- SNMPv3 est le choix recommandé lorsque la sécurité compte.
-
-## Révision TianSemi
-
-1. Quels rôles remplissent le NMS et l’agent SNMP ?
-2. Qu’est-ce qu’une MIB et comment un OID identifie-t-il un objet ?
-3. Quelle différence existe entre Get et Get-Next ?
-4. Pourquoi Get-Bulk est-il utile ?
-5. Quelle différence existe entre Trap et Inform ?
-6. Qu’apportent USM et VACM dans SNMPv3 ?
-7. Pourquoi faut-il configurer à la fois `target-host` et `trap enable` ?
-8. Pourquoi éviter SNMPv1 et v2c sur un réseau non protégé ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 943 à 954.

@@ -122,16 +122,3 @@ La route par défaut de S1 envoie déjà le trafic à R1. Il manque la route R1 
 | S1 sans adresse globale | RA désactivé ou préfixe absent | Vérifier `ipv6 nd ra halt disable` et le préfixe RA. |
 | Adresse SLAAC présente, destination distante absente | Routes statiques incomplètes | Ajouter route aller sur R1 et route retour sur S2. |
 | Voisin absent | IPv6 non activé ou lien Down | Vérifier `ipv6 enable`, état physique et préfixe du lien. |
-
-## Révision TianSemi
-
-1. Pourquoi faut-il préciser l’interface lors d’un ping vers une link-local ?
-2. Quelle différence existe entre link-local et adresse globale dans ce lab ?
-3. Quel message permet à S1 de réaliser SLAAC ?
-4. Comment S1 obtient-il sa route par défaut ?
-5. Quelles routes statiques rendent la loopback S2 joignable depuis S1 ?
-6. Pourquoi une adresse globale correcte ne garantit-elle pas à elle seule le chemin retour ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 125 à 135 (pages 123 à 133 du guide).

@@ -180,15 +180,6 @@ Le lab « Basic Operations on Huawei Network Devices » reprend la connexion par
 4. vérifier l'apparition du prompt `<HUAWEI>` ;
 5. poursuivre avec les commandes de base décrites dans la note suivante.
 
-## Résumé fidèle du cours
-
-- La CLI permet une administration fine ; le web simplifie une partie des opérations.
-- Console est un accès local ; Telnet et STelnet sont des accès distants par VTY.
-- STelnet est plus sûr que Telnet.
-- La connexion console par défaut utilise 9600-8-N-1 sans contrôle de flux.
-- Le système web utilise HTTPS et nécessite une adresse de management et un compte administrateur.
-- Les paramètres par défaut varient selon le modèle et la version.
-
 ## Diagnostic des problèmes de connexion
 
 | Symptôme | Vérification prioritaire |
@@ -201,27 +192,3 @@ Le lab « Basic Operations on Huawei Network Devices » reprend la connexion par
 | procédure par défaut inefficace | vérifier le modèle et la version dans la documentation produit |
 
 Le diagnostic doit commencer par le mode de connexion utilisé. Une console locale ne dépend pas de la connectivité IP, contrairement à Telnet, STelnet et HTTPS.
-
-## À retenir pour l'examen HCIA-Datacom
-
-- Console correspond à un accès local ; Telnet et STelnet utilisent les interfaces VTY.
-- STelnet protège mieux la session que Telnet.
-- Les paramètres console présentés sont 9600-8-N-1 sans contrôle de flux.
-- Le système web utilise HTTPS et une adresse de management.
-- Un seul utilisateur peut utiliser l'interface console ; la capacité VTY dépend de la plateforme.
-- Les valeurs par défaut du système web sont spécifiques au modèle présenté.
-
-## Révision TianSemi
-
-1. Quelle différence faut-il établir entre une connexion console et une connexion VTY ?
-2. Pourquoi la console reste-t-elle utile lors d'une première mise en service ou d'une perte de connectivité IP ?
-3. Quels paramètres série Huawei présente-t-il pour la connexion console par défaut ?
-4. Pourquoi STelnet doit-il être préféré à Telnet lorsque les deux sont possibles ?
-5. Quels éléments sont nécessaires avant une connexion au système web ?
-6. Pourquoi ne faut-il pas appliquer aveuglément l'adresse et le port HTTPS de l'exemple à un autre modèle ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 96-105.
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 14-15.
-- Huawei Talent, HCIA-Datacom V2.0 : https://e.huawei.com/en/talent/#/cert/product-details?certifiedProductId=1316&authenticationLevel=CTYPE_CARE_HCIA&technicalField=IIC&version=2.0

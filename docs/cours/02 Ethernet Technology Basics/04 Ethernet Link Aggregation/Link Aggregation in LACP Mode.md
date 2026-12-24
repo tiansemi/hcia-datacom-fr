@@ -74,15 +74,6 @@ Le hachage peut utiliser :
 
 Le choix est local pour le trafic sortant. Il doit correspondre à la diversité réelle du trafic. Si toutes les MAC sont identiques mais que les IP varient, un hachage IP répartit mieux les flux qu'un hachage MAC.
 
-## Pratique TianSemi : dérouler l'élection
-
-Deux switchs ont quatre membres et un maximum de deux actifs. Les priorités système sont égales, mais `SW1` possède la plus petite MAC.
-
-1. `SW1` devient Actor.
-2. Si les priorités d'interface sont égales, les deux plus petits numéros deviennent actifs.
-3. Les deux autres membres restent inactifs.
-4. Si le premier membre actif tombe, le membre inactif au plus petit numéro est sélectionné.
-
 ## Troubleshooting
 
 | Symptôme | Vérification |
@@ -93,27 +84,3 @@ Deux switchs ont quatre membres et un maximum de deux actifs. Les priorités sys
 | Mauvais membre actif | Priorité LACP du port puis numéro d'interface |
 | Répartition très inégale | Clés de hachage adaptées aux flux observés |
 | Un seul gros flux ne dépasse pas un lien | Comportement normal de la répartition par flux |
-
-## À retenir pour l'examen HCIA-Datacom
-
-- LACP négocie par LACPDU.
-- Actor : priorité système, puis MAC ; plus petit gagne.
-- Liens actifs : priorité d'interface, puis numéro ; plus petit gagne.
-- Les priorités système et interface valent 32768 par défaut.
-- Le maximum d'actifs doit être identique aux deux extrémités.
-- Eth-Trunk répartit par flux pour préserver l'ordre des paquets.
-
-## Révision TianSemi
-
-1. Quelles informations principales une LACPDU transporte-t-elle ?
-2. Quelle différence existe entre static et dynamic LACP après un échec de négociation ?
-3. Comment l'Actor est-il élu ?
-4. Comment les interfaces actives sont-elles sélectionnées ?
-5. Quel rôle joue le maximum de liens actifs ?
-6. Pourquoi Eth-Trunk préfère-t-il la répartition par flux ?
-7. Comment choisir entre un hachage IP et MAC ?
-8. Un flux unique utilise-t-il simultanément tous les membres ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 313 à 324.

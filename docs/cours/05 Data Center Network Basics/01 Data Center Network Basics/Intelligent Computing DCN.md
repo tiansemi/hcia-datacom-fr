@@ -64,37 +64,3 @@ PFC freine localement ; ECN signale la congestion jusqu'à l'émetteur. Ils sont
 **Remote Direct Memory Access** permet à une carte réseau de lire ou écrire directement la mémoire distante sans copies répétées via la mémoire du noyau. Le CPU et la pile classique sont moins sollicités.
 
 **RoCE** transporte RDMA sur Ethernet ; RoCEv2 est la variante la plus utilisée dans le support. La carte réseau doit le prendre en charge.
-
-## Pratique TianSemi : analyser une congestion
-
-Un cluster entraîne un modèle sur huit GPU. Tous envoient simultanément vers un nœud d'agrégation :
-
-1. identifiez le motif incast ;
-2. expliquez l'effet d'une perte sur la barrière de synchronisation ;
-3. placez l'action de PFC sur le lien congestionné ;
-4. décrivez la boucle de rétroaction ECN/CNP ;
-5. expliquez ce que RDMA réduit côté serveur.
-
-## À retenir pour l'examen HCIA-Datacom
-
-- Le calcul intelligent privilégie le débit de tâches massivement parallèles.
-- Les échanges GPU sont all-to-all et synchronisés.
-- La perte d'un paquet peut ralentir toute une itération.
-- PFC contrôle localement une file par priorité.
-- ECN marque la congestion et provoque un ralentissement de bout en bout.
-- RDMA réduit copies mémoire, intervention du noyau et latence.
-- RoCE permet RDMA sur Ethernet.
-
-## Révision TianSemi
-
-1. Pourquoi la latence réseau réduit-elle l'utilisation des GPU ?
-2. Qu'est-ce qu'un motif all-to-all ?
-3. Pourquoi l'incast peut-il saturer un port ?
-4. Quand un équipement envoie-t-il une trame PFC ?
-5. Comment ECN fait-il réduire le débit de la source ?
-6. Quelle différence de portée existe entre PFC et ECN ?
-7. Comment RDMA réduit-il la latence serveur ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 767 à 776.

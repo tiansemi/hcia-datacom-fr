@@ -164,26 +164,6 @@ L’ordre de lecture est important :
 4. adresse IP attribuée ;
 5. connectivité vers la passerelle et les ressources autorisées.
 
-## Pratique obligatoire : fiche de préparation
-
-Avant toute saisie, remplissez :
-
-| Élément | Valeur à décider |
-| --- | --- |
-| VLAN et sous-réseau de gestion |  |
-| Source CAPWAP |  |
-| Mode de découverte du WAC |  |
-| Mode d’authentification des AP |  |
-| Groupe AP |  |
-| Code pays |  |
-| SSID |  |
-| Politique de sécurité |  |
-| Mode direct ou tunnel |  |
-| VLAN de service |  |
-| Source DHCP des stations |  |
-
-Transformez ensuite chaque ligne en objet de configuration ou en test de validation.
-
 ## Troubleshooting orienté profils
 
 | Résultat | Cause probable | Action |
@@ -193,28 +173,3 @@ Transformez ensuite chaque ligne en objet de configuration ou en test de validat
 | VAP présent avec mauvais SSID | Mauvais SSID profile référencé | Lire la chaîne VAP → SSID profile. |
 | VAP actif, station refusée | Security profile ou limite de stations | Vérifier la politique et les contrôles d’accès STA. |
 | Station associée sans adresse | VLAN de service ou DHCP | Contrôler le mode de transfert et le chemin DHCP. |
-
-## À retenir pour l’examen HCIA-Datacom
-
-- La procédure suit : connectivité, AP group, source CAPWAP, admission AP, profils, liaisons, vérifications.
-- Chaque AP en ligne appartient à un seul AP group.
-- Regulatory domain, SSID, security et VAP sont les profils de base du service.
-- Le VAP profile référence SSID et sécurité et porte le mode de transfert et le VLAN de service.
-- Les profils peuvent s’appliquer au groupe ou à un AP ; la configuration spécifique à l’AP est prioritaire.
-- `display ap all`, `display vap all` et `display station all` valident des étapes différentes.
-
-## Révision TianSemi
-
-1. Pourquoi la connectivité doit-elle être vérifiée avant les profils WLAN ?
-2. Quel est l’intérêt d’un AP group ?
-3. Pourquoi la source CAPWAP doit-elle être joignable et unique ?
-4. Quels modes d’authentification des AP sont disponibles ?
-5. Que configurent les profils réglementaire, SSID, sécurité et VAP ?
-6. Où définit-on le mode de transfert et le VLAN de service ?
-7. Quelle configuration est prioritaire entre AP group et AP individuel ?
-8. Dans quel ordre faut-il vérifier AP, VAP, station et adressage ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 905 à 917.
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 172 à 186, correspondant aux pages 170 à 184 du document.

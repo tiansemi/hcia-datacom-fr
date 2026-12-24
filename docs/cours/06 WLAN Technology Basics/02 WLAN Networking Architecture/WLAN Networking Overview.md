@@ -94,16 +94,6 @@ Le nom commun utilisé par les BSS de cet ESS est l’**ESSID**. Dans l’usage 
 
 Le seul SSID ne suffit donc pas à garantir un réseau sûr, stable ou facile à administrer. Il faut aussi choisir une architecture adaptée.
 
-## Pratique TianSemi : lire un déploiement multi-SSID
-
-Un AP diffuse `Employes` et `Invites`. Un second AP diffuse les mêmes noms dans une autre zone.
-
-1. Représentez les quatre VAP.
-2. Attribuez un BSSID distinct à chacun.
-3. Regroupez les deux BSS `Employes` dans un ESS et les deux BSS `Invites` dans un autre.
-4. Expliquez pourquoi les deux SSID peuvent être identiques d’un AP à l’autre alors que les BSSID doivent rester différents.
-5. Indiquez ce que la station voit et ce que l’infrastructure doit distinguer.
-
 ## Erreurs de compréhension fréquentes
 
 | Confusion | Correction |
@@ -112,28 +102,3 @@ Un AP diffuse `Employes` et `Invites`. Un second AP diffuse les mêmes noms dans
 | « Un AP ne fournit qu’un WLAN. » | Plusieurs VAP permettent plusieurs SSID sur un même AP. |
 | « Un ESS est la couverture d’un seul AP. » | Un ESS regroupe plusieurs BSS partageant le même SSID. |
 | « Deux AP d’un même ESS ont le même BSSID. » | Ils partagent le SSID, mais chaque VAP conserve son propre BSSID. |
-
-## À retenir pour l’examen HCIA-Datacom
-
-- Le SSID identifie un WLAN pour l’utilisateur et rattache le service à sa configuration.
-- Un AP peut héberger plusieurs VAP et donc plusieurs SSID.
-- Un VAP et ses stations forment un BSS ; le BSSID est l’adresse MAC du VAP.
-- Un ESS réunit plusieurs BSS partageant le même SSID afin d’étendre la couverture.
-- SSID et BSSID ne doivent pas être confondus : un nom peut se répéter, une identité technique reste unique.
-- La sélection du SSID et l’authentification ne décrivent qu’une partie de l’accès ; l’architecture WLAN reste déterminante.
-
-## Révision TianSemi
-
-1. Quelles sont les quatre fonctions principales d’un SSID ?
-2. Pourquoi crée-t-on plusieurs VAP sur un même AP ?
-3. De quels éléments un BSS est-il constitué ?
-4. Pourquoi le BSSID doit-il être unique ?
-5. Quelle différence existe entre SSID et BSSID ?
-6. Comment un ESS étend-il la couverture d’un WLAN ?
-7. Pourquoi plusieurs BSS d’un ESS partagent-ils un SSID mais pas un BSSID ?
-8. Pourquoi la seule configuration d’un SSID ne garantit-elle pas un WLAN sûr et stable ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 839 à 844.
-

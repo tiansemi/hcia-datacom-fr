@@ -99,25 +99,3 @@ Une adresse link-local n'est unique qu'à l'intérieur d'un lien ; il faut donc 
 | Adresse reste tentative | DAD et doublon sur le lien |
 | Pas de route par défaut SLAAC | Réception RA et émission RA du routeur |
 | Autoconfiguration partielle | Préfixe et bits M/O du RA |
-
-## À retenir pour l'examen HCIA-Datacom
-
-- ICMPv6 est nécessaire au bon fonctionnement d'IPv6.
-- Packet Too Big remplace la fragmentation intermédiaire.
-- RS/RA découvrent les routeurs ; NS/NA résolvent les adresses.
-- NDP remplace plusieurs fonctions d'ARP et ajoute DAD.
-- DAD utilise une source `::` et une destination solicited-node.
-- Un ping vers une link-local doit identifier le lien.
-
-## Révision TianSemi
-
-1. Quelles fonctions IPv6 s'appuient sur ICMPv6 ?
-2. Pourquoi Packet Too Big est-il indispensable ?
-3. Quels messages réalisent la découverte de routeur ?
-4. Quels messages remplacent ARP pour la résolution d'adresse ?
-5. Comment DAD décide-t-il qu'une adresse est unique ?
-6. Pourquoi faut-il préciser une interface pour pinguer une link-local ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 528 à 541.

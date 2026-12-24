@@ -155,17 +155,3 @@ Pour chaque famille, choisissez une commande et rédigez :
 2. le champ exact à observer ;
 3. deux sorties possibles ;
 4. la prochaine commande différente pour chaque sortie.
-
-## Révision TianSemi
-
-1. Pourquoi `display interface brief` ne suffit-il pas à prouver un service DHCP ?
-2. Quelle suite de commandes sépare une panne VLAN d’une panne de routage ?
-3. Quelle preuve confirme qu’une route OSPF est installée, et pas seulement qu’un voisin existe ?
-4. Comment vérifier séparément AP, VAP et STA ?
-5. Pourquoi faut-il contrôler le sens d’application d’une ACL ?
-6. Quelles commandes de cette liste présentent un risque si elles sont exécutées sans plan de retour ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 87 à 1078.
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 14 à 270.

@@ -110,38 +110,3 @@ La différence importante avec un trunk est qu'une interface hybrid peut émettr
 | Access | PVID uniquement | Tag retiré |
 | Trunk | Liste autorisée | Retiré si VID = PVID, conservé sinon |
 | Hybrid | Listes tagged et untagged | Selon la liste configurée |
-
-## Pratique TianSemi : suivre une trame
-
-Deux switchs sont reliés par un trunk dont le PVID vaut 1 et qui autorise les VLAN 10 et 20. Un PC du VLAN 10 envoie une trame non taguée sur un port access VLAN 10.
-
-1. Quel tag est ajouté sur le switch d'accès ?
-2. Sous quelle forme la trame sort-elle sur le trunk ?
-3. Pourquoi le switch distant peut-il identifier le VLAN ?
-4. Sous quelle forme la trame sort-elle vers un autre PC raccordé à un port access VLAN 10 ?
-
-Résultat attendu : ajout d'un tag VID 10, transport tagué sur le trunk puisque le PVID du trunk vaut 1, identification par le VID, puis retrait du tag sur le port access de sortie.
-
-## À retenir pour l'examen HCIA-Datacom
-
-- IEEE 802.1Q ajoute un tag de 4 octets.
-- `0x8100` est le TPID standard présenté.
-- Le VID utilisable va de 1 à 4094.
-- Le PVID classe les trames non taguées reçues.
-- Access : un VLAN ; trunk : plusieurs VLAN ; hybrid : contrôle tagged/untagged par VLAN.
-- Un trunk n'accepte que les VLAN de sa liste autorisée.
-
-## Révision TianSemi
-
-1. Où le tag 802.1Q est-il inséré dans la trame ?
-2. Quels sont les quatre champs du tag et leurs tailles ?
-3. Quelle plage de VID est utilisable ?
-4. Quel rôle joue le PVID à la réception d'une trame non taguée ?
-5. Quelle différence essentielle existe entre access, trunk et hybrid ?
-6. Comment un trunk émet-il une trame dont le VID égale son PVID ?
-7. Pourquoi l'affectation par MAC est-elle à la fois flexible et risquée ?
-8. Quelles sont les cinq méthodes d'affectation VLAN citées par Huawei ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 196 à 215.

@@ -79,44 +79,9 @@ iMaster NCE-Campus est la plateforme principale de configuration et de gestion d
 
 iMaster NCE-Campus peut s’appuyer sur DHCP Option 148 et NETCONF pour l’enregistrement automatique des équipements, puis appliquer la configuration prévue depuis le contrôleur.
 
-## Pratique TianSemi : scénario ZTP raisonné
-
-Une entreprise ouvre dix agences identiques.
-
-1. définissez les paramètres que le DHCP doit fournir à un switch à l’état usine ;
-2. décrivez son enregistrement auprès d’iMaster NCE-Campus ;
-3. distinguez les flux southbound vers les équipements et northbound vers les applications ;
-4. listez les politiques communes à livrer automatiquement ;
-5. déterminez les données à collecter pour l’O&M ;
-6. prévoyez le comportement en cas d’indisponibilité temporaire du contrôleur.
-
 ## Limites à garder en tête
 
 - Une plateforme centralisée doit être dimensionnée et sécurisée comme un composant critique.
 - L’automatisation amplifie une bonne politique comme une mauvaise ; modèles et validations sont indispensables.
 - Les protocoles southbound doivent être protégés et leurs droits limités.
 - La visibilité dépend de la qualité des données remontées par les équipements.
-
-## À retenir pour l’examen HCIA-Datacom
-
-- iMaster NCE combine gestion, contrôle et analyse.
-- iMaster NCE-Campus est la plateforme de configuration et de gestion du campus Huawei.
-- Elle utilise notamment SNMP, NETCONF, HTTP et SSH vers l’infrastructure.
-- Ses bénéfices sont résumés par simplification, élasticité et ouverture.
-- ZTP accélère l’enregistrement et le déploiement de masse.
-- Les API northbound permettent l’intégration d’applications tierces.
-
-## Révision TianSemi
-
-1. Quelles trois capacités iMaster NCE intègre-t-il ?
-2. Quels sont les trois grands niveaux de son architecture ?
-3. Quel rôle remplit iMaster NCE-Campus ?
-4. Quels protocoles southbound sont cités par Huawei ?
-5. Comment ZTP simplifie-t-il le déploiement ?
-6. Que signifient les bénéfices « simplifié, élastique et ouvert » ?
-7. Quelle différence existe entre API northbound et protocole southbound ?
-8. Pourquoi le contrôleur doit-il être considéré comme critique ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 973 à 978.

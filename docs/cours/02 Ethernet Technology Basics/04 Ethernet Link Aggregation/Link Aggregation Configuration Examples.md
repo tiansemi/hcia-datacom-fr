@@ -134,17 +134,6 @@ Contrôlez :
 - nombre maximal et minimal de liens actifs ;
 - cohérence des interfaces avec l'équipement pair.
 
-## Mini-lab TianSemi
-
-1. Reliez deux switchs avec trois liens.
-2. Créez Eth-Trunk 1 en LACP statique selon la syntaxe disponible.
-3. Limitez le groupe à deux liens actifs et gardez le troisième en secours.
-4. Configurez l'interface logique comme trunk pour les VLAN 10 et 20.
-5. Vérifiez `display eth-trunk 1` aux deux extrémités.
-6. Déconnectez un membre actif et confirmez la sélection du secours.
-7. Vérifiez que l'Eth-Trunk reste Up tant que le minimum d'actifs est respecté.
-8. Déconnectez un second membre et observez l'effet du seuil minimal.
-
 ## Troubleshooting
 
 | Symptôme | Contrôle prioritaire |
@@ -155,29 +144,3 @@ Contrôlez :
 | Commande LACP rejetée | Vérifier si la plateforme attend `mode lacp` ou `mode lacp-static` |
 | Perte après retour d'un meilleur lien | État et délai de préemption |
 | Charge concentrée sur un membre | Algorithme de hachage inadapté aux flux |
-
-## À retenir pour l'examen HCIA-Datacom
-
-- `interface eth-trunk` crée l'interface logique.
-- Les membres peuvent être ajoutés depuis leur vue ou avec `trunkport`.
-- Le mode doit être identique aux deux extrémités.
-- `lacp max active-linknumber` définit le nombre maximal d'actifs.
-- `least active-linknumber` protège la bande passante minimale.
-- La configuration VLAN s'applique à l'Eth-Trunk logique.
-- `display eth-trunk` est la vérification principale.
-
-## Révision TianSemi
-
-1. Quelles sont les deux méthodes pour ajouter un membre à un Eth-Trunk ?
-2. Pourquoi les syntaxes `mode lacp` et `mode lacp-static` peuvent-elles différer ?
-3. Quel paramètre doit être identique aux deux extrémités en LACP ?
-4. À quoi sert `least active-linknumber` ?
-5. Où configure-t-on le trunk VLAN : membres ou interface logique ?
-6. Quelle commande affiche l'état et les membres du groupe ?
-7. Quel effet attend-on après la panne d'un membre actif avec un secours disponible ?
-8. Pourquoi le choix de l'algorithme de charge doit-il suivre la diversité des flux ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 325 à 333.
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 60 à 71 pour le lab officiel de configuration Ethernet Link Aggregation.

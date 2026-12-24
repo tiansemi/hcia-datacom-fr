@@ -147,16 +147,3 @@ Ne désactivez pas STP pour créer la panne : vous risqueriez une vraie boucle e
 | Tous les liens ne transmettent pas | Fonctionnement normal d’un arbre sans boucle | Identifier le port alternate/discarding ; ne pas le forcer en forwarding. |
 | Recalculs fréquents | Port terminal non edge ou liaison instable | Vérifier Last TC, câblage et configuration edge. |
 | Perte après panne unique | Chemin de secours absent ou également down | Contrôler états physiques et nouvelle convergence sur chaque commutateur. |
-
-## Révision TianSemi
-
-1. Pourquoi deux liens parallèles de couche 2 ne peuvent-ils pas tous transmettre indépendamment sans agrégation ?
-2. Comment prouver qu’un commutateur est la racine ?
-3. Quel effet produit l’augmentation du coût de `GE1/0/1` sur S4 ?
-4. Pourquoi le résultat initial peut-il différer de celui du guide ?
-5. Quelle différence opérationnelle observe-t-on entre STP et RSTP dans ce lab ?
-6. Quels ports peuvent être déclarés edge et quel risque existe si un commutateur y est branché ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 47 à 59 (pages 45 à 57 du guide).

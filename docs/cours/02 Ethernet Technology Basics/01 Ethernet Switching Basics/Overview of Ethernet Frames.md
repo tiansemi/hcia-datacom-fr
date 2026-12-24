@@ -118,25 +118,6 @@ Une adresse MAC multicast identifie un groupe de nœuds. Hors adresse de broadca
 | Broadcast | Tous les nœuds du domaine | `FF-FF-FF-FF-FF-FF` |
 | Multicast | Un groupe de nœuds | `01-80-C2-00-00-01` |
 
-## Pratique TianSemi : décoder une trame
-
-Analysez l'en-tête Ethernet II suivant :
-
-```text
-DMAC  FF-FF-FF-FF-FF-FF
-SMAC  00-1E-10-DD-DD-02
-Type  0x0806
-```
-
-Répondez aux questions :
-
-1. Quel est le mode de livraison de la trame ?
-2. Quelle interface est l'émetteur ?
-3. Quel protocole est encapsulé ?
-4. Quels équipements du domaine de broadcast doivent examiner la trame ?
-
-Résultat attendu : il s'agit d'une trame de broadcast émise par `00-1E-10-DD-DD-02`, transportant ARP ; toutes les interfaces du même domaine de broadcast la reçoivent et examinent son contenu.
-
 ## Troubleshooting : vérifier le bon champ
 
 | Symptôme ou question | Champ à examiner |
@@ -146,31 +127,3 @@ Résultat attendu : il s'agit d'une trame de broadcast émise par `00-1E-10-DD-D
 | Le contenu est-il IPv4 ou ARP ? | Type |
 | Une corruption a-t-elle été détectée ? | FCS |
 | La charge dépasse-t-elle la MTU habituelle ? | Taille du champ de données |
-
-## À retenir pour l'examen HCIA-Datacom
-
-- Ethernet II est le format le plus courant.
-- DMAC et SMAC mesurent chacun 6 octets.
-- `0x0800` désigne IPv4 et `0x0806` ARP.
-- Une trame Ethernet standard présentée dans le cours mesure de 64 à 1518 octets.
-- Une adresse MAC contient 48 bits ; l'OUI occupe les 24 premiers bits.
-- Unicast vise un nœud, broadcast tous les nœuds, multicast un groupe.
-- Une adresse multicast ou broadcast ne doit pas être utilisée comme SMAC.
-
-## Résumé fidèle du cours
-
-Les trames Ethernet transportent les données de couche supérieure avec des adresses MAC source et destination, une indication du protocole encapsulé et un contrôle d'erreur. Ethernet II est le format le plus utilisé. Les adresses MAC de 48 bits se répartissent en unicast, broadcast et multicast, et complètent l'adressage IP au niveau du segment local.
-
-## Révision TianSemi
-
-1. Quels sont les cinq champs principaux d'une trame Ethernet II ?
-2. À quels protocoles correspondent `0x0800` et `0x0806` ?
-3. Pourquoi une trame Ethernet possède-t-elle une taille minimale de 64 octets ?
-4. Quelle différence de rôle existe entre une adresse IP et une adresse MAC ?
-5. Comment reconnaît-on l'adresse MAC de broadcast ?
-6. Une adresse MAC multicast peut-elle être utilisée comme adresse source ?
-7. Quel organisme attribue l'OUI et quelle est sa longueur ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 161 à 171.

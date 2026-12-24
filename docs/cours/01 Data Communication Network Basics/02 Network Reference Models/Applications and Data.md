@@ -53,8 +53,6 @@ L'utilisation d'une application génère de l'**information**. Cette information
 
 ![Trois usages d'applications : navigation web, jeu en ligne et vidéo en streaming](<../../../assets/diagrammes/01 Data Communication Network Basics/applications-human-needs-triptych-light.webp>)
 
-*Illustration TianSemi - Trois besoins couverts par des applications : consulter des informations sur le Web, jouer en ligne et regarder une vidéo en streaming, d'après le Training Material, page PDF 50.*
-
 ## De l'information aux données
 
 Dans le domaine informatique, Huawei présente les **données** comme le support de l'information. Un ordinateur traite des données numériques composées de `0` et de `1`, mais il n'interprète pas directement les formes d'information utilisées par l'humain.
@@ -75,8 +73,6 @@ Il faut donc éviter de confondre les deux notions : l'**information** correspon
 La plupart des applications doivent transmettre leurs données entre plusieurs équipements. Huawei utilise l'exemple d'un **client web** qui envoie des données à un **serveur web**.
 
 ![Transmission de données entre un client web et un serveur web](<../../../assets/diagrammes/01 Data Communication Network Basics/web-data-transmission-path-fr-3d.webp>)
-
-*Illustration TianSemi - Vue de bout en bout du client web, des équipements réseau intermédiaires et du serveur web, d'après le Training Material, page PDF 52.*
 
 Le trajet fait intervenir plusieurs modules et équipements :
 
@@ -112,68 +108,3 @@ La première compétence recherchée est de savoir identifier :
 - les applications qui produisent ou consomment les données ;
 - les modules réseau présents sur les extrémités ;
 - les équipements intermédiaires qui assurent le transfert.
-
-## Mise en situation TianSemi
-
-### Scénario
-
-Un utilisateur ouvre une page web depuis son ordinateur. Le serveur est hébergé sur un autre réseau et le trafic traverse un switch local ainsi que plusieurs routeurs.
-
-### Travail demandé
-
-Sans utiliser de commande, reproduire le trajet suivant sur papier ou dans un outil de dessin :
-
-```text
-Navigateur -> pile TCP/IP -> pilote de carte réseau
-           -> switch -> routeur(s) -> switch
-           -> pilote de carte réseau -> pile TCP/IP -> serveur web
-```
-
-Pour chaque élément, indiquer s'il :
-
-1. produit ou interprète l'information ;
-2. prépare ou traite les données ;
-3. transfère les données vers l'étape suivante.
-
-### Résultat attendu
-
-- Les applications cliente et serveur donnent un sens aux données.
-- Les piles TCP/IP et les pilotes assurent le traitement réseau sur les extrémités.
-- Les switchs et les routeurs assurent le transfert dans le réseau intermédiaire.
-- L'ensemble constitue un processus de transmission de bout en bout.
-
-## À retenir pour l'examen HCIA
-
-- Une application répond à un besoin humain et produit ou présente de l'information.
-- Dans le domaine informatique, les données servent de support à l'information.
-- Les ordinateurs traitent des données numériques ; une conversion est nécessaire entre la représentation humaine et la représentation informatique.
-- La génération des données et leur transmission sont deux opérations distinctes.
-- L'exemple de référence est la communication entre un client web et un serveur web.
-- L'ingénieur réseau s'intéresse à l'ensemble du trajet de bout en bout.
-
-## Révision TianSemi
-
-1. **Pourquoi les applications constituent-elles le point de départ de cette unité ?**
-2. **Quelle différence faut-il établir entre information et données ?**
-3. **Pourquoi une conversion est-elle nécessaire entre l'humain et l'ordinateur ?**
-4. **Quelle différence existe-t-il entre génération des données et transmission des données ?**
-5. **Quels modules sont présents sur le client et sur le serveur dans l'exemple Huawei ?**
-6. **Pourquoi l'ingénieur réseau doit-il adopter une vision de bout en bout ?**
-
-### Éléments de réponse
-
-1. Les applications répondent aux besoins humains et génèrent l'information qui devra ensuite être représentée et transportée sous forme de données.
-2. L'information correspond au contenu compréhensible et à son sens ; les données sont sa représentation exploitable par un système informatique.
-3. L'ordinateur traite des données numériques composées de `0` et de `1`, tandis que l'utilisateur a besoin d'une représentation comme du texte, une image, un son ou une vidéo.
-4. La génération représente l'information sous forme de données ; la transmission transporte ces données entre des équipements.
-5. Chaque extrémité comporte une application, une pile TCP/IP et un pilote de carte réseau : navigateur côté client et programme serveur web côté serveur.
-6. Parce que la communication dépend de plusieurs modules et équipements successifs entre l'application cliente et l'application serveur.
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 46-52 : introduction du cours, objectifs, applications, données et processus de transmission client-serveur.
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 7-13 : sommaire des travaux pratiques ; aucun lab n'est consacré à l'unité théorique **Applications and Data**.
-
-## Contenus générés
-
-- Aucun contenu web généré pour le moment.

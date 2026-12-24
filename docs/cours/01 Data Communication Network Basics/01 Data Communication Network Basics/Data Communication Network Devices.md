@@ -29,10 +29,6 @@ site_url:
 
 # Équipements des réseaux de communication de données (Data Communication Network Devices)
 
-## Objectif du cours
-
-Cette unité permet de distinguer les principaux équipements d'un réseau de communication de données, de comprendre leurs fonctions fondamentales et d'identifier la structure des équipements fixes et modulaires.
-
 ## Équipements dans un réseau de campus d'entreprise
 
 Le schéma Huawei d'un campus de bureau associe plusieurs zones et rôles :
@@ -138,24 +134,3 @@ Les LPU communiquent par l'intermédiaire des SFU. Une architecture modulaire es
 Dans un équipement fixe, les modules de service sont intégrés au châssis. Le support cite notamment le châssis, les alimentations, les ventilateurs et la Switch Control Unit. Ces équipements sont courants à l'accès ou dans les petits réseaux d'entreprise.
 
 Le S5755-H présenté dans le cours possède notamment des ports d'accès, des ports haut débit, un port console, un port USB et un port de management. Le bouton PNP peut provoquer une réinitialisation ou un retour aux paramètres usine ; Huawei signale explicitement le risque d'interruption de service.
-
-## Résumé fidèle du cours
-
-- Le switch transfère des trames dans le LAN à partir des adresses MAC.
-- Le routeur transfère des paquets entre réseaux à partir des adresses IP et de sa table de routage.
-- Le firewall contrôle les flux entre zones de sécurité.
-- Les AP et WAC fournissent et administrent l'accès WLAN.
-- Les équipements peuvent être fixes ou modulaires selon leur architecture.
-- Le choix d'un équipement dépend du rôle, du scénario et des exigences de service.
-
-## Révision TianSemi
-
-1. Quelle différence fondamentale existe entre le transfert réalisé par un switch et celui réalisé par un routeur ?
-2. Quel est le rôle du WAC dans une architecture Fit AP ?
-3. Pourquoi un switch modulaire est-il généralement placé au cœur du réseau ?
-4. Quelles cartes assurent respectivement le contrôle, la commutation et le traitement des paquets dans l'exemple modulaire ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 18-30.
-- Huawei Talent, HCIA-Datacom V2.0 : https://e.huawei.com/en/talent/#/cert/product-details?certifiedProductId=1316&authenticationLevel=CTYPE_CARE_HCIA&technicalField=IIC&version=2.0

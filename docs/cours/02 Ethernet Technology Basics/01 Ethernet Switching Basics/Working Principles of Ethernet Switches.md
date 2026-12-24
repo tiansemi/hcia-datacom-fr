@@ -115,36 +115,6 @@ Les commandes suivantes apparaissent dans le Lab Guide VLAN et permettent d'obse
 
 Ces sorties ne représentent pas la même table et ne doivent pas être confondues.
 
-## Mini-lab TianSemi : observer l'apprentissage
-
-### Topologie
-
-Reliez deux hôtes, `H1` et `H2`, à deux ports d'un switch Huawei. Placez-les dans le même réseau IP et le même VLAN.
-
-### Procédure
-
-1. Relevez les adresses MAC des deux hôtes.
-2. Avant tout échange, observez la table du switch :
-
-```text
-<S1> display mac-address
-```
-
-3. Depuis `H1`, envoyez un ping vers `H2`.
-4. Affichez de nouveau la table MAC.
-5. Sur un hôte Huawei utilisé dans le lab, observez aussi la table ARP :
-
-```text
-<H1> display arp
-```
-
-### Résultats attendus
-
-- la MAC de `H1` est associée à son port d'entrée ;
-- la MAC de `H2` est associée à l'autre port ;
-- la table ARP associe l'IP de `H2` à sa MAC ;
-- un second ping utilise les entrées déjà apprises, tant qu'elles sont valides.
-
 ## Troubleshooting
 
 | Symptôme | Vérification | Interprétation possible |
@@ -154,33 +124,3 @@ Reliez deux hôtes, `H1` et `H2`, à deux ports d'un switch Huawei. Placez-les d
 | L'unicast est diffusé | Rechercher la DMAC dans `display mac-address` | La destination est encore inconnue ou l'entrée a expiré. |
 | La table MAC est correcte mais le ping échoue | Comparer table ARP, adresses IP et VLAN | Le problème peut se situer hors de la commutation MAC. |
 | Les entrées changent continuellement de port | Rechercher une boucle de couche 2 | Une boucle peut provoquer du MAC flapping et des broadcasts excessifs. |
-
-## À retenir pour l'examen HCIA-Datacom
-
-- Le switch apprend l'adresse MAC **source** sur le port d'entrée.
-- Il cherche l'adresse MAC **destination** dans la table MAC.
-- Une unicast inconnue est diffusée par les autres ports, pas supprimée.
-- Une unicast connue est transférée par le port associé.
-- Si le port de destination est le port d'entrée, la trame est supprimée.
-- Les entrées MAC dynamiques possèdent un délai de vieillissement.
-- ARP associe IP et MAC ; la table du switch associe MAC, port et VLAN.
-
-## Résumé fidèle du cours
-
-Le switch construit sa table en observant les adresses MAC sources des trames reçues. Pour chaque trame, il recherche ensuite la MAC de destination et choisit de diffuser, transférer ou supprimer. Le premier échange ARP permet souvent d'apprendre les MAC des deux hôtes ; les communications suivantes peuvent alors être envoyées directement par les ports connus.
-
-## Révision TianSemi
-
-1. À partir de quel champ le switch crée-t-il une entrée MAC ?
-2. Que fait-il d'une trame unicast dont la DMAC est inconnue ?
-3. Dans quel cas une trame unicast connue est-elle supprimée ?
-4. Pourquoi une requête ARP initiale est-elle diffusée ?
-5. Quelles informations une table MAC associe-t-elle ?
-6. Quelle différence existe entre une table ARP et une table MAC ?
-7. Pourquoi une entrée MAC dynamique peut-elle disparaître ?
-8. Quelle commande Huawei permet d'observer les adresses MAC apprises ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 172 à 187.
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 31 à 32 et 43 pour l'observation des tables ARP et MAC.

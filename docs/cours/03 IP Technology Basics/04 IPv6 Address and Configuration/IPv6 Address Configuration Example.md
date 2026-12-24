@@ -118,16 +118,6 @@ Le support montre aussi :
 
 Cette variante compare DHCPv6 stateful pour R3 et SLAAC pour R4. Les commandes DHCPv6 serveur dépendent de la plateforme et de la version VRP ; vérifiez la compatibilité du modèle utilisé.
 
-## Mini-lab TianSemi
-
-1. Reproduisez la topologie S1–R1–S2 du Lab Guide.
-2. Activez IPv6 et générez automatiquement les link-local.
-3. Testez les link-local avec l'interface `-i`.
-4. Configurez les adresses globales statiques de R1 et S2.
-5. Activez RA et SLAAC pour S1.
-6. Observez l'échec vers `2000::2` avant routage.
-7. Ajoutez les deux routes statiques, vérifiez la table puis recommencez le ping.
-
 ## Troubleshooting
 
 | Symptôme | Contrôle prioritaire |
@@ -138,26 +128,3 @@ Cette variante compare DHCPv6 stateful pour R3 et SLAAC pour R4. Les commandes D
 | Globale présente sans défaut | Mot-clé `default` et RA du routeur |
 | Voisin non appris | NS/NA et couche 2 |
 | Ping distant échoue | Route statique aller et route retour |
-
-## À retenir pour l'examen HCIA-Datacom
-
-- `ipv6 enable` active IPv6 par interface.
-- Une link-local peut être générée avec `ipv6 address auto link-local`.
-- Le routeur Huawei n'envoie pas de RA par défaut dans le scénario présenté.
-- `ipv6 address auto global default` combine SLAAC et apprentissage de la défaut.
-- `display ipv6 interface`, `neighbors` et `routing-table` couvrent les vérifications clés.
-- Une route statique IPv6 suit la même logique aller/retour qu'en IPv4.
-
-## Révision TianSemi
-
-1. Quelles commandes activent IPv6 et génèrent une link-local ?
-2. Pourquoi un ping link-local doit-il préciser l'interface ?
-3. Comment activer l'émission RA sur une interface Huawei ?
-4. Que change le mot-clé `default` dans l'autoconfiguration globale ?
-5. Quelles routes permettent à S1 de joindre `2000::2/128` et de recevoir la réponse ?
-6. Dans quel ordre faut-il diagnostiquer une panne IPv6 dans ce lab ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 551 à 560.
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 125 à 135 pour les adresses statiques, SLAAC, NDP et les routes statiques IPv6.

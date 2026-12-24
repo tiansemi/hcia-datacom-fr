@@ -87,15 +87,6 @@ Huawei propose une route de rejet sur le routeur qui possède les routes détail
 
 La route `NULL0` supprime localement les paquets correspondant au résumé mais à aucune route plus précise. Les routes détaillées existantes restent préférées grâce au longest prefix match.
 
-## Mini-lab TianSemi
-
-1. Configurez une route dont le next hop est distant et observez son absence sans route de récursion.
-2. Ajoutez la route permettant d'atteindre ce next hop et vérifiez l'installation.
-3. Créez deux chemins statiques vers une loopback avec préférences 60 et 100.
-4. Coupez le lien principal et observez la route flottante prendre le relais.
-5. Remplacez quatre routes /24 contiguës par un résumé calculé.
-6. Ajoutez une route `NULL0` du même résumé et vérifiez qu'une route /24 existante reste prioritaire.
-
 ## Troubleshooting
 
 | Symptôme | Contrôle |
@@ -105,26 +96,3 @@ La route `NULL0` supprime localement les paquets correspondant au résumé mais 
 | Deux chemins actifs alors qu'un secours était attendu | Destination, masque ou préférence identiques |
 | Destination inexistante boucle | Résumé trop large, route par défaut opposée, absence de route NULL0 |
 | Réseau valide rejeté | Route détaillée manquante ou résumé mal calculé |
-
-## À retenir pour l'examen HCIA-Datacom
-
-- La récursion résout un next hop non directement connecté.
-- Une préférence plus grande rend une route statique moins prioritaire.
-- Une route flottante fournit un chemin de secours.
-- CIDR permet des préfixes de longueur arbitraire et la sommation.
-- Le résumé se fonde sur les bits communs les plus à gauche.
-- Une route vers NULL0 peut empêcher une boucle créée par un résumé trop large.
-
-## Révision TianSemi
-
-1. Qu'est-ce que la récursion de route doit finalement déterminer ?
-2. Pourquoi une route avec un next hop distant peut-elle rester invalide ?
-3. Comment la préférence transforme-t-elle une route statique en route flottante ?
-4. Comment calcule-t-on la longueur d'un préfixe résumé ?
-5. Pourquoi un résumé peut-il inclure des sous-réseaux non déployés ?
-6. Comment une route NULL0 interrompt-elle une boucle sans bloquer les routes plus spécifiques ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 433 à 445.
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 88 à 94 pour le basculement statique et la vérification du chemin.

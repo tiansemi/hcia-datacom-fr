@@ -92,8 +92,3 @@ Accès : [09 Labs](<../09 Labs/Home.md>).
 - **Services maîtrisés** : expliquer l’ordre ACL, le modèle AAA, le rôle de SSH et les effets du NAT.
 - **Campus intégré** : suivre le chemin d’un paquet filaire ou WLAN de bout en bout et localiser une rupture.
 - **Exploitation maîtrisée** : choisir les bonnes preuves avant de modifier une configuration.
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, unités officielles des pages PDF 1 à 1117.
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, labs 01 à 17, pages PDF 14 à 270.

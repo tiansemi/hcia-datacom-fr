@@ -91,35 +91,3 @@ Pour un paquet reçu, le mécanisme présenté suit cette logique :
 6. transmettre le paquet, ou le supprimer si aucune route n'existe.
 
 La présence d'une configuration NAT globale ne suffit pas : la fonction doit être activée sur l'interface traversée concernée.
-
-## Pratique TianSemi : raisonner sur un paquet
-
-Pour le flux `192.168.1.10:49152 → 200.1.2.3:443` traduit en `122.1.2.1:2048` :
-
-1. écrivez le cinq-tuple avant et après NAT ;
-2. écrivez le paquet de réponse reçu sur l'interface publique ;
-3. identifiez les champs restaurés avant livraison au poste ;
-4. expliquez quelle table permet la traduction inverse.
-
-## À retenir pour l'examen HCIA-Datacom
-
-- NAT répond principalement à la pénurie d'adresses IPv4 publiques.
-- Les adresses privées ne sont pas routées directement sur Internet.
-- Source NAT permet aux hôtes internes de sortir ; destination NAT publie un service interne.
-- NAPT et Easy IP traduisent également les ports.
-- NAT bidirectionnelle combine source NAT et destination NAT.
-- L'ordre de traitement examine la destination avant le routage, puis la source sur l'interface sortante.
-
-## Révision TianSemi
-
-1. Pourquoi un hôte utilisant une adresse privée a-t-il besoin de NAT pour accéder à Internet ?
-2. Quels sont les trois blocs IPv4 privés ?
-3. Quelle différence existe entre source NAT et destination NAT ?
-4. Pourquoi les journaux NAT sont-ils importants pour le dépannage ?
-5. À quel moment la route est-elle recherchée dans le flux de traitement Huawei ?
-6. Pourquoi NAT ne doit-il pas être confondu avec un pare-feu ?
-7. Quels types de NAT traduisent les ports ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 692 à 701.

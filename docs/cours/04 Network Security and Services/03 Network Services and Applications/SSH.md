@@ -108,24 +108,6 @@ Si le serveur utilise un port non standard :
 <R1> stelnet 192.168.1.2 1025
 ```
 
-## Mini-lab TianSemi : migrer de Telnet à STelnet
-
-1. Reprenez la topologie R1 `10.0.12.2/24`, S1 `10.0.12.1/24` du Lab Guide.
-2. Créez un compte AAA de service `ssh` et un utilisateur SSH de service `stelnet`.
-3. Autorisez uniquement SSH sur les VTY.
-4. Limitez la source d'écoute à l'interface de gestion.
-5. Connectez-vous depuis S1, contrôlez l'empreinte puis changez le mot de passe initial.
-6. Vérifiez :
-
-```text
-<R1> display ssh server status
-<R1> display ssh user-information
-<R1> display users
-<R1> display ssh server ip-block all
-```
-
-7. Confirmez que Telnet n'est plus accepté et que la session observée utilise SSH.
-
 ## Troubleshooting
 
 | Symptôme | Contrôle |
@@ -136,29 +118,3 @@ Si le serveur utilise un port non standard :
 | Mot de passe rejeté | Utilisateur SSH, compte AAA homonyme, service `ssh` et état du compte. |
 | Session ouverte mais STelnet refusé | `stelnet server enable` et `service-type stelnet`. |
 | VTY ne prend pas SSH | `authentication-mode aaa` et `protocol inbound ssh`. |
-
-## À retenir pour l'examen HCIA-Datacom
-
-- SSH chiffre la communication et authentifie les pairs.
-- Le port SSH par défaut est TCP 22.
-- SSH comporte protocoles de transport, d'authentification utilisateur et de connexion.
-- SFTP et STelnet reposent sur SSH 2.0.
-- Une authentification SSH par mot de passe nécessite un utilisateur AAA correspondant.
-- Les VTY doivent utiliser AAA et accepter SSH.
-- La compatibilité cryptographique exige au moins un algorithme commun par catégorie.
-
-## Révision TianSemi
-
-1. Quels risques de Telnet et FTP SSH corrige-t-il ?
-2. Quels sont les trois composants de SSH ?
-3. À quel moment la clé de session est-elle produite ?
-4. Quelle différence fondamentale existe entre FTP et SFTP ?
-5. Pourquoi faut-il un compte AAA homonyme avec l'authentification SSH par mot de passe ?
-6. Quelles commandes activent STelnet et l'autorisent sur les VTY ?
-7. Pourquoi faut-il vérifier l'empreinte lors de la première connexion ?
-8. Quelles familles d'algorithmes le client et le serveur doivent-ils négocier ?
-
-## Références
-
-- Huawei, *HCIA-Datacom V2.0 Training Material*, pages PDF 667 à 690.
-- Huawei, *HCIA-Datacom V2.0 Lab Guide*, pages PDF 157 à 163, fin du lab « Remote Login Configuration ».
