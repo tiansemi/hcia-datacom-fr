@@ -308,3 +308,22 @@ Un réseau de bureau constitue un scénario typique de réseau d'entreprise.
 Il relie les équipements réseau et les terminaux de l'organisation afin de permettre le partage des ressources et l'échange d'informations. Il fournit également aux employés un point d'entrée unifié vers les ressources internes et les services réseau externes.
 
 Le schéma Huawei répartit des AP dans l'espace de travail ouvert, le bureau du responsable, la salle de conférence, la zone de travail mobile et l'accueil. Ces AP sont reliés à un switch d'accès.
+
+## Mise en pratique TianSemi
+
+1. Dessiner le réseau d'un petit bureau comportant cinq PC, une imprimante, deux AP, un switch d'accès, un firewall et un accès Internet.
+2. Sur le chemin d'une requête envoyée par un PC vers Internet, identifier la source, le canal et la destination.
+3. Indiquer les parties qui constituent le LAN du bureau et expliquer pourquoi la connexion vers un site distant relève d'un WAN.
+4. Proposer une topologie en étoile, puis expliquer le risque créé par la panne du nœud central.
+5. Ajouter une liaison redondante et expliquer si la topologie obtenue est un maillage complet ou partiel.
+
+## Révision TianSemi
+
+1. Quelles formes d'interaction l'essence de la communication couvre-t-elle selon Huawei ?
+2. Quels sont les trois éléments fondamentaux d'un système de communication et quel rôle chacun joue-t-il ?
+3. Pourquoi un protocole commun est-il nécessaire à la transmission d'une information ?
+4. Quelles évolutions distinguent les communications mobiles 1G, 2G, 3G, 4G et 5G ?
+5. Quels avantages et inconvénients Huawei associe-t-il aux six topologies présentées ?
+6. Comment distinguer un LAN, un MAN et un WAN par leur portée, leur fonction et leurs technologies ?
+7. Quelle différence existe entre un réseau d'entreprise et un réseau opérateur ?
+8. Pourquoi le réseau de bureau présenté par Huawei est-il un réseau d'entreprise ?
